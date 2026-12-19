@@ -116,6 +116,8 @@ th{font-size:13px;color:var(--mute);font-weight:600}
 <style>
 .qwrap{display:grid;grid-template-columns:minmax(0,1fr) 280px;gap:20px;align-items:start}
 @media(max-width:900px){.qwrap{grid-template-columns:1fr}}
+.chip.gen{background:light-dark(#e8f0fe,#1e2a44);color:light-dark(#1a4fb5,#9fbaf5);border:1px dashed currentColor}
+.mixbox{display:flex;gap:8px;align-items:flex-start;padding:8px 10px;border:1px dashed var(--line,#ccc);border-radius:10px}
 .qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:10px}
 .qtext{font-size:18px;font-weight:600;margin:14px 0 16px;white-space:pre-line}
 .opts{display:grid;gap:10px}
@@ -240,10 +242,14 @@ const TY={mcq:'Trắc nghiệm',tf:'Nhận định Đúng/Sai',essay:'Tự luậ
 const tyOf=q=>q.fmt==='recall'?'recall':q.ty;const isRecall=q=>q.fmt==='recall';
 const DIF=['','Nhớ','Hiểu','Vận dụng'];
 const chName=n=>D.chapters.find(c=>c.n===n);
-const qsOf=n=>D.questions.filter(q=>q.ch===n);
+/* Câu tự tạo (Claude soạn) nằm riêng ở D.gen; chỉ trộn vào ôn theo chương, đề thi thử, tìm kiếm khi người học bật ô “Trộn câu tự tạo”. */
+const MIX=()=>!!(S.prefs&&S.prefs.mix)&&D.gen.length>0;const poolQ=()=>MIX()?D.questions.concat(D.gen):D.questions;const allQ=()=>D.questions.concat(D.gen);
+const mixBox=(extra='')=>D.gen.length?`<label class="chk small mixbox" ${extra}><input type="checkbox" id="mix" ${MIX()?'checked':''} style="width:20px;height:20px"> <span><b>Trộn câu tự tạo</b> (${D.gen.length} câu do Claude soạn từ giáo trình, có nhãn riêng) vào ôn theo chương và đề thi thử. Bỏ chọn = chỉ dùng ngân hàng câu hỏi có nguồn.</span></label>`:'';
+const genChip=q=>q.gen?'<span class="chip gen" title="Câu do Claude soạn dựa trên giáo trình – không phải câu của tài liệu gốc">Câu tự tạo</span>':'';
+const qsOf=n=>poolQ().filter(q=>q.ch===n);
 const qp=id=>S.q[id]||{};
 function chStat(n){const qs=qsOf(n);let done=0,nn=0,cc=0,m=0;for(const q of qs){const p=qp(q.id);if(p.n){done++;nn+=p.n;cc+=p.c||0}if(p.m)m++}return {total:qs.length,done,acc:pct(cc,nn),nn,m}}
-function allStat(){let done=0,nn=0,cc=0,m=0,w=0;for(const q of D.questions){const p=qp(q.id);if(p.n){done++;nn+=p.n;cc+=p.c||0}if(p.m)m++;if(p.wr&&!p.m)w++}return {done,nn,cc,acc:pct(cc,nn),m,w}}
+function allStat(){let done=0,nn=0,cc=0,m=0,w=0;for(const q of poolQ()){const p=qp(q.id);if(p.n){done++;nn+=p.n;cc+=p.c||0}if(p.m)m++;if(p.wr&&!p.m)w++}return {done,nn,cc,acc:pct(cc,nn),m,w}}
 function srcText(q){return q.src.map(s=>EX[s.exam].name+' – câu '+s.no+(s.page?' (tr. '+s.page+')':'')).join('; ')}
 function refText(q){if(!q.ref.length)return 'Không có trang tham chiếu.';const g={};for(const [d,p] of q.ref)(g[d]=g[d]||[]).push(p);return Object.entries(g).map(([d,ps])=>D.docs[d].name+', '+D.docs[d].unit+' '+ps.join(', ')).join('; ')}
 
@@ -262,7 +268,7 @@ function cleanSession(x){
   if(!x||typeof x!=='object'||!Array.isArray(x.ids)||x.submitted)return null;
   if(!D)return x; // ngân hàng chưa tải – kiểm tra lại sau
   const ids=x.ids.filter(id=>QM[id]);if(!ids.length)return null;
-  if(x.exam==='mock'&&Array.isArray(x.mockIds))EX.mock=mockExam(x.mockIds.filter(id=>QM[id]));
+  if((x.exam==='mock'||x.exam==='mockg')&&Array.isArray(x.mockIds))EX[x.exam]=mockExam(x.mockIds.filter(id=>QM[id]),x.exam);
   if(x.exam&&!EX[x.exam])return null;if(x.src&&!EX[x.src])x.src=null;
   for(const k of ['ans','done','self','notes','order'])if(!x[k]||typeof x[k]!=='object')x[k]={};
   const cur=x.ids[x.i];x.ids=ids;let i=ids.indexOf(cur);if(i<0)i=Math.min(Math.max(0,+x.i||0),ids.length-1);x.i=i;
@@ -294,7 +300,7 @@ function stemOf(q){const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x
 /* ---------- views ---------- */
 const V={};
 V.home=()=>{
-  const a=allStat(),T=D.questions.length;const r=S.resume;
+  const a=allStat(),T=poolQ().length;const r=S.resume;
   const ring=(()=>{const p=T?a.done/T:0,R=80,C=2*Math.PI*R;return `<svg class="ring" viewBox="0 0 200 200" role="img" aria-label="Tiến độ ${pct(a.done,T)}%"><circle cx="100" cy="100" r="${R}" fill="none" stroke="rgba(255,255,255,.15)" stroke-width="18"/><circle cx="100" cy="100" r="${R}" fill="none" stroke="#f2b8c0" stroke-width="18" stroke-linecap="round" stroke-dasharray="${C*p} ${C}" ${p?'':'visibility="hidden"'} transform="rotate(-90 100 100)"/><text x="100" y="96" text-anchor="middle" font-size="40" font-weight="800" fill="#fff">${pct(a.done,T)}%</text><text x="100" y="124" text-anchor="middle" font-size="14" fill="#f1d3d8">${a.done}/${T} câu đã làm</text></svg>`})();
   const H=S.hist.slice(-5).reverse();
   return `<section class="hero"><div><h1>MLN Learning Hub</h1><p>Nền tảng ôn tập Triết học Mác – Lênin (SP1031) – câu hỏi trích từ bộ câu hỏi ôn tập, bài LMS và giáo trình 2021, có giải thích chi tiết và căn cứ giáo trình, slide cho từng câu.</p>
@@ -310,7 +316,7 @@ V.home=()=>{
   <section class="sec grid g2"><div class="card"><h2>Ôn tập gần đây</h2>${H.length?`<ul class="hist">${H.map(h=>`<li><span>${esc(h.label)}<br><span class="small mute">${fmtDate(h.t)}</span></span><b>${h.c}/${h.n}</b></li>`).join('')}</ul>`:`<p class="mute">Chưa có lượt ôn tập nào. Hãy bắt đầu với một chương bất kỳ.</p>`}</div>
   <div class="card"><h2>Tiến độ theo chương</h2>${D.chapters.map(c=>{const s=chStat(c.n);return `<div style="margin:12px 0"><div class="row between small"><a href="#chapter-${c.n}"><b>Chương ${c.n}. ${esc(c.name)}</b></a><span class="mute">${s.done}/${s.total} · đúng ${s.acc}%</span></div><div class="bar"><i style="width:${pct(s.done,s.total)}%"></i></div></div>`}).join('')}</div></section>`};
 
-V.chapters=()=>`<h1 class="pg">Ôn tập theo chương</h1><p class="mute">Chọn một chương để luyện. Mỗi câu đều có giải thích, phân tích từng phương án (hoặc đáp án mẫu) và căn cứ giáo trình, slide.</p>
+V.chapters=()=>`<h1 class="pg">Ôn tập theo chương</h1><p class="mute">Chọn một chương để luyện. Mỗi câu đều có giải thích, phân tích từng phương án (hoặc đáp án mẫu) và căn cứ giáo trình, slide.</p>${mixBox('style="margin:8px 0 4px"')}
  <div class="grid g3 sec">${D.chapters.map(c=>{const s=chStat(c.n);return `<a class="card feat" href="#chapter-${c.n}"><div class="row between"><span class="chip">Chương ${c.n}</span><span class="small mute">${s.total} câu</span></div><h3>${esc(c.name)}</h3><p class="small mute" style="margin:0">${esc(c.full)}</p>
  <div class="row between small"><span>Đã làm ${s.done}/${s.total}</span><span>Đúng ${s.acc}%</span></div><div class="bar"><i style="width:${pct(s.done,s.total)}%"></i></div></a>`}).join('')}</div>`;
 
@@ -328,6 +334,7 @@ V.chapter=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n),s=chS
   <div class="grid g2" style="margin-top:12px"><label>Số câu mỗi lượt<input type="number" id="cnt" min="1" max="${qs.length}" value="${Math.min(20,qs.length)}"></label>
    <label>Mức độ<select id="dif"><option value="0">Tất cả</option><option value="1">Nhớ</option><option value="2">Hiểu</option><option value="3">Vận dụng</option></select></label></div>
   <label class="chk small" style="margin-top:10px"><input type="checkbox" id="ess" checked style="width:20px;height:20px"> Gồm câu tự luận và hỏi – đáp (tự chấm)</label>
+  ${mixBox('style="margin-top:8px"')}
   <button class="btn pri" style="margin-top:14px;width:100%">Bắt đầu</button></form>
  <div class="card"><h2>Tiến độ chương</h2><div class="grid g2"><div><div class="kpi">${s.done}/${s.total}</div><span class="small mute">câu đã làm</span></div><div><div class="kpi">${s.acc}%</div><span class="small mute">tỷ lệ đúng</span></div></div>
  <div class="bar" style="margin:14px 0"><i style="width:${pct(s.done,s.total)}%"></i></div>
@@ -352,21 +359,27 @@ V.learn=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n);const t
 V.exams=()=>`<h1 class="pg">Luyện đề</h1><p class="mute">Thứ tự câu và phương án giữ nguyên như tài liệu gốc. Trong chế độ thi, đáp án và giải thích chỉ hiện sau khi nộp bài. Các nguồn không ghi thời gian làm bài: bạn có thể tự đặt giới hạn để luyện với đồng hồ đếm ngược (hết giờ tự nộp).</p>
  <div class="card sec" style="border:2px solid var(--navy)"><div class="row between"><span class="chip">Đề thi thử</span><span class="small mute">Mỗi lần bấm là một đề mới</span></div>
  <h2 style="margin-top:10px">Đề thi thử theo cấu trúc đề thật</h2>
- <p class="small">Sinh ngẫu nhiên từ ${D.questions.filter(q=>q.ty==='mcq').length} câu trắc nghiệm, đúng khung đề cuối kỳ (mã đề 1494): <b>40 câu · 50 phút</b> · Chương 1: 10 câu · Chương 2: 17 câu · Chương 3: 13 câu · khoảng 12 câu vận dụng (tình huống, tục ngữ, liên hệ Việt Nam). Hết giờ tự nộp.</p>
+ ${mixBox('style="margin:6px 0 10px"')}<p class="small">Sinh ngẫu nhiên từ ${poolQ().filter(q=>q.ty==='mcq').length} câu trắc nghiệm${MIX()?' (ngân hàng có nguồn + câu tự tạo)':' của ngân hàng có nguồn'}, đúng khung đề cuối kỳ (mã đề 1494): <b>40 câu · 50 phút</b> · Chương 1: 10 câu · Chương 2: 17 câu · Chương 3: 13 câu · khoảng 12 câu vận dụng (tình huống, tục ngữ, liên hệ Việt Nam). Hết giờ tự nộp.</p>
  ${S.exams.mock?`<p class="small">Lần gần nhất: <b>${S.exams.mock.score}/10</b> (${S.exams.mock.c}/${S.exams.mock.n} câu đúng) – ${fmtDate(S.exams.mock.t)}</p>`:''}<button class="btn pri" id="mockBtn">Tạo đề thi thử mới</button></div>
- <div class="grid g2 sec">${D.exams.map(e=>{const obj=e.items.filter(it=>QM[it.id].ty!=='essay').length,ess=e.items.length-obj,rc=e.items.filter(it=>isRecall(QM[it.id])).length;const last=S.exams[e.id];
- return `<div class="card"><div class="row between"><span class="chip ${e.kind==='set'?'warn':e.kind==='final'?'bad':''}">${{final:'Đề thi cuối kỳ',exam:'Bài LMS',set:'Bộ câu hỏi ôn tập'}[e.kind]}</span><span class="small mute">${esc(e.term)}</span></div>
+ <div class="grid g2 sec">${D.exams.map(examCard).join('')}</div>
+ ${D.gen.length?`<h2 class="pg" style="margin-top:28px">Câu hỏi tự tạo <span class="chip gen">Câu tự tạo</span></h2><p class="mute">Phần này do Claude soạn thêm dựa trên giáo trình Triết học Mác – Lênin 2021, theo đúng kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK (nguyên văn giáo trình, điền khuyết, tục ngữ, tình huống). Đây <b>không phải câu của tài liệu gốc</b>: mỗi câu ghi trang giáo trình làm căn cứ, ví dụ ngoài tài liệu được ghi rõ “kiến thức bổ sung”. Câu tự tạo được lưu riêng, không tính vào ngân hàng có nguồn.</p>
+ <div class="card sec" style="border:2px dashed var(--navy)"><div class="row between"><span class="chip gen">Đề kiểm tra – câu tự tạo</span><span class="small mute">Mỗi lần bấm là một đề mới</span></div><h2 style="margin-top:10px">Đề kiểm tra từ câu tự tạo</h2><p class="small">40 câu · 50 phút · cùng khung đề thật (Chương 1: 10 · Chương 2: 17 · Chương 3: 13), chỉ lấy từ ${D.gen.length} câu tự tạo. Muốn trộn với ngân hàng có nguồn: bật ô “Trộn câu tự tạo” ở thẻ Đề thi thử phía trên.</p>${S.exams.mockg?`<p class="small">Lần gần nhất: <b>${S.exams.mockg.score}/10</b> (${S.exams.mockg.c}/${S.exams.mockg.n} câu đúng) – ${fmtDate(S.exams.mockg.t)}</p>`:''}<button class="btn pri" id="mockgBtn">Tạo đề kiểm tra mới</button></div>
+ <div class="grid g3 sec">${D.genExams.map(examCard).join('')}</div>`:''}`;
+function examCard(e){const obj=e.items.filter(it=>QM[it.id].ty!=='essay').length,ess=e.items.length-obj,rc=e.items.filter(it=>isRecall(QM[it.id])).length;const last=S.exams[e.id];
+ return `<div class="card"><div class="row between"><span class="chip ${e.kind==='set'?'warn':e.kind==='final'?'bad':e.kind==='gen'?'gen':''}">${{final:'Đề thi cuối kỳ',exam:'Bài LMS',set:'Bộ câu hỏi ôn tập',gen:'Câu tự tạo'}[e.kind]}</span><span class="small mute">${esc(e.term)}</span></div>
  <h2 style="margin-top:10px">${esc(e.name)}</h2>
  <dl class="info"><dt>Số câu</dt><dd>${[obj?obj+' câu trắc nghiệm':'',rc?rc+' câu hỏi – đáp':'',ess-rc?(ess-rc)+' câu tự luận':''].filter(Boolean).join(' + ')}</dd><dt>Thời gian</dt><dd>${e.time?e.time+' phút':(obj?'Không quy định – có thể tự đặt giới hạn':'Tự chấm, không tính giờ')}</dd><dt>Tài liệu nguồn</dt><dd>${esc(e.file)}</dd></dl>
  <dl class="info" style="margin-top:-6px">${e.date?`<dt>Ngày thi</dt><dd>${esc(e.date)}${e.shift?' · '+esc(e.shift):''}</dd>`:''}</dl><p class="small mute">${esc(e.note)}</p>${last?`<p class="small">Lần gần nhất: <b>${last.score}/10</b> (${last.c}/${last.n} câu đúng) – ${fmtDate(last.t)}</p>`:''}
  ${obj*2>=e.items.length?`${e.time?'':`<label class="small" style="display:block;margin:6px 0 10px">Giới hạn thời gian khi thi<select id="tl-${e.id}" style="margin-top:4px">${[0,10,15,20,30,45,60].map(m=>`<option value="${m}" ${(S.prefs.tl&&S.prefs.tl[e.id])===m?"selected":""}>${m?m+' phút (đếm ngược, hết giờ tự nộp)':'Không giới hạn (bấm giờ)'}</option>`).join('')}</select></label>`}<div class="row"><button class="btn pri" data-exam="${e.id}">Bắt đầu thi</button><button class="btn soft" data-practice="${e.id}">Luyện có giải thích</button></div>`
- :`<div class="row"><button class="btn pri" data-practice="${e.id}">Ôn bộ câu hỏi (tự chấm)</button></div>`}</div>`}).join('')}</div>`;
+ :`<div class="row"><button class="btn pri" data-practice="${e.id}">Ôn bộ câu hỏi (tự chấm)</button></div>`}</div>`}
+
 /* Đề thi thử theo cấu trúc đề thật (mã đề 1494): 40 câu, 50 phút; Chương 1: 10 (3 vận dụng), Chương 2: 17 (7 vận dụng), Chương 3: 13 (2 vận dụng) */
 const MOCK={total:40,time:50,quota:{1:[10,3],2:[17,7],3:[13,2]}};
-function mockExam(ids){return {id:'mock',name:'Đề thi thử theo cấu trúc đề thật',term:'Tự sinh ngẫu nhiên',time:MOCK.time,kind:'exam',file:'Ngân hàng câu trắc nghiệm',note:'',items:ids.map((id,i)=>({no:i+1,id,page:null,perm:null}))}}
-function startMock(){let ids=[];for(const [ch,[n,app]] of Object.entries(MOCK.quota)){const pool=D.questions.filter(q=>q.ch===+ch&&q.ty==='mcq');
+const MOCKNAME={mock:'Đề thi thử theo cấu trúc đề thật',mockg:'Đề kiểm tra từ câu tự tạo'};
+function mockExam(ids,id='mock'){return {id,name:MOCKNAME[id],term:'Tự sinh ngẫu nhiên',time:MOCK.time,kind:'exam',file:id==='mockg'?'Câu tự tạo':'Ngân hàng câu trắc nghiệm',note:'',items:ids.map((id,i)=>({no:i+1,id,page:null,perm:null}))}}
+function startMock(id='mock'){let ids=[];const base=id==='mockg'?D.gen:poolQ();for(const [ch,[n,app]] of Object.entries(MOCK.quota)){const pool=base.filter(q=>q.ch===+ch&&q.ty==='mcq');
   const a=shuf(pool.filter(q=>q.d===3)).slice(0,app);const rest=shuf(pool.filter(q=>!a.includes(q))).slice(0,n-a.length);ids.push(...a.concat(rest).map(q=>q.id))}
- ids=shuf(ids);EX.mock=mockExam(ids);newSession({mode:'exam',label:'Đề thi thử theo cấu trúc đề thật',ids,exam:'mock',time:MOCK.time,back:'#exams',mockIds:ids})}
+ ids=shuf(ids);EX[id]=mockExam(ids,id);newSession({mode:'exam',label:MOCKNAME[id]+(id==='mock'&&MIX()?' (có trộn câu tự tạo)':''),ids,exam:id,time:MOCK.time,back:'#exams',mockIds:ids})}
 function startExam(id,practice){const e=EX[id];
  if(practice)return newSession({mode:'practice',label:e.name+(e.items.some(it=>QM[it.id].ty!=='essay')?' (luyện)':''),ids:e.items.map(it=>it.id),back:'#exams',src:id});
  const ids=e.items.filter(it=>QM[it.id].ty!=='essay').map(it=>it.id);const sel=document.getElementById('tl-'+id);if(sel){S.prefs.tl=Object.assign({},S.prefs.tl,{[id]:+sel.value||0})}const time=e.time||(S.prefs.tl&&S.prefs.tl[id])||0;
@@ -389,7 +402,7 @@ V.quiz=()=>{if(!SS){const r=cleanSession(S.resume);if(r&&!r.submitted)SS=S.resum
  const hide=S.prefs.hideExp&&!SS.showExp?.[id];
  const exp=showFb?(hide?`<div class="exp"><button class="btn soft sm" id="tgExp">Hiện giải thích chi tiết</button></div>`:explain(q,ord)):'';
  const side=isEx||SS.mode==='exam'?examSide():practiceSide();
- return `<div class="qwrap"><div class="card"><div class="qhead"><span class="small"><b>Câu ${SS.i+1}/${n}</b> · ${esc(SS.label)}</span>${!isEx?`<span class="chip ${st[0]}">${st[1]}</span>`:''}</div>
+ return `<div class="qwrap"><div class="card"><div class="qhead"><span class="small"><b>Câu ${SS.i+1}/${n}</b> · ${esc(SS.label)}</span><span style="display:inline-flex;gap:6px;flex-wrap:wrap">${genChip(q)}${!isEx&&!q.gen?`<span class="chip ${st[0]}">${st[1]}</span>`:''}</span></div>
   <div class="bar"><i style="width:${pct(SS.i+1,n)}%"></i></div>
   <div class="row" style="margin-top:12px"><span class="chip">Chương ${q.ch}. ${esc(chName(q.ch).name)}</span><span class="chip">${esc(q.tp)}</span><span class="chip">${TY[tyOf(q)]}</span>${!isEx?`<span class="chip">${DIF[q.d]}</span>`:''}</div>
   <div class="qtext">${esc(stemOf(q))}</div>${opts}${fb}${exp}
@@ -416,7 +429,7 @@ function explain(q,ord){const letter=oi=>L[ord.indexOf(oi)];
  ${q.w?`<h4>Phân tích từng phương án</h4><ul class="why">${ord.map(oi=>`<li><span class="lt" style="color:${oi===q.a?'var(--ok)':'var(--bad)'}">${letter(oi)}</span><span>${esc(q.w[oi])}</span></li>`).join('')}</ul>`:''}
  <h4>Kiến thức trọng tâm cần nhớ</h4><div class="key">${esc(q.k)}</div>
  ${q.nt?`<div class="note"><b>Ghi chú kiểm chứng:</b> ${esc(q.nt)}</div>`:''}
- <h4>Thông tin kiến thức</h4><dl class="info"><dt>Chương</dt><dd>Chương ${q.ch}. ${esc(chName(q.ch).full)}</dd><dt>Mục kiến thức</dt><dd>${esc(q.tp)}</dd><dt>Luận điểm, khái niệm</dt><dd>${esc(q.law)}</dd><dt>Căn cứ trong tài liệu</dt><dd>${esc(refText(q))}</dd><dt>Nguồn câu hỏi</dt><dd>${esc(srcText(q))} <span class="chip">Câu hỏi gốc</span></dd><dt>Trạng thái</dt><dd>${ST[q.st][1]}</dd></dl></div>`}
+ <h4>Thông tin kiến thức</h4><dl class="info"><dt>Chương</dt><dd>Chương ${q.ch}. ${esc(chName(q.ch).full)}</dd><dt>Mục kiến thức</dt><dd>${esc(q.tp)}</dd><dt>Luận điểm, khái niệm</dt><dd>${esc(q.law)}</dd><dt>Căn cứ trong tài liệu</dt><dd>${esc(refText(q))}</dd><dt>Nguồn câu hỏi</dt><dd>${q.gen?'Câu tự tạo (Claude soạn dựa trên giáo trình) – '+esc(srcText(q))+' '+genChip(q):esc(srcText(q))+' <span class="chip">Câu hỏi gốc</span>'}</dd><dt>Trạng thái</dt><dd>${q.gen?'Câu tự tạo – căn cứ ghi ở trên; không phải câu của tài liệu gốc':ST[q.st][1]}</dd></dl></div>`}
 function palette(fn){return `<div class="pal">${SS.ids.map((id,k)=>`<button data-go="${k}" class="${fn(id,k)}" aria-label="Câu ${k+1}">${k+1}</button>`).join('')}</div>`}
 function practiceSide(){const c=SS.ids.filter(id=>SS.done[id]&&(QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a)).length,d=SS.ids.filter(id=>SS.done[id]).length;
  return `<aside class="card side"><h3>Tiến độ lượt này</h3><p class="small mute">${d}/${SS.ids.length} câu · đúng ${c}</p>${palette((id,k)=>{let s=k===SS.i?'cur ':'';if(SS.done[id]){const ok=QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a;s+=ok?'ok':'bad'}if(qp(id).f)s+=' flag';return s})}
@@ -454,8 +467,8 @@ V.result=()=>{if(!SS||!SS.res)return `<div class="card empty"><h2>Chưa có kế
  <div class="card sec scroll"><h2>Phân tích từng câu</h2><table class="stack"><thead><tr><th>Câu</th><th>Kết quả</th><th>Bạn chọn</th><th>Đáp án</th><th>Chủ đề</th></tr></thead><tbody>
  ${SS.ids.map((id,k)=>{const q=QM[id],ord=orderOf(q),a=SS.ans[id];return `<tr><td><button class="btn sm" data-rv="${k}">${k+1}</button></td><td>${a==null?'<span class="chip">Bỏ trống</span>':a===q.a?'<span class="chip ok">Đúng</span>':'<span class="chip bad">Sai</span>'}</td><td>${a==null?'–':L[ord.indexOf(a)]}</td><td>${L[ord.indexOf(q.a)]}</td><td>${esc(q.tp)}${q.st!=='v'?` <span class="chip warn">${ST[q.st][1]}</span>`:''}</td></tr>`}).join('')}</tbody></table></div>`};
 
-V.mistakes=()=>{const f=+(sessionStorage.getItem('mf')||0);let qs=D.questions.filter(q=>qp(q.id).wr&&!qp(q.id).m);const all=qs.length;if(f)qs=qs.filter(q=>q.ch===f);
- const mastered=D.questions.filter(q=>qp(q.id).m).length;
+V.mistakes=()=>{const f=+(sessionStorage.getItem('mf')||0);let qs=allQ().filter(q=>qp(q.id).wr&&!qp(q.id).m);const all=qs.length;if(f)qs=qs.filter(q=>q.ch===f);
+ const mastered=allQ().filter(q=>qp(q.id).m).length;
  return `<h1 class="pg">Sổ tay câu hỏi sai</h1><p class="mute">Câu trả lời sai được tự động lưu ở đây. Một câu rời sổ tay khi bạn trả lời đúng ${MASTER} lần liên tiếp, bấm “Đã nắm vững” hoặc xóa khỏi danh sách. Đã nắm vững: ${mastered} câu.</p>
  <div class="row sec"><select id="mf" style="width:auto"><option value="0">Tất cả chương (${all})</option>${D.chapters.map(c=>`<option value="${c.n}" ${f===c.n?'selected':''}>Chương ${c.n}. ${esc(c.name)}</option>`).join('')}</select>
  <button class="btn pri" id="redoAll" ${qs.length?'':'disabled'}>Làm lại toàn bộ (${qs.length})</button></div>
@@ -464,7 +477,7 @@ V.mistakes=()=>{const f=+(sessionStorage.getItem('mf')||0);let qs=D.questions.fi
   <div class="row" style="margin-top:12px"><button class="btn sm pri" data-redo="${q.id}">Làm lại câu này</button><button class="btn sm" data-master="${q.id}">Đã nắm vững</button><button class="btn sm" data-rm="${q.id}">Xóa khỏi danh sách</button></div></details>`}).join('')}</div>`
  :`<div class="card empty sec"><h2>Sổ tay đang trống</h2><p class="mute">${all?'Không có câu sai trong chương này.':'Bạn chưa trả lời sai câu nào – hoặc đã nắm vững tất cả.'}</p><a class="btn pri" href="#chapters">Ôn tập tiếp</a></div>`}`};
 
-V.stats=()=>{const a=allStat(),T=D.questions.length,sessions=S.hist.length;
+V.stats=()=>{const a=allStat(),T=poolQ().length,sessions=S.hist.length;
  const days=[];for(let i=13;i>=0;i--){const d=new Date();d.setDate(d.getDate()-i);const k=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');days.push([k,S.days[k]||{n:0,c:0}])}
  const mx=Math.max(1,...days.map(d=>d[1].n));
  return `<h1 class="pg">Thống kê tiến độ</h1><div class="grid g3 sec">
@@ -478,7 +491,7 @@ V.stats=()=>{const a=allStat(),T=D.questions.length,sessions=S.hist.length;
  <div class="row"><button class="btn" id="exp">Sao chép dữ liệu</button><button class="btn" id="expCsv">Sao chép bảng kết quả (CSV)</button><button class="btn" id="imp">Nhập dữ liệu</button><button class="btn" id="reset">Xóa toàn bộ tiến độ</button></div></div>`};
 
 function searchQs(){const s=JSON.parse(sessionStorage.getItem('sq')||'{}');const norm=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/đ/g,'d').replace(/Đ/g,'D').toLowerCase();
- const nt=norm((s.t||'').trim());return [s,D.questions.filter(q=>(!s.ch||q.ch===+s.ch)&&(!s.d||q.d===+s.d)&&(!s.st||q.st===s.st)&&(!s.f||qp(q.id).f)&&(!nt||norm(q.q+' '+(q.o||[]).join(' ')+' '+q.tp+' '+q.law+' '+(q.model||'')).includes(nt)))]}
+ const nt=norm((s.t||'').trim());return [s,poolQ().filter(q=>(!s.ch||q.ch===+s.ch)&&(!s.d||q.d===+s.d)&&(!s.st||q.st===s.st)&&(!s.f||qp(q.id).f)&&(!nt||norm(q.q+' '+(q.o||[]).join(' ')+' '+q.tp+' '+q.law+' '+(q.model||'')).includes(nt)))]}
 V.search=()=>{const [s,qs]=searchQs();
  return `<h1 class="pg">Tìm kiếm câu hỏi</h1><form class="card grid" id="sf" style="gap:12px"><input type="text" id="st" placeholder="Nhập từ khóa (gõ không dấu cũng được), ví dụ: xoay oc, cái đơn nhất, nhà nước…" value="${esc(s.t||'')}">
  <div class="grid g3"><select id="sch"><option value="">Tất cả chương</option>${D.chapters.map(c=>`<option value="${c.n}" ${+s.ch===c.n?'selected':''}>Chương ${c.n}. ${esc(c.name)}</option>`).join('')}</select>
@@ -491,7 +504,7 @@ V.search=()=>{const [s,qs]=searchQs();
 V.about=()=>{const st={},ty={};for(const q of D.questions){st[q.st]=(st[q.st]||0)+1;ty[tyOf(q)]=(ty[tyOf(q)]||0)+1}
  const tot=D.exams.reduce((s,e)=>s+e.items.length,0);const rv=D.questions.filter(q=>q.st!=='v');const NOTE=['B18','K28'];
  return `<h1 class="pg">Kiểm kê ngân hàng câu hỏi</h1><p class="mute">Toàn bộ câu hỏi được trích từ tài liệu của môn (không có câu tự tạo). Đáp án được đối chiếu với giáo trình 2021 và slide Chương 1, 2; câu còn mâu thuẫn được gắn nhãn rõ ràng.</p>
- <div class="grid g3 sec">${[[9,'Tài liệu đã đọc (giáo trình, 2 slide, đề thi 1494, 5 bộ câu hỏi/bài LMS)'],[tot,'Lượt câu hỏi trích xuất'],[D.questions.length,'Câu hỏi duy nhất (sau khi gộp '+(tot-D.questions.length)+' câu trùng)'],[st.v||0,'Câu có đáp án đã kiểm chứng'],[(st.r||0)+(st.old||0),'Câu cần kiểm tra lại'],[D.exams.length,'Nguồn câu hỏi']].map(([v,l])=>`<div class="card"><div class="kpi">${v}</div><span class="small mute">${l}</span></div>`).join('')}</div>
+ <div class="grid g3 sec">${[[10,'Tài liệu đã đọc (giáo trình, 2 slide, đề thi 1494, Tài liệu học tập ĐHBK, 5 bộ câu hỏi/bài LMS)'],[tot,'Lượt câu hỏi trích xuất'],[D.questions.length,'Câu hỏi duy nhất (sau khi gộp '+(tot-D.questions.length)+' câu trùng)'],[st.v||0,'Câu có đáp án đã kiểm chứng'],[(st.r||0)+(st.old||0),'Câu cần kiểm tra lại'],[D.exams.length,'Nguồn câu hỏi']].map(([v,l])=>`<div class="card"><div class="kpi">${v}</div><span class="small mute">${l}</span></div>`).join('')}</div>
  <div class="grid g2 sec"><div class="card scroll"><h2>Theo chương</h2><table><thead><tr><th>Chương</th><th>Số câu</th></tr></thead><tbody>${D.chapters.map(c=>`<tr><td>${c.n}. ${esc(c.full)}</td><td>${qsOf(c.n).length}</td></tr>`).join('')}</tbody></table>
  <p class="small mute">Loại câu: ${Object.entries(ty).map(([k,v])=>TY[k]+' '+v).join(' · ')}</p></div>
  <div class="card scroll"><h2>Theo nguồn</h2><table><thead><tr><th>Nguồn</th><th>Câu</th><th>Ghi chú</th></tr></thead><tbody>${D.exams.map(e=>`<tr><td>${esc(e.name)}<br><span class="small mute">${esc(e.file)}</span></td><td>${e.items.length}</td><td class="small">${esc(e.note)}</td></tr>`).join('')}</tbody></table></div></div>
@@ -501,6 +514,7 @@ V.about=()=>{const st={},ty={};for(const q of D.questions){st[q.st]=(st[q.st]||0
  <li>Đề thi cuối kỳ HK3/2023–2024 (mã đề 1494, ảnh chụp 4 trang) được chép lại đủ 40 câu: 33 câu mới, 7 câu trùng ngân hàng. Đề không kèm đáp án nên đáp án được xác định theo giáo trình; 3 câu chưa chắc chắn (B38, B44, B49) được gắn nhãn “Cần kiểm tra lại”. Cấu trúc đề này được dùng cho chức năng “Đề thi thử”.</li>
  <li>Bài LMS lớp CC06 (40/40) trùng toàn bộ với bài LMS 40 câu, khác thứ tự; 40/40 đáp án khớp.</li>
  <li>100 câu trắc nghiệm cuối “Tài liệu học tập” của ĐHBK (tr.201–221, ảnh chụp) được chép lại đủ 100 câu và trộn vào ngân hàng theo chương: 92 câu mới (Chương 1: 26, Chương 2: 30, Chương 3: 36), 5 câu trùng câu đã có, 3 câu trùng bộ P03 nên các câu P03 này nay có đủ phương án A–D. Sách không kèm đáp án: đáp án xác định theo giáo trình, câu chưa chắc chắn được gắn nhãn “Cần kiểm tra lại”.</li>
+ <li>Ngoài ngân hàng có nguồn, website có ${D.gen.length} <b>câu tự tạo</b> (Claude soạn dựa trên giáo trình, theo kiểu ra đề của đề 1494 và Tài liệu học tập ĐHBK). Các câu này lưu riêng, mang nhãn “Câu tự tạo”, không tính vào các số liệu kiểm kê ở trang này và chỉ được trộn vào ôn tập khi bạn bật ô “Trộn câu tự tạo”.</li>
  <li>18 câu tự luận lấy từ mục “Câu hỏi ôn tập” cuối mỗi chương của giáo trình; đáp án mẫu là dàn ý tóm tắt từ giáo trình, ghi số trang.</li></ul></div>
  <div class="card sec scroll"><h2>Danh sách cần kiểm tra thủ công (${rv.length+NOTE.length})</h2><table class="stack"><thead><tr><th>Mã</th><th>Trạng thái</th><th>Nguồn</th><th>Lý do</th></tr></thead><tbody>${rv.concat(NOTE.map(id=>QM[id]).filter(Boolean)).map(q=>`<tr><td><button class="btn sm" data-redo="${q.id}">${q.id}</button></td><td><span class="chip ${ST[q.st][0]}">${q.st==='v'?'Đáp án đúng – lưu ý đề':ST[q.st][1]}</span></td><td class="small">${esc(srcText(q))}</td><td class="small">${esc(q.nt||'')}</td></tr>`).join('')}</tbody></table></div>`};
 V.account=()=>{const sbOn=!!(window.MLN_CONFIG||{}).supabaseUrl;
@@ -549,24 +563,26 @@ app.addEventListener('click',e=>{const t=e.target.closest('button,[data-go]');if
  if(t.id==='showModel'){if(SS.submitted)return;const id=SS.ids[SS.i];SS.notes[id]=$('#note')?.value||'';SS.done[id]=true;setResume(SS);save();render();return}
  if(t.dataset.self!=null){if(SS.submitted)return;const id=SS.ids[SS.i];if(SS.self[id]!=null)return;SS.self[id]=+t.dataset.self;record(QM[id],t.dataset.self==='1');setResume(SS);save();render();return}
  if(t.id==='mockBtn'){startMock();return}
+ if(t.id==='mockgBtn'){startMock('mockg');return}
  if(t.dataset.exam){if(t.dataset.exam==='mock'&&!EX.mock){startMock();return}startExam(t.dataset.exam);return}if(t.dataset.practice){startExam(t.dataset.practice,true);return}
  if(t.id==='review'){SS.review=true;SS.i=0;nav('#quiz');return}
  if(t.dataset.rv!=null){SS.review=true;SS.i=+t.dataset.rv;nav('#quiz');return}
  if(t.id==='retryWrong'){const ids=SS.mode==='exam'?SS.ids.filter(id=>SS.ans[id]!==QM[id].a):SS.ids.filter(id=>!SS.done[id]||!isOk(id));newSession({mode:'practice',label:'Luyện lại câu sai – '+SS.label.replace(/^Luyện lại câu sai – /,''),ids,back:SS.mode==='exam'?'#exams':SS.back});return}
  if(t.dataset.redo){newSession({mode:'practice',label:'Làm lại câu '+t.dataset.redo,ids:[t.dataset.redo],back:location.hash});return}
- if(t.id==='redoAll'){const f=+(sessionStorage.getItem('mf')||0);newSession({mode:'practice',label:'Sổ tay câu sai',ids:D.questions.filter(q=>qp(q.id).wr&&!qp(q.id).m&&(!f||q.ch===f)).map(q=>q.id),back:'#mistakes'});return}
+ if(t.id==='redoAll'){const f=+(sessionStorage.getItem('mf')||0);newSession({mode:'practice',label:'Sổ tay câu sai',ids:allQ().filter(q=>qp(q.id).wr&&!qp(q.id).m&&(!f||q.ch===f)).map(q=>q.id),back:'#mistakes'});return}
  if(t.dataset.master){const p=S.q[t.dataset.master];if(p){p.m=true;save();toast('Đã chuyển sang “đã nắm vững”')}route();return}
  if(t.dataset.rm){const id=t.dataset.rm;dialog(`<h2>Xóa câu ${esc(id)} khỏi sổ tay?</h2><p class="small mute">Lịch sử làm bài của câu này vẫn được giữ trong thống kê.</p><div class="row"><button class="btn pri" data-yes>Xóa khỏi sổ tay</button><button class="btn" data-no>Hủy</button></div>`,()=>{const p=S.q[id];if(p){p.wr=false;p.sk=0;save();toast('Đã xóa khỏi sổ tay')}route()});return}
  if(t.dataset.topic){const ids=qsOf(+t.dataset.ch).filter(q=>q.tp===t.dataset.topic).map(q=>q.id);newSession({mode:'practice',label:t.dataset.topic,ids,back:'#learn-'+t.dataset.ch});return}
  if(t.id==='practiceFound'){readSearch();const ids=searchQs()[1].map(q=>q.id);newSession({mode:'practice',label:'Kết quả tìm kiếm',ids,back:'#search'});return}
  if(t.id==='exp'){copy(JSON.stringify(S),'Đã sao chép dữ liệu tiến độ');return}
- if(t.id==='expCsv'){const rows=[['ma','chuong','chu_de','so_lan','so_lan_dung','lan_gan_nhat','nam_vung']];for(const q of D.questions){const p=qp(q.id);if(p.n)rows.push([q.id,q.ch,q.tp,p.n,p.c||0,p.last?'dung':'sai',p.m?'co':''])}copy(rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n'),'Đã sao chép bảng kết quả');return}
+ if(t.id==='expCsv'){const rows=[['ma','chuong','chu_de','so_lan','so_lan_dung','lan_gan_nhat','nam_vung']];for(const q of allQ()){const p=qp(q.id);if(p.n)rows.push([q.id,q.ch,q.tp,p.n,p.c||0,p.last?'dung':'sai',p.m?'co':''])}copy(rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(',')).join('\n'),'Đã sao chép bảng kết quả');return}
  if(t.id==='imp'){dialog(`<h2>Nhập dữ liệu</h2><p class="small mute">Dán dữ liệu đã sao chép. Dữ liệu sẽ được gộp với tiến độ hiện tại.</p><textarea id="impt"></textarea><div class="row" style="margin-top:10px"><button class="btn pri" data-yes>Nhập</button><button class="btn" data-no>Hủy</button></div>`,d=>{try{const x=JSON.parse(d.querySelector('#impt').value);if(x.v!==1)throw 0;S=merge(S,x);save();toast('Đã nhập dữ liệu');route()}catch(e){toast('Dữ liệu không hợp lệ')}});return}
  if(t.id==='reset'){dialog(`<h2>Xóa toàn bộ tiến độ?</h2><p>Mọi lịch sử, sổ tay câu sai và thống kê sẽ bị xóa. Không thể hoàn tác.</p><div class="row"><button class="btn pri" data-yes>Xóa</button><button class="btn" data-no>Hủy</button></div>`,()=>{const keepPrefs=S.prefs;S=blank();S.prefs=keepPrefs;S.rt=Date.now();SS=null;save();toast('Đã xóa toàn bộ tiến độ');route()});return}
  if(t.id==='sbOut'){sb.auth.signOut();return}
  if(t.dataset.act){e.preventDefault();if(!authBusy)sbAuth(t.dataset.act);return}
 });
 app.addEventListener('change',e=>{const t=e.target;
+ if(t.id==='mix'){S.prefs.mix=t.checked;save();const y=scrollY;route();scrollTo(0,y);toast(t.checked?'Đã bật trộn câu tự tạo vào ôn theo chương và đề thi thử':'Chỉ dùng ngân hàng câu hỏi có nguồn');return}
  if(t.id==='hideExp'){S.prefs.hideExp=t.checked;if(SS)SS.showExp={};save();render()}
  if(t.id==='shuf'){S.prefs.shuffle=t.checked;save();toast(t.checked?'Lượt ôn sau sẽ đảo thứ tự phương án':'Đã tắt đảo phương án')}
  if(t.id==='mf'){sessionStorage.setItem('mf',t.value);route()}});
@@ -588,7 +604,7 @@ addEventListener('hashchange',()=>{if(location.hash==='#quiz'&&!SS){const r=clea
 
 /* ---------- khởi động ---------- */
 (async()=>{try{D=await loadBank()}catch(e){app.innerHTML=`<div class="card empty"><h2>Không tải được ngân hàng câu hỏi</h2><p class="mute">${esc(e.message)}</p><button class="btn pri" onclick="location.reload()">Thử lại</button></div>`;return}
- for(const q of D.questions)QM[q.id]=q;for(const e of D.exams)EX[e.id]=e;
+ D.gen=D.gen||[];D.genExams=D.genExams||[];for(const q of D.questions.concat(D.gen))QM[q.id]=q;for(const e of D.exams.concat(D.genExams))EX[e.id]=e;
  const l=loadLocal();if(l)S=l;
  syncSession();
  route();

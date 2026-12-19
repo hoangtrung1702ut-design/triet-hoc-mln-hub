@@ -1,0 +1,3295 @@
+[
+ {
+  "id": "TK01",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Điền vào chỗ trống: “Triết học là hệ thống quan điểm …… về thế giới và vị trí con người trong thế giới đó”.",
+  "o": [
+   "khoa học cụ thể",
+   "lý luận chung nhất",
+   "kinh nghiệm phổ biến",
+   "tôn giáo, thần bí"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Định nghĩa trong giáo trình (tr.12): triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới đó.",
+  "w": [
+   "Sai: không khớp với luận điểm “lý luận chung nhất”.",
+   "Đúng. Triết học = hệ thống quan điểm LÝ LUẬN CHUNG NHẤT.",
+   "Sai: không khớp với luận điểm “lý luận chung nhất”.",
+   "Sai: không khớp với luận điểm “lý luận chung nhất”."
+  ],
+  "k": "Triết học = hệ thống quan điểm LÝ LUẬN CHUNG NHẤT.",
+  "law": "Khái niệm triết học",
+  "ref": [
+   [
+    "GT",
+    12
+   ],
+   [
+    "GT",
+    13
+   ]
+  ]
+ },
+ {
+  "id": "TK02",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thế giới quan là khái niệm triết học chỉ hệ thống các …… xác định về thế giới và về vị trí của con người trong thế giới đó.",
+  "o": [
+   "học thuyết chính trị, pháp quyền, đạo đức",
+   "phong tục, tập quán, thói quen, kinh nghiệm",
+   "tri thức, quan điểm, tình cảm, niềm tin, lý tưởng",
+   "khái niệm, phạm trù, quy luật, nguyên lý"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Định nghĩa thế giới quan (giáo trình tr.15). Bẫy: “khái niệm, phạm trù, quy luật” là công cụ diễn đạt của triết học, không phải định nghĩa thế giới quan.",
+  "w": [
+   "Sai: không khớp với luận điểm “tri thức, quan điểm, tình cảm, niềm tin, lý tưởng”.",
+   "Sai: không khớp với luận điểm “tri thức, quan điểm, tình cảm, niềm tin, lý tưởng”.",
+   "Đúng. Thế giới quan: tri thức – quan điểm – tình cảm – niềm tin – lý tưởng.",
+   "Sai: không khớp với luận điểm “tri thức, quan điểm, tình cảm, niềm tin, lý tưởng”."
+  ],
+  "k": "Thế giới quan: tri thức – quan điểm – tình cảm – niềm tin – lý tưởng.",
+  "law": "Thế giới quan",
+  "ref": [
+   [
+    "GT",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "TK03",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong các thành phần chủ yếu của thế giới quan (tri thức, niềm tin, lý tưởng), thành phần là cơ sở trực tiếp hình thành thế giới quan là:",
+  "o": [
+   "Tình cảm",
+   "Niềm tin",
+   "Lý tưởng",
+   "Tri thức"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.16): “tri thức là cơ sở trực tiếp hình thành thế giới quan”, nhưng chỉ gia nhập thế giới quan khi đã được kiểm nghiệm ít nhiều trong thực tiễn.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tri thức”.",
+   "Sai: không khớp với luận điểm “Tri thức”.",
+   "Sai: không khớp với luận điểm “Tri thức”.",
+   "Đúng. Tri thức – cơ sở trực tiếp của thế giới quan."
+  ],
+  "k": "Tri thức – cơ sở trực tiếp của thế giới quan.",
+  "law": "Thế giới quan",
+  "ref": [
+   [
+    "GT",
+    16
+   ]
+  ]
+ },
+ {
+  "id": "TK04",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ba hình thức chủ yếu của thế giới quan được giáo trình nêu là:",
+  "o": [
+   "Thế giới quan cá nhân, thế giới quan giai cấp và thế giới quan dân tộc",
+   "Thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học",
+   "Thế giới quan duy vật, thế giới quan duy tâm và thế giới quan nhị nguyên",
+   "Thế giới quan huyền thoại, thế giới quan tôn giáo và thế giới quan nghệ thuật"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.16): ba hình thức chủ yếu là tôn giáo, khoa học, triết học; ngoài ra còn có thế giới quan huyền thoại (tiêu biểu là thần thoại Hy Lạp).",
+  "w": [
+   "Sai: không khớp với luận điểm “Thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học”.",
+   "Đúng. Ba hình thức chủ yếu: tôn giáo – khoa học – triết học (+ huyền thoại).",
+   "Sai: không khớp với luận điểm “Thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học”.",
+   "Sai: không khớp với luận điểm “Thế giới quan tôn giáo, thế giới quan khoa học và thế giới quan triết học”."
+  ],
+  "k": "Ba hình thức chủ yếu: tôn giáo – khoa học – triết học (+ huyền thoại).",
+  "law": "Các hình thức thế giới quan",
+  "ref": [
+   [
+    "GT",
+    16
+   ]
+  ]
+ },
+ {
+  "id": "TK05",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Chủ nghĩa duy tâm khách quan khác chủ nghĩa duy tâm chủ quan ở chỗ:",
+  "o": [
+   "Coi tinh thần khách quan có trước và tồn tại độc lập với con người là bản nguyên của thế giới",
+   "Thừa nhận vật chất có trước, ý thức có sau",
+   "Cho rằng thế giới chỉ là phức hợp những cảm giác của cá nhân",
+   "Phủ nhận tính thứ nhất của ý thức"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.19): duy tâm khách quan cũng thừa nhận tính thứ nhất của ý thức, nhưng đó là thứ tinh thần khách quan có trước và tồn tại độc lập với con người (ý niệm tuyệt đối, lý tính thế giới…).",
+  "w": [
+   "Đúng. Duy tâm khách quan: tinh thần KHÁCH QUAN (ý niệm, lý tính thế giới) có trước.",
+   "Sai: không khớp với luận điểm “Coi tinh thần khách quan có trước và tồn tại độc lập với con người là bản nguyên của thế giới”.",
+   "Sai: không khớp với luận điểm “Coi tinh thần khách quan có trước và tồn tại độc lập với con người là bản nguyên của thế giới”.",
+   "Sai: không khớp với luận điểm “Coi tinh thần khách quan có trước và tồn tại độc lập với con người là bản nguyên của thế giới”."
+  ],
+  "k": "Duy tâm khách quan: tinh thần KHÁCH QUAN (ý niệm, lý tính thế giới) có trước.",
+  "law": "Chủ nghĩa duy tâm khách quan",
+  "ref": [
+   [
+    "GT",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "TK06",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chủ nghĩa duy vật siêu hình thể hiện rõ ở các nhà triết học thuộc giai đoạn:",
+  "o": [
+   "Thời Trung cổ",
+   "Thời cổ đại",
+   "Thế kỷ XV đến thế kỷ XVIII",
+   "Cuối thế kỷ XIX – đầu thế kỷ XX"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.19): chủ nghĩa duy vật siêu hình là hình thức cơ bản thứ hai, thể hiện khá rõ ở các nhà triết học thế kỷ XV đến thế kỷ XVIII.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thế kỷ XV đến thế kỷ XVIII”.",
+   "Sai: không khớp với luận điểm “Thế kỷ XV đến thế kỷ XVIII”.",
+   "Đúng. Duy vật siêu hình: thế kỷ XV–XVIII.",
+   "Sai: không khớp với luận điểm “Thế kỷ XV đến thế kỷ XVIII”."
+  ],
+  "k": "Duy vật siêu hình: thế kỷ XV–XVIII.",
+  "law": "Các hình thức của chủ nghĩa duy vật",
+  "ref": [
+   [
+    "GT",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "TK07",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Việc đồng nhất vật chất với một hay một vài chất cụ thể (nước, lửa, không khí…) là đặc điểm của:",
+  "o": [
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật chất phác thời cổ đại",
+   "Chủ nghĩa duy vật siêu hình",
+   "Chủ nghĩa duy tâm khách quan"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.19): chủ nghĩa duy vật chất phác thừa nhận tính thứ nhất của vật chất nhưng đồng nhất vật chất với một hay một số chất cụ thể; tuy ngây thơ, chất phác nhưng không viện đến thần linh để giải thích thế giới.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật chất phác thời cổ đại”.",
+   "Đúng. Duy vật chất phác: vật chất = một chất cụ thể (nước, lửa, khí…).",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật chất phác thời cổ đại”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật chất phác thời cổ đại”."
+  ],
+  "k": "Duy vật chất phác: vật chất = một chất cụ thể (nước, lửa, khí…).",
+  "law": "Các hình thức của chủ nghĩa duy vật",
+  "ref": [
+   [
+    "GT",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "TK08",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhà triết học nào đã nghi ngờ cả bản thân sự tồn tại khách quan của các sự vật, hiện tượng?",
+  "o": [
+   "Phoiơbắc",
+   "Đêmôcrít",
+   "Hium",
+   "Hêghen"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.21): các đại biểu của thuyết hoài nghi nghi ngờ khả năng nhận thức của con người, “thậm chí có người (như Hium) đã nghi ngờ cả bản thân sự tồn tại khách quan của các sự vật, hiện tượng”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Hium”.",
+   "Sai: không khớp với luận điểm “Hium”.",
+   "Đúng. Hium – hoài nghi cả sự tồn tại khách quan của sự vật.",
+   "Sai: không khớp với luận điểm “Hium”."
+  ],
+  "k": "Hium – hoài nghi cả sự tồn tại khách quan của sự vật.",
+  "law": "Thuyết hoài nghi",
+  "ref": [
+   [
+    "GT",
+    21
+   ]
+  ]
+ },
+ {
+  "id": "TK09",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ph. Ăngghen phê phán phương pháp siêu hình: chỉ nhìn thấy những sự vật riêng biệt mà quên mất mối liên hệ qua lại giữa chúng, “chỉ nhìn thấy cây mà không thấy ……”.",
+  "o": [
+   "rừng",
+   "quả",
+   "gốc",
+   "lá"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Câu nổi tiếng của Ph. Ăngghen (giáo trình tr.22–23) về hạn chế của phương pháp siêu hình: nhìn sự vật cô lập, tĩnh tại.",
+  "w": [
+   "Đúng. Siêu hình: “thấy cây mà không thấy rừng”.",
+   "Sai: không khớp với luận điểm “rừng”.",
+   "Sai: không khớp với luận điểm “rừng”.",
+   "Sai: không khớp với luận điểm “rừng”."
+  ],
+  "k": "Siêu hình: “thấy cây mà không thấy rừng”.",
+  "law": "Phương pháp siêu hình",
+  "ref": [
+   [
+    "GT",
+    23
+   ]
+  ]
+ },
+ {
+  "id": "TK10",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu chuyện “Thầy bói xem voi” (mỗi người sờ một bộ phận rồi khẳng định con voi chỉ như thế) phản ánh cách nhìn:",
+  "o": [
+   "Duy vật biện chứng",
+   "Lịch sử – cụ thể",
+   "Biện chứng, toàn diện",
+   "Siêu hình, phiến diện"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Mỗi người tuyệt đối hóa một bộ phận, không thấy chỉnh thể và mối liên hệ – đúng đặc trưng của phương pháp siêu hình mà Ăngghen gọi là “thấy cây mà không thấy rừng” (tr.23). Ví dụ câu chuyện là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Siêu hình, phiến diện”.",
+   "Sai: không khớp với luận điểm “Siêu hình, phiến diện”.",
+   "Sai: không khớp với luận điểm “Siêu hình, phiến diện”.",
+   "Đúng. Tuyệt đối hóa một bộ phận → siêu hình, phiến diện."
+  ],
+  "k": "Tuyệt đối hóa một bộ phận → siêu hình, phiến diện.",
+  "law": "Phương pháp siêu hình",
+  "ref": [
+   [
+    "GT",
+    22
+   ],
+   [
+    "GT",
+    23
+   ]
+  ]
+ },
+ {
+  "id": "TK11",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo giáo trình, cơ sở chủ yếu nhất cho sự ra đời triết học Mác là:",
+  "o": [
+   "Thực tiễn cách mạng của giai cấp vô sản",
+   "Thiên tài của C. Mác và Ph. Ăngghen",
+   "Triết học cổ điển Đức",
+   "Ba phát minh lớn của khoa học tự nhiên"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.25): “Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác”. Triết học cổ điển Đức là nguồn gốc lý luận trực tiếp – bẫy thường gặp.",
+  "w": [
+   "Đúng. Cơ sở chủ yếu nhất: thực tiễn cách mạng của giai cấp vô sản.",
+   "Sai: không khớp với luận điểm “Thực tiễn cách mạng của giai cấp vô sản”.",
+   "Sai: không khớp với luận điểm “Thực tiễn cách mạng của giai cấp vô sản”.",
+   "Sai: không khớp với luận điểm “Thực tiễn cách mạng của giai cấp vô sản”."
+  ],
+  "k": "Cơ sở chủ yếu nhất: thực tiễn cách mạng của giai cấp vô sản.",
+  "law": "Điều kiện kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "TK12",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Những đại biểu xuất sắc của kinh tế chính trị học cổ điển Anh mà C. Mác kế thừa và cải tạo là:",
+  "o": [
+   "Xanh Ximông và Phuriê",
+   "Hêghen và Phoiơbắc",
+   "A. Xmít và Đ. Ricácđô",
+   "Rơnghen và Tômxơn"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.27): kinh tế chính trị học cổ điển Anh với đại biểu xuất sắc là Adam Smith (A. Xmít) và David Ricardo (Đ. Ricácđô). Hêghen, Phoiơbắc – triết học cổ điển Đức; Xanh Ximông, Phuriê – chủ nghĩa xã hội không tưởng Pháp.",
+  "w": [
+   "Sai: không khớp với luận điểm “A. Xmít và Đ. Ricácđô”.",
+   "Sai: không khớp với luận điểm “A. Xmít và Đ. Ricácđô”.",
+   "Đúng. Kinh tế chính trị cổ điển Anh: A. Xmít, Đ. Ricácđô.",
+   "Sai: không khớp với luận điểm “A. Xmít và Đ. Ricácđô”."
+  ],
+  "k": "Kinh tế chính trị cổ điển Anh: A. Xmít, Đ. Ricácđô.",
+  "law": "Nguồn gốc lý luận",
+  "ref": [
+   [
+    "GT",
+    27
+   ]
+  ]
+ },
+ {
+  "id": "TK13",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Tác phẩm được Ph. Ăngghen đánh giá là “văn kiện đầu tiên chứa đựng mầm mống thiên tài của một thế giới quan mới” là:",
+  "o": [
+   "Luận cương về Phoiơbắc",
+   "Tư bản",
+   "Hệ tư tưởng Đức",
+   "Tuyên ngôn của Đảng Cộng sản"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.32): năm 1845 Luận cương về Phoiơbắc ra đời; tư tưởng xuyên suốt là vai trò quyết định của thực tiễn.",
+  "w": [
+   "Đúng. Luận cương về Phoiơbắc (1845) – mầm mống thiên tài của thế giới quan mới.",
+   "Sai: không khớp với luận điểm “Luận cương về Phoiơbắc”.",
+   "Sai: không khớp với luận điểm “Luận cương về Phoiơbắc”.",
+   "Sai: không khớp với luận điểm “Luận cương về Phoiơbắc”."
+  ],
+  "k": "Luận cương về Phoiơbắc (1845) – mầm mống thiên tài của thế giới quan mới.",
+  "law": "Các thời kỳ hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "TK14",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "V.I. Lênin đưa ra định nghĩa kinh điển về vật chất trong tác phẩm:",
+  "o": [
+   "Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán",
+   "Bút ký triết học",
+   "Nhà nước và cách mạng",
+   "Sáng kiến vĩ đại"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.59): “Trong tác phẩm Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán, V.I. Lênin đã đưa ra định nghĩa về vật chất…”. “Sáng kiến vĩ đại” chứa định nghĩa giai cấp.",
+  "w": [
+   "Đúng. Định nghĩa vật chất – Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán”."
+  ],
+  "k": "Định nghĩa vật chất – Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán.",
+  "law": "Giai đoạn Lênin",
+  "ref": [
+   [
+    "GT",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "TK15",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Từ mối quan hệ giữa vật chất và ý thức, triết học Mác – Lênin rút ra nguyên tắc phương pháp luận:",
+  "o": [
+   "Chỉ dựa vào kinh nghiệm thực tiễn",
+   "Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan",
+   "Đề cao tuyệt đối vai trò của ý chí",
+   "Lấy ý muốn chủ quan làm xuất phát điểm"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.83): nguyên tắc phương pháp luận là tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”.",
+   "Đúng. Tôn trọng khách quan + phát huy năng động chủ quan.",
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”.",
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”."
+  ],
+  "k": "Tôn trọng khách quan + phát huy năng động chủ quan.",
+  "law": "Chức năng phương pháp luận",
+  "ref": [
+   [
+    "GT",
+    83
+   ]
+  ]
+ },
+ {
+  "id": "TK16",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo giáo trình, công cuộc đổi mới toàn diện xã hội theo định hướng xã hội chủ nghĩa ở Việt Nam được mở đường bằng:",
+  "o": [
+   "Đổi mới tư duy lý luận",
+   "Đổi mới giáo dục – đào tạo",
+   "Đổi mới quan hệ đối ngoại",
+   "Đổi mới hệ thống chính trị"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.53): công cuộc đổi mới “được mở đường bằng đổi mới tư duy lý luận, trong đó có vai trò của triết học Mác – Lênin”.",
+  "w": [
+   "Đúng. Đổi mới được mở đường bằng đổi mới tư duy lý luận.",
+   "Sai: không khớp với luận điểm “Đổi mới tư duy lý luận”.",
+   "Sai: không khớp với luận điểm “Đổi mới tư duy lý luận”.",
+   "Sai: không khớp với luận điểm “Đổi mới tư duy lý luận”."
+  ],
+  "k": "Đổi mới được mở đường bằng đổi mới tư duy lý luận.",
+  "law": "Vai trò triết học Mác – Lênin trong đổi mới",
+  "ref": [
+   [
+    "GT",
+    53
+   ]
+  ]
+ },
+ {
+  "id": "TK17",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một người cho rằng “mọi thứ tồn tại chỉ vì tôi cảm nhận được nó, không ai cảm nhận thì nó không tồn tại”. Quan điểm này thuộc lập trường:",
+  "o": [
+   "Duy tâm chủ quan",
+   "Duy tâm khách quan",
+   "Duy vật biện chứng",
+   "Duy vật siêu hình"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Coi sự tồn tại của sự vật phụ thuộc cảm giác của cá nhân là duy tâm chủ quan (giáo trình tr.19: sự vật chỉ là “phức hợp của những cảm giác”).",
+  "w": [
+   "Đúng. Tồn tại phụ thuộc cảm giác cá nhân → duy tâm chủ quan.",
+   "Sai: không khớp với luận điểm “Duy tâm chủ quan”.",
+   "Sai: không khớp với luận điểm “Duy tâm chủ quan”.",
+   "Sai: không khớp với luận điểm “Duy tâm chủ quan”."
+  ],
+  "k": "Tồn tại phụ thuộc cảm giác cá nhân → duy tâm chủ quan.",
+  "law": "Chủ nghĩa duy vật và chủ nghĩa duy tâm",
+  "ref": [
+   [
+    "GT",
+    18
+   ],
+   [
+    "GT",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "TK18",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 3,
+  "q": "V.I. Lênin khẳng định: chỉ có những cái con người chưa biết chứ không có cái gì không thể biết. Luận điểm này thể hiện lập trường:",
+  "o": [
+   "Khả tri luận (thuyết có thể biết)",
+   "Duy tâm chủ quan",
+   "Bất khả tri luận",
+   "Hoài nghi luận"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.119): triết học Mác – Lênin khẳng định khả năng nhận thức thế giới; Lênin: “chỉ có những cái mà con người chưa biết chứ không có cái gì không thể biết”.",
+  "w": [
+   "Đúng. Không có gì không thể biết, chỉ có cái chưa biết → khả tri.",
+   "Sai: không khớp với luận điểm “Khả tri luận (thuyết có thể biết)”.",
+   "Sai: không khớp với luận điểm “Khả tri luận (thuyết có thể biết)”.",
+   "Sai: không khớp với luận điểm “Khả tri luận (thuyết có thể biết)”."
+  ],
+  "k": "Không có gì không thể biết, chỉ có cái chưa biết → khả tri.",
+  "law": "Thuyết khả tri",
+  "ref": [
+   [
+    "GT",
+    119
+   ]
+  ]
+ },
+ {
+  "id": "TK19",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ba phát minh của khoa học tự nhiên làm tiền đề cho triết học Mác KHÔNG bao gồm:",
+  "o": [
+   "Định luật bảo toàn và chuyển hóa năng lượng",
+   "Thuyết tương đối",
+   "Thuyết tiến hóa của Đácuyn",
+   "Thuyết tế bào"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.27): ba phát minh là định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa. Thuyết tương đối (đầu thế kỷ XX) ra đời sau.",
+  "w": [
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Đúng. Ba phát minh: bảo toàn – chuyển hóa năng lượng; tế bào; tiến hóa.",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng)."
+  ],
+  "k": "Ba phát minh: bảo toàn – chuyển hóa năng lượng; tế bào; tiến hóa.",
+  "law": "Tiền đề khoa học tự nhiên",
+  "ref": [
+   [
+    "GT",
+    27
+   ],
+   [
+    "GT",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "TK20",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Chức năng nào của triết học Mác – Lênin giúp con người nhìn nhận đúng bản chất thế giới và vị trí của mình trong thế giới?",
+  "o": [
+   "Chức năng thế giới quan",
+   "Chức năng phương pháp luận",
+   "Chức năng giáo dục",
+   "Chức năng dự báo"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.47): chức năng thế giới quan định hướng cho con người nhận thức đúng đắn thế giới hiện thực và vị trí của con người trong đó. Chức năng phương pháp luận hướng dẫn cách thức nhận thức và hành động.",
+  "w": [
+   "Đúng. Thế giới quan: nhìn đúng thế giới · Phương pháp luận: cách thức hành động.",
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan”.",
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan”.",
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan”."
+  ],
+  "k": "Thế giới quan: nhìn đúng thế giới · Phương pháp luận: cách thức hành động.",
+  "law": "Chức năng thế giới quan",
+  "ref": [
+   [
+    "GT",
+    47
+   ]
+  ]
+ },
+ {
+  "id": "TK21",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phương pháp biện chứng nhận thức đối tượng:",
+  "o": [
+   "Chỉ thay đổi về số lượng do nguyên nhân bên ngoài",
+   "Trong các mối liên hệ với nhau, ảnh hưởng nhau, ràng buộc nhau",
+   "Ở trạng thái cô lập, tách rời, tĩnh tại",
+   "Theo trực giác chủ quan của chủ thể"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.23): phương pháp biện chứng nhận thức đối tượng trong các mối liên hệ, ràng buộc lẫn nhau, trong sự vận động, phát triển. Các phương án còn lại là đặc trưng của phương pháp siêu hình.",
+  "w": [
+   "Sai: không khớp với luận điểm “Trong các mối liên hệ với nhau, ảnh hưởng nhau, ràng buộc nhau”.",
+   "Đúng. Biện chứng: liên hệ + vận động · Siêu hình: cô lập + tĩnh tại.",
+   "Sai: không khớp với luận điểm “Trong các mối liên hệ với nhau, ảnh hưởng nhau, ràng buộc nhau”.",
+   "Sai: không khớp với luận điểm “Trong các mối liên hệ với nhau, ảnh hưởng nhau, ràng buộc nhau”."
+  ],
+  "k": "Biện chứng: liên hệ + vận động · Siêu hình: cô lập + tĩnh tại.",
+  "law": "Các hình thức phép biện chứng",
+  "ref": [
+   [
+    "GT",
+    23
+   ]
+  ]
+ },
+ {
+  "id": "TB01",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hoàn thành định nghĩa của Lênin: “Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh và ……”.",
+  "o": [
+   "tồn tại phụ thuộc vào ý thức",
+   "tồn tại trong ý niệm tuyệt đối",
+   "do cảm giác của chúng ta sinh ra",
+   "tồn tại không lệ thuộc vào cảm giác"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Nguyên văn định nghĩa vật chất của V.I. Lênin (giáo trình tr.59–60).",
+  "w": [
+   "Sai: không khớp với luận điểm “tồn tại không lệ thuộc vào cảm giác”.",
+   "Sai: không khớp với luận điểm “tồn tại không lệ thuộc vào cảm giác”.",
+   "Sai: không khớp với luận điểm “tồn tại không lệ thuộc vào cảm giác”.",
+   "Đúng. Vật chất … tồn tại KHÔNG LỆ THUỘC vào cảm giác."
+  ],
+  "k": "Vật chất … tồn tại KHÔNG LỆ THUỘC vào cảm giác.",
+  "law": "Định nghĩa vật chất của Lênin",
+  "ref": [
+   [
+    "GT",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "TB02",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Năm 1895, Rơnghen đã phát hiện ra:",
+  "o": [
+   "Tia X",
+   "Hiện tượng phóng xạ của urani",
+   "Điện tử",
+   "Định luật bảo toàn năng lượng"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.57): năm 1895 Rơnghen phát hiện tia X; 1896 Béccơren phát hiện phóng xạ của urani; 1897 Tômxơn phát hiện điện tử.",
+  "w": [
+   "Đúng. 1895 tia X (Rơnghen) · 1896 phóng xạ (Béccơren) · 1897 điện tử (Tômxơn).",
+   "Sai: không khớp với luận điểm “Tia X”.",
+   "Sai: không khớp với luận điểm “Tia X”.",
+   "Sai: không khớp với luận điểm “Tia X”."
+  ],
+  "k": "1895 tia X (Rơnghen) · 1896 phóng xạ (Béccơren) · 1897 điện tử (Tômxơn).",
+  "law": "Khủng hoảng vật lý cuối thế kỷ XIX",
+  "ref": [
+   [
+    "GT",
+    57
+   ]
+  ]
+ },
+ {
+  "id": "TB03",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ph. Ăngghen chia vận động của vật chất thành mấy hình thức cơ bản?",
+  "o": [
+   "6",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.63): năm hình thức cơ bản – cơ học, vật lý, hóa học, sinh học và xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “5”.",
+   "Sai: không khớp với luận điểm “5”.",
+   "Sai: không khớp với luận điểm “5”.",
+   "Đúng. 5 hình thức vận động: cơ – lý – hóa – sinh – xã hội."
+  ],
+  "k": "5 hình thức vận động: cơ – lý – hóa – sinh – xã hội.",
+  "law": "Các hình thức vận động",
+  "ref": [
+   [
+    "GT",
+    63
+   ]
+  ]
+ },
+ {
+  "id": "TB04",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong năm hình thức vận động cơ bản do Ăngghen phân chia, hình thức cao nhất, phức tạp nhất là:",
+  "o": [
+   "Vận động sinh học",
+   "Vận động xã hội",
+   "Vận động hóa học",
+   "Vận động cơ học"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Các hình thức vận động được sắp xếp từ thấp đến cao: cơ học → vật lý → hóa học → sinh học → xã hội (giáo trình tr.63); hình thức cao bao hàm hình thức thấp.",
+  "w": [
+   "Sai: không khớp với luận điểm “Vận động xã hội”.",
+   "Đúng. Vận động xã hội – cao nhất, phức tạp nhất.",
+   "Sai: không khớp với luận điểm “Vận động xã hội”.",
+   "Sai: không khớp với luận điểm “Vận động xã hội”."
+  ],
+  "k": "Vận động xã hội – cao nhất, phức tạp nhất.",
+  "law": "Các hình thức vận động",
+  "ref": [
+   [
+    "GT",
+    63
+   ]
+  ]
+ },
+ {
+  "id": "TB05",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo chủ nghĩa duy vật biện chứng, đứng im là:",
+  "o": [
+   "Trạng thái tương đối, tạm thời của vận động",
+   "Trạng thái tuyệt đối, vĩnh viễn của vật chất",
+   "Hình thức tồn tại cơ bản của vật chất",
+   "Sự chấm dứt hoàn toàn mọi vận động"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.64–65): vận động là tuyệt đối, đứng im là tương đối, tạm thời – là vận động trong thăng bằng, trong sự ổn định tương đối.",
+  "w": [
+   "Đúng. Vận động: tuyệt đối · Đứng im: tương đối, tạm thời.",
+   "Sai: không khớp với luận điểm “Trạng thái tương đối, tạm thời của vận động”.",
+   "Sai: không khớp với luận điểm “Trạng thái tương đối, tạm thời của vận động”.",
+   "Sai: không khớp với luận điểm “Trạng thái tương đối, tạm thời của vận động”."
+  ],
+  "k": "Vận động: tuyệt đối · Đứng im: tương đối, tạm thời.",
+  "law": "Vận động và đứng im",
+  "ref": [
+   [
+    "GT",
+    64
+   ]
+  ]
+ },
+ {
+  "id": "TB06",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo giáo trình, ngôn ngữ là “……” của tư duy, là hiện thực trực tiếp của ý thức.",
+  "o": [
+   "nguồn gốc tự nhiên",
+   "bản chất",
+   "vỏ vật chất",
+   "sản phẩm cá nhân"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.72): ngôn ngữ xuất hiện trở thành “vỏ vật chất” của tư duy; là hiện thực trực tiếp của ý thức.",
+  "w": [
+   "Sai: không khớp với luận điểm “vỏ vật chất”.",
+   "Sai: không khớp với luận điểm “vỏ vật chất”.",
+   "Đúng. Ngôn ngữ = vỏ vật chất của tư duy.",
+   "Sai: không khớp với luận điểm “vỏ vật chất”."
+  ],
+  "k": "Ngôn ngữ = vỏ vật chất của tư duy.",
+  "law": "Ngôn ngữ và ý thức",
+  "ref": [
+   [
+    "GT",
+    72
+   ]
+  ]
+ },
+ {
+  "id": "TB07",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hoàn thành câu của C. Mác: “ý niệm chẳng qua chỉ là vật chất được đem chuyển vào trong đầu óc con người và được …… ở trong đó”.",
+  "o": [
+   "sinh ra",
+   "lưu giữ nguyên vẹn",
+   "sao chép lại",
+   "cải biến đi"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Nguyên văn trích C. Mác trong giáo trình (tr.74), khẳng định ý thức là sự phản ánh sáng tạo hiện thực khách quan.",
+  "w": [
+   "Sai: không khớp với luận điểm “cải biến đi”.",
+   "Sai: không khớp với luận điểm “cải biến đi”.",
+   "Sai: không khớp với luận điểm “cải biến đi”.",
+   "Đúng. Ý thức = vật chất được chuyển vào đầu óc và được CẢI BIẾN đi."
+  ],
+  "k": "Ý thức = vật chất được chuyển vào đầu óc và được CẢI BIẾN đi.",
+  "law": "Bản chất của ý thức",
+  "ref": [
+   [
+    "GT",
+    74
+   ]
+  ]
+ },
+ {
+  "id": "TB08",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Về bản chất, ý thức là:",
+  "o": [
+   "Sản phẩm thuần túy của cá nhân",
+   "Thực thể độc lập sinh ra thế giới",
+   "Một dạng vật chất do bộ óc tiết ra",
+   "Hình ảnh chủ quan của thế giới khách quan"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.74): ý thức là hình ảnh chủ quan của thế giới khách quan – sự phản ánh tích cực, sáng tạo, mang bản chất xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “Hình ảnh chủ quan của thế giới khách quan”.",
+   "Sai: không khớp với luận điểm “Hình ảnh chủ quan của thế giới khách quan”.",
+   "Sai: không khớp với luận điểm “Hình ảnh chủ quan của thế giới khách quan”.",
+   "Đúng. Ý thức = hình ảnh chủ quan của thế giới khách quan."
+  ],
+  "k": "Ý thức = hình ảnh chủ quan của thế giới khách quan.",
+  "law": "Bản chất của ý thức",
+  "ref": [
+   [
+    "GT",
+    74
+   ]
+  ]
+ },
+ {
+  "id": "TB09",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Những hoạt động tâm lý diễn ra bên ngoài sự kiểm soát của ý thức, về thực chất là những tri thức đã thành thói quen, kỹ năng, được gọi là:",
+  "o": [
+   "Tiềm thức",
+   "Ý chí",
+   "Tự ý thức",
+   "Vô thức tập thể"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.77): “Tiềm thức là những hoạt động tâm lý diễn ra bên ngoài sự kiểm soát của ý thức”; thực chất là những tri thức chủ thể đã có từ trước, đã trở thành bản năng, kỹ năng.",
+  "w": [
+   "Đúng. Tiềm thức: hoạt động tâm lý ngoài kiểm soát của ý thức, như kỹ năng, thói quen.",
+   "Sai: không khớp với luận điểm “Tiềm thức”.",
+   "Sai: không khớp với luận điểm “Tiềm thức”.",
+   "Sai: không khớp với luận điểm “Tiềm thức”."
+  ],
+  "k": "Tiềm thức: hoạt động tâm lý ngoài kiểm soát của ý thức, như kỹ năng, thói quen.",
+  "law": "Kết cấu của ý thức",
+  "ref": [
+   [
+    "GT",
+    77
+   ]
+  ]
+ },
+ {
+  "id": "TB10",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quan điểm duy vật biện chứng, máy tính điện tử, “trí tuệ nhân tạo”:",
+  "o": [
+   "Hoàn toàn thay thế được tư duy của con người",
+   "Có ý thức giống hệt con người",
+   "Có thể thay thế một phần lao động trí óc nhưng không có ý thức như con người",
+   "Là chủ thể sáng tạo ra lịch sử"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.78): máy móc có thể thay thế một phần lao động trí óc (máy tính, “người máy thông minh”, “trí tuệ nhân tạo”), nhưng không có nghĩa là máy móc cũng có ý thức như con người.",
+  "w": [
+   "Sai: không khớp với luận điểm “Có thể thay thế một phần lao động trí óc nhưng không có ý thức như con người”.",
+   "Sai: không khớp với luận điểm “Có thể thay thế một phần lao động trí óc nhưng không có ý thức như con người”.",
+   "Đúng. AI thay thế một phần lao động trí óc, không có ý thức như con người.",
+   "Sai: không khớp với luận điểm “Có thể thay thế một phần lao động trí óc nhưng không có ý thức như con người”."
+  ],
+  "k": "AI thay thế một phần lao động trí óc, không có ý thức như con người.",
+  "law": "Vấn đề trí tuệ nhân tạo",
+  "ref": [
+   [
+    "GT",
+    78
+   ]
+  ]
+ },
+ {
+  "id": "TB11",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một địa phương đặt chỉ tiêu tăng trưởng gấp ba lần mà không căn cứ vào nguồn lực thực tế. Việc làm này vi phạm nguyên tắc nào?",
+  "o": [
+   "Quan điểm phát triển",
+   "Thống nhất lý luận và thực tiễn",
+   "Phát huy tính năng động chủ quan",
+   "Xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.83): mọi chủ trương, kế hoạch, mục tiêu đều phải xuất phát từ thực tế khách quan; đặt mục tiêu bất chấp điều kiện thực tế là bệnh chủ quan duy ý chí.",
+  "w": [
+   "Sai: không khớp với luận điểm “Xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan”.",
+   "Sai: không khớp với luận điểm “Xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan”.",
+   "Sai: không khớp với luận điểm “Xuất phát từ thực tế khách quan, tôn trọng quy luật khách quan”.",
+   "Đúng. Kế hoạch vượt xa thực tế → chủ quan duy ý chí, vi phạm tính khách quan."
+  ],
+  "k": "Kế hoạch vượt xa thực tế → chủ quan duy ý chí, vi phạm tính khách quan.",
+  "law": "Ý nghĩa phương pháp luận quan hệ vật chất – ý thức",
+  "ref": [
+   [
+    "GT",
+    83
+   ]
+  ]
+ },
+ {
+  "id": "TB12",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một bạn sinh viên học kém nhưng chỉ đổ lỗi cho hoàn cảnh, ngồi chờ “may mắn” mà không chịu nỗ lực. Thái độ này là biểu hiện của:",
+  "o": [
+   "Bệnh chủ quan duy ý chí",
+   "Tôn trọng tính khách quan",
+   "Thụ động, ỷ lại – không phát huy tính năng động chủ quan",
+   "Quan điểm toàn diện"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Nguyên tắc phương pháp luận (giáo trình tr.83) đòi hỏi vừa tôn trọng khách quan vừa phát huy tính năng động chủ quan; trông chờ, ỷ lại vào hoàn cảnh là xem nhẹ vai trò năng động của ý thức.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thụ động, ỷ lại – không phát huy tính năng động chủ quan”.",
+   "Sai: không khớp với luận điểm “Thụ động, ỷ lại – không phát huy tính năng động chủ quan”.",
+   "Đúng. Trông chờ, ỷ lại → thiếu tính năng động chủ quan.",
+   "Sai: không khớp với luận điểm “Thụ động, ỷ lại – không phát huy tính năng động chủ quan”."
+  ],
+  "k": "Trông chờ, ỷ lại → thiếu tính năng động chủ quan.",
+  "law": "Ý nghĩa phương pháp luận quan hệ vật chất – ý thức",
+  "ref": [
+   [
+    "GT",
+    83
+   ]
+  ]
+ },
+ {
+  "id": "TB13",
+  "ch": 2,
+  "tp": "Phép biện chứng duy vật – khái quát",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nội dung của phép biện chứng duy vật gồm:",
+  "o": [
+   "Ba nguyên lý, năm cặp phạm trù và hai quy luật",
+   "Một nguyên lý, sáu cặp phạm trù và bốn quy luật",
+   "Hai nguyên lý, sáu cặp phạm trù và ba quy luật",
+   "Hai nguyên lý, bốn cặp phạm trù và ba quy luật"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.86): phép biện chứng duy vật đưa ra nội dung gồm hai nguyên lý, sáu cặp phạm trù và ba quy luật cơ bản.",
+  "w": [
+   "Sai: không khớp với luận điểm “Hai nguyên lý, sáu cặp phạm trù và ba quy luật”.",
+   "Sai: không khớp với luận điểm “Hai nguyên lý, sáu cặp phạm trù và ba quy luật”.",
+   "Đúng. 2 nguyên lý – 6 cặp phạm trù – 3 quy luật.",
+   "Sai: không khớp với luận điểm “Hai nguyên lý, sáu cặp phạm trù và ba quy luật”."
+  ],
+  "k": "2 nguyên lý – 6 cặp phạm trù – 3 quy luật.",
+  "law": "Nội dung phép biện chứng duy vật",
+  "ref": [
+   [
+    "GT",
+    86
+   ]
+  ]
+ },
+ {
+  "id": "TB14",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phát triển là quá trình vận động:",
+  "o": [
+   "Từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn",
+   "Theo vòng tròn khép kín, lặp lại như cũ",
+   "Chỉ tăng lên về số lượng",
+   "Đi xuống, thoái hóa"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Định nghĩa phát triển trong giáo trình (tr.90).",
+  "w": [
+   "Đúng. Phát triển: thấp → cao, kém hoàn thiện → hoàn thiện, chất cũ → chất mới.",
+   "Sai: không khớp với luận điểm “Từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn”.",
+   "Sai: không khớp với luận điểm “Từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn”.",
+   "Sai: không khớp với luận điểm “Từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn”."
+  ],
+  "k": "Phát triển: thấp → cao, kém hoàn thiện → hoàn thiện, chất cũ → chất mới.",
+  "law": "Nguyên lý về sự phát triển",
+  "ref": [
+   [
+    "GT",
+    90
+   ]
+  ]
+ },
+ {
+  "id": "TB15",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Quan điểm toàn diện đối lập với:",
+  "o": [
+   "Quan điểm lịch sử – cụ thể",
+   "Quan điểm phát triển",
+   "Quan điểm phiến diện, một chiều",
+   "Quan điểm thực tiễn"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.90): quan điểm toàn diện đối lập với quan điểm phiến diện, một chiều, chỉ thấy mặt này mà không thấy mặt khác (hoặc xem xét dàn trải, rơi vào chiết trung, ngụy biện).",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan điểm phiến diện, một chiều”.",
+   "Sai: không khớp với luận điểm “Quan điểm phiến diện, một chiều”.",
+   "Đúng. Toàn diện ↔ phiến diện, một chiều.",
+   "Sai: không khớp với luận điểm “Quan điểm phiến diện, một chiều”."
+  ],
+  "k": "Toàn diện ↔ phiến diện, một chiều.",
+  "law": "Quan điểm toàn diện",
+  "ref": [
+   [
+    "GT",
+    90
+   ]
+  ]
+ },
+ {
+  "id": "TB16",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu thành ngữ “Môi hở răng lạnh” phản ánh nội dung nào của phép biện chứng duy vật?",
+  "o": [
+   "Cặp phạm trù bản chất – hiện tượng",
+   "Quy luật phủ định của phủ định",
+   "Mối liên hệ phổ biến giữa các sự vật",
+   "Quy luật lượng – chất"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Hai sự vật gắn bó, tác động qua lại: cái này bị ảnh hưởng thì cái kia chịu tác động – đó là mối liên hệ (giáo trình tr.87–88). Ví dụ thành ngữ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến giữa các sự vật”.",
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến giữa các sự vật”.",
+   "Đúng. Môi hở răng lạnh → mối liên hệ.",
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến giữa các sự vật”."
+  ],
+  "k": "Môi hở răng lạnh → mối liên hệ.",
+  "law": "Nguyên lý về mối liên hệ phổ biến",
+  "ref": [
+   [
+    "GT",
+    88
+   ]
+  ]
+ },
+ {
+  "id": "TB17",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo phép biện chứng duy vật, tất nhiên bao giờ cũng:",
+  "o": [
+   "Tồn tại thuần túy, tách rời ngẫu nhiên",
+   "Do ý muốn chủ quan của con người quyết định",
+   "Vạch đường đi cho mình thông qua vô số ngẫu nhiên",
+   "Không bao giờ chuyển hóa thành ngẫu nhiên"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.100): tất nhiên vạch đường đi cho mình thông qua vô số ngẫu nhiên; ngẫu nhiên là hình thức biểu hiện, bổ sung cho tất nhiên.",
+  "w": [
+   "Sai: không khớp với luận điểm “Vạch đường đi cho mình thông qua vô số ngẫu nhiên”.",
+   "Sai: không khớp với luận điểm “Vạch đường đi cho mình thông qua vô số ngẫu nhiên”.",
+   "Đúng. Tất nhiên vạch đường qua vô số ngẫu nhiên.",
+   "Sai: không khớp với luận điểm “Vạch đường đi cho mình thông qua vô số ngẫu nhiên”."
+  ],
+  "k": "Tất nhiên vạch đường qua vô số ngẫu nhiên.",
+  "law": "Cặp phạm trù tất nhiên – ngẫu nhiên",
+  "ref": [
+   [
+    "GT",
+    100
+   ]
+  ]
+ },
+ {
+  "id": "TB18",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phạm trù chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của sự vật là:",
+  "o": [
+   "Nội dung",
+   "Hiện tượng",
+   "Bản chất",
+   "Cái chung"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Định nghĩa phạm trù bản chất (giáo trình tr.103); hiện tượng là sự biểu hiện ra bên ngoài của bản chất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bản chất”.",
+   "Sai: không khớp với luận điểm “Bản chất”.",
+   "Đúng. Bản chất: bên trong, ổn định · Hiện tượng: bên ngoài, biến đổi.",
+   "Sai: không khớp với luận điểm “Bản chất”."
+  ],
+  "k": "Bản chất: bên trong, ổn định · Hiện tượng: bên ngoài, biến đổi.",
+  "law": "Cặp phạm trù bản chất – hiện tượng",
+  "ref": [
+   [
+    "GT",
+    103
+   ]
+  ]
+ },
+ {
+  "id": "TB19",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ “Tốt gỗ hơn tốt nước sơn” thể hiện cặp phạm trù nào?",
+  "o": [
+   "Bản chất – hiện tượng",
+   "Khả năng – hiện thực",
+   "Nguyên nhân – kết quả",
+   "Cái chung – cái riêng"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "“Gỗ” là cái bên trong, quyết định (bản chất), “nước sơn” là cái bề ngoài (hiện tượng); câu tục ngữ khuyên đánh giá sự vật qua bản chất (giáo trình tr.103). Ví dụ tục ngữ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Đúng. Tốt gỗ hơn tốt nước sơn → bản chất – hiện tượng.",
+   "Sai: không khớp với luận điểm “Bản chất – hiện tượng”.",
+   "Sai: không khớp với luận điểm “Bản chất – hiện tượng”.",
+   "Sai: không khớp với luận điểm “Bản chất – hiện tượng”."
+  ],
+  "k": "Tốt gỗ hơn tốt nước sơn → bản chất – hiện tượng.",
+  "law": "Cặp phạm trù bản chất – hiện tượng",
+  "ref": [
+   [
+    "GT",
+    103
+   ]
+  ]
+ },
+ {
+  "id": "TB20",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Thành ngữ “Bình mới rượu cũ” phản ánh cặp phạm trù:",
+  "o": [
+   "Nguyên nhân – kết quả",
+   "Tất nhiên – ngẫu nhiên",
+   "Bản chất – hiện tượng",
+   "Nội dung – hình thức"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Hình thức (bình) đổi mới nhưng nội dung (rượu) vẫn cũ – minh họa quan hệ nội dung và hình thức (giáo trình tr.101–102): một nội dung có thể có nhiều hình thức. Ví dụ thành ngữ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nội dung – hình thức”.",
+   "Sai: không khớp với luận điểm “Nội dung – hình thức”.",
+   "Sai: không khớp với luận điểm “Nội dung – hình thức”.",
+   "Đúng. Bình mới rượu cũ → nội dung – hình thức."
+  ],
+  "k": "Bình mới rượu cũ → nội dung – hình thức.",
+  "law": "Cặp phạm trù nội dung – hình thức",
+  "ref": [
+   [
+    "GT",
+    101
+   ],
+   [
+    "GT",
+    102
+   ]
+  ]
+ },
+ {
+  "id": "TB21",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong mối quan hệ nhân quả, nhận định nào đúng?",
+  "o": [
+   "Một kết quả chỉ do một nguyên nhân duy nhất gây ra",
+   "Cái gì xảy ra trước cũng là nguyên nhân của cái xảy ra sau",
+   "Kết quả không bao giờ tác động trở lại nguyên nhân",
+   "Nguyên nhân luôn có trước kết quả, nhưng không phải cái gì có trước cũng là nguyên nhân"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.99–100): nguyên nhân sinh ra kết quả nên có trước kết quả; nhưng quan hệ trước – sau về thời gian chưa phải là quan hệ nhân quả. Kết quả tác động trở lại nguyên nhân; một kết quả có thể do nhiều nguyên nhân.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nguyên nhân luôn có trước kết quả, nhưng không phải cái gì có trước cũng là nguyên nhân”.",
+   "Sai: không khớp với luận điểm “Nguyên nhân luôn có trước kết quả, nhưng không phải cái gì có trước cũng là nguyên nhân”.",
+   "Sai: không khớp với luận điểm “Nguyên nhân luôn có trước kết quả, nhưng không phải cái gì có trước cũng là nguyên nhân”.",
+   "Đúng. Nguyên nhân có trước kết quả, nhưng “có trước” chưa chắc là nguyên nhân."
+  ],
+  "k": "Nguyên nhân có trước kết quả, nhưng “có trước” chưa chắc là nguyên nhân.",
+  "law": "Cặp phạm trù nguyên nhân – kết quả",
+  "ref": [
+   [
+    "GT",
+    99
+   ]
+  ]
+ },
+ {
+  "id": "TB22",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thời điểm mà tại đó sự thay đổi về lượng đã đủ làm thay đổi về chất của sự vật được gọi là:",
+  "o": [
+   "Bước nhảy",
+   "Phủ định",
+   "Điểm nút",
+   "Độ"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.109): điểm nút là thời điểm sự thay đổi về lượng đủ làm thay đổi về chất; bước nhảy là sự chuyển hóa về chất diễn ra tại điểm nút; độ là khoảng giới hạn.",
+  "w": [
+   "Sai: không khớp với luận điểm “Điểm nút”.",
+   "Sai: không khớp với luận điểm “Điểm nút”.",
+   "Đúng. Độ: khoảng giới hạn · Điểm nút: thời điểm · Bước nhảy: sự chuyển hóa về chất.",
+   "Sai: không khớp với luận điểm “Điểm nút”."
+  ],
+  "k": "Độ: khoảng giới hạn · Điểm nút: thời điểm · Bước nhảy: sự chuyển hóa về chất.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    109
+   ]
+  ]
+ },
+ {
+  "id": "TB23",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khoảng giới hạn trong đó sự thay đổi về lượng chưa làm thay đổi căn bản chất của sự vật gọi là:",
+  "o": [
+   "Điểm nút",
+   "Chất",
+   "Bước nhảy",
+   "Độ"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Định nghĩa “độ” trong giáo trình (tr.108–109).",
+  "w": [
+   "Sai: không khớp với luận điểm “Độ”.",
+   "Sai: không khớp với luận điểm “Độ”.",
+   "Sai: không khớp với luận điểm “Độ”.",
+   "Đúng. Độ = khoảng giới hạn lượng đổi mà chất chưa đổi."
+  ],
+  "k": "Độ = khoảng giới hạn lượng đổi mà chất chưa đổi.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    108
+   ],
+   [
+    "GT",
+    109
+   ]
+  ]
+ },
+ {
+  "id": "TB24",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ở áp suất bình thường, nước chuyển từ thể lỏng sang thể hơi ở 100°C. Mốc 100°C trong ví dụ này là:",
+  "o": [
+   "Bước nhảy cục bộ",
+   "Độ",
+   "Điểm nút",
+   "Chất mới"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "100°C là thời điểm sự thay đổi về lượng (nhiệt độ) đủ làm thay đổi chất (lỏng → hơi): điểm nút; khoảng 0–100°C là độ (giáo trình tr.109). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Điểm nút”.",
+   "Sai: không khớp với luận điểm “Điểm nút”.",
+   "Đúng. Nhiệt độ chuyển trạng thái → điểm nút.",
+   "Sai: không khớp với luận điểm “Điểm nút”."
+  ],
+  "k": "Nhiệt độ chuyển trạng thái → điểm nút.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    109
+   ]
+  ]
+ },
+ {
+  "id": "TB25",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Sinh viên tích lũy đủ số tín chỉ và tốt nghiệp, trở thành cử nhân. Việc “tốt nghiệp” là:",
+  "o": [
+   "Độ của sự vật",
+   "Phủ định siêu hình",
+   "Sự tích lũy về lượng",
+   "Bước nhảy – sự chuyển hóa về chất"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Tích lũy tín chỉ là thay đổi về lượng; khi đủ (điểm nút) thì có bước nhảy – từ sinh viên thành cử nhân (chất mới) (giáo trình tr.109). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bước nhảy – sự chuyển hóa về chất”.",
+   "Sai: không khớp với luận điểm “Bước nhảy – sự chuyển hóa về chất”.",
+   "Sai: không khớp với luận điểm “Bước nhảy – sự chuyển hóa về chất”.",
+   "Đúng. Đủ lượng → bước nhảy → chất mới."
+  ],
+  "k": "Đủ lượng → bước nhảy → chất mới.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    108
+   ],
+   [
+    "GT",
+    109
+   ]
+  ]
+ },
+ {
+  "id": "TB26",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Muốn “đốt cháy giai đoạn”, thực hiện bước nhảy khi chưa tích lũy đủ về lượng là biểu hiện của:",
+  "o": [
+   "Tả khuynh, nóng vội",
+   "Hữu khuynh, bảo thủ",
+   "Tôn trọng quy luật khách quan",
+   "Quan điểm toàn diện"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Theo ý nghĩa phương pháp luận của quy luật lượng – chất (giáo trình tr.110–111): chưa đủ lượng mà nóng vội thực hiện bước nhảy là tả khuynh; đủ lượng mà không dám nhảy là hữu khuynh, bảo thủ.",
+  "w": [
+   "Đúng. Nóng vội nhảy → tả khuynh · Đủ lượng mà không nhảy → hữu khuynh.",
+   "Sai: không khớp với luận điểm “Tả khuynh, nóng vội”.",
+   "Sai: không khớp với luận điểm “Tả khuynh, nóng vội”.",
+   "Sai: không khớp với luận điểm “Tả khuynh, nóng vội”."
+  ],
+  "k": "Nóng vội nhảy → tả khuynh · Đủ lượng mà không nhảy → hữu khuynh.",
+  "law": "Ý nghĩa phương pháp luận quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    110
+   ],
+   [
+    "GT",
+    111
+   ]
+  ]
+ },
+ {
+  "id": "TB27",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ “Tích tiểu thành đại” (góp nhỏ thành lớn) thể hiện quy luật:",
+  "o": [
+   "Phủ định của phủ định",
+   "Nhân quả",
+   "Từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại",
+   "Thống nhất và đấu tranh của các mặt đối lập"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Tích lũy dần về lượng đến một giới hạn sẽ tạo ra chất mới – nội dung quy luật lượng – chất (giáo trình tr.108–110). Ví dụ tục ngữ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại”.",
+   "Sai: không khớp với luận điểm “Từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại”.",
+   "Đúng. Tích tiểu thành đại → lượng – chất.",
+   "Sai: không khớp với luận điểm “Từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại”."
+  ],
+  "k": "Tích tiểu thành đại → lượng – chất.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    108
+   ]
+  ]
+ },
+ {
+  "id": "TB28",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Quy luật được coi là “hạt nhân của phép biện chứng” là:",
+  "o": [
+   "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+   "Quy luật quan hệ sản xuất phù hợp với lực lượng sản xuất",
+   "Quy luật lượng – chất",
+   "Quy luật phủ định của phủ định"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.111): quy luật thống nhất và đấu tranh của các mặt đối lập thể hiện bản chất, là hạt nhân của phép biện chứng duy vật, vì đề cập vấn đề nguồn gốc, động lực của sự phát triển.",
+  "w": [
+   "Đúng. Hạt nhân của phép biện chứng: quy luật mâu thuẫn.",
+   "Sai: không khớp với luận điểm “Quy luật thống nhất và đấu tranh của các mặt đối lập”.",
+   "Sai: không khớp với luận điểm “Quy luật thống nhất và đấu tranh của các mặt đối lập”.",
+   "Sai: không khớp với luận điểm “Quy luật thống nhất và đấu tranh của các mặt đối lập”."
+  ],
+  "k": "Hạt nhân của phép biện chứng: quy luật mâu thuẫn.",
+  "law": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    111
+   ]
+  ]
+ },
+ {
+  "id": "TB29",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Quy luật thống nhất và đấu tranh của các mặt đối lập chỉ ra:",
+  "o": [
+   "Khuynh hướng của sự vận động, phát triển",
+   "Nguồn gốc, động lực của sự vận động, phát triển",
+   "Cách thức của sự vận động, phát triển",
+   "Hình thức của sự vận động, phát triển"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Ba quy luật: mâu thuẫn – nguồn gốc, động lực; lượng – chất – cách thức; phủ định của phủ định – khuynh hướng (giáo trình tr.111).",
+  "w": [
+   "Sai: không khớp với luận điểm “Nguồn gốc, động lực của sự vận động, phát triển”.",
+   "Đúng. Mâu thuẫn: nguồn gốc · Lượng – chất: cách thức · Phủ định: khuynh hướng.",
+   "Sai: không khớp với luận điểm “Nguồn gốc, động lực của sự vận động, phát triển”.",
+   "Sai: không khớp với luận điểm “Nguồn gốc, động lực của sự vận động, phát triển”."
+  ],
+  "k": "Mâu thuẫn: nguồn gốc · Lượng – chất: cách thức · Phủ định: khuynh hướng.",
+  "law": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    111
+   ]
+  ]
+ },
+ {
+  "id": "TB30",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Mâu thuẫn giữa những giai cấp, những tập đoàn người có lợi ích cơ bản đối lập nhau được gọi là:",
+  "o": [
+   "Mâu thuẫn bên ngoài",
+   "Mâu thuẫn đối kháng",
+   "Mâu thuẫn thứ yếu",
+   "Mâu thuẫn không cơ bản"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình phân loại mâu thuẫn: bên trong – bên ngoài, cơ bản – không cơ bản, chủ yếu – thứ yếu, đối kháng – không đối kháng; mâu thuẫn đối kháng là giữa những giai cấp, tập đoàn người có lợi ích cơ bản đối lập.",
+  "w": [
+   "Sai: không khớp với luận điểm “Mâu thuẫn đối kháng”.",
+   "Đúng. Lợi ích cơ bản đối lập → mâu thuẫn đối kháng.",
+   "Sai: không khớp với luận điểm “Mâu thuẫn đối kháng”.",
+   "Sai: không khớp với luận điểm “Mâu thuẫn đối kháng”."
+  ],
+  "k": "Lợi ích cơ bản đối lập → mâu thuẫn đối kháng.",
+  "law": "Phân loại mâu thuẫn",
+  "ref": [
+   [
+    "GT",
+    113
+   ],
+   [
+    "GT",
+    114
+   ]
+  ]
+ },
+ {
+  "id": "TB31",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Trong một doanh nghiệp, lợi ích giữa người mua (muốn giá thấp) và người bán (muốn giá cao) vừa ràng buộc vừa trái ngược nhau. Đây là ví dụ về:",
+  "o": [
+   "Sự chuyển hóa từ lượng sang chất",
+   "Phủ định của phủ định",
+   "Sự thống nhất và đấu tranh của các mặt đối lập",
+   "Cặp phạm trù khả năng – hiện thực"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Hai mặt có khuynh hướng trái ngược nhưng cùng tồn tại, nương tựa nhau trong một chỉnh thể (giáo trình tr.111–112). Ví dụ kinh tế là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Sự thống nhất và đấu tranh của các mặt đối lập”.",
+   "Sai: không khớp với luận điểm “Sự thống nhất và đấu tranh của các mặt đối lập”.",
+   "Đúng. Hai mặt trái ngược nhưng ràng buộc → mặt đối lập.",
+   "Sai: không khớp với luận điểm “Sự thống nhất và đấu tranh của các mặt đối lập”."
+  ],
+  "k": "Hai mặt trái ngược nhưng ràng buộc → mặt đối lập.",
+  "law": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    111
+   ],
+   [
+    "GT",
+    112
+   ]
+  ]
+ },
+ {
+  "id": "TB32",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hai đặc trưng cơ bản của phủ định biện chứng là:",
+  "o": [
+   "Tính phiến diện và tính tạm thời",
+   "Tính khách quan và tính kế thừa",
+   "Tính chủ quan và tính ngẫu nhiên",
+   "Tính tuyệt đối và tính vĩnh viễn"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.116): phủ định biện chứng có tính khách quan và tính kế thừa – không phải phủ định sạch trơn.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tính khách quan và tính kế thừa”.",
+   "Đúng. Phủ định biện chứng: khách quan + kế thừa.",
+   "Sai: không khớp với luận điểm “Tính khách quan và tính kế thừa”.",
+   "Sai: không khớp với luận điểm “Tính khách quan và tính kế thừa”."
+  ],
+  "k": "Phủ định biện chứng: khách quan + kế thừa.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    116
+   ]
+  ]
+ },
+ {
+  "id": "TB33",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Hạt thóc nảy mầm thành cây lúa, cây lúa lại cho ra nhiều hạt thóc mới. Quá trình này minh họa quy luật:",
+  "o": [
+   "Nhân quả",
+   "Mâu thuẫn",
+   "Lượng – chất",
+   "Phủ định của phủ định"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Hạt thóc bị phủ định bởi cây lúa, cây lúa bị phủ định bởi những hạt thóc mới: sự vật dường như quay lại điểm xuất phát nhưng ở trình độ cao hơn – nội dung quy luật phủ định của phủ định (giáo trình tr.115–116). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Phủ định của phủ định”.",
+   "Sai: không khớp với luận điểm “Phủ định của phủ định”.",
+   "Sai: không khớp với luận điểm “Phủ định của phủ định”.",
+   "Đúng. Hạt thóc → cây lúa → nhiều hạt thóc: phủ định của phủ định."
+  ],
+  "k": "Hạt thóc → cây lúa → nhiều hạt thóc: phủ định của phủ định.",
+  "law": "Quy luật phủ định của phủ định",
+  "ref": [
+   [
+    "GT",
+    115
+   ],
+   [
+    "GT",
+    116
+   ]
+  ]
+ },
+ {
+  "id": "TB34",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hình thức hoạt động thực tiễn cơ bản, đóng vai trò quyết định đối với các hình thức thực tiễn khác là:",
+  "o": [
+   "Hoạt động sản xuất vật chất",
+   "Hoạt động thực nghiệm khoa học",
+   "Hoạt động nghệ thuật",
+   "Hoạt động chính trị – xã hội"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.120–121): thực tiễn có ba hình thức cơ bản – sản xuất vật chất, chính trị – xã hội, thực nghiệm khoa học; sản xuất vật chất là cơ bản, quyết định nhất.",
+  "w": [
+   "Đúng. Thực tiễn: sản xuất vật chất (cơ bản nhất), chính trị – xã hội, thực nghiệm khoa học.",
+   "Sai: không khớp với luận điểm “Hoạt động sản xuất vật chất”.",
+   "Sai: không khớp với luận điểm “Hoạt động sản xuất vật chất”.",
+   "Sai: không khớp với luận điểm “Hoạt động sản xuất vật chất”."
+  ],
+  "k": "Thực tiễn: sản xuất vật chất (cơ bản nhất), chính trị – xã hội, thực nghiệm khoa học.",
+  "law": "Các hình thức thực tiễn",
+  "ref": [
+   [
+    "GT",
+    120
+   ],
+   [
+    "GT",
+    121
+   ]
+  ]
+ },
+ {
+  "id": "TB35",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Các hình thức của giai đoạn nhận thức cảm tính là:",
+  "o": [
+   "Khái niệm, phán đoán, suy luận",
+   "Tri thức, tình cảm, ý chí",
+   "Cảm giác, tri giác, biểu tượng",
+   "Tự ý thức, tiềm thức, vô thức"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.124–125): nhận thức cảm tính gồm cảm giác, tri giác, biểu tượng; nhận thức lý tính gồm khái niệm, phán đoán, suy luận.",
+  "w": [
+   "Sai: không khớp với luận điểm “Cảm giác, tri giác, biểu tượng”.",
+   "Sai: không khớp với luận điểm “Cảm giác, tri giác, biểu tượng”.",
+   "Đúng. Cảm tính: cảm giác – tri giác – biểu tượng · Lý tính: khái niệm – phán đoán – suy luận.",
+   "Sai: không khớp với luận điểm “Cảm giác, tri giác, biểu tượng”."
+  ],
+  "k": "Cảm tính: cảm giác – tri giác – biểu tượng · Lý tính: khái niệm – phán đoán – suy luận.",
+  "law": "Nhận thức cảm tính",
+  "ref": [
+   [
+    "GT",
+    124
+   ],
+   [
+    "GT",
+    125
+   ]
+  ]
+ },
+ {
+  "id": "TB36",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Hình thức nào sau đây KHÔNG thuộc nhận thức lý tính?",
+  "o": [
+   "Suy luận",
+   "Khái niệm",
+   "Tri giác",
+   "Phán đoán"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Tri giác thuộc nhận thức cảm tính (giáo trình tr.124–125).",
+  "w": [
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Đúng. Tri giác – cảm tính, không phải lý tính.",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng)."
+  ],
+  "k": "Tri giác – cảm tính, không phải lý tính.",
+  "law": "Nhận thức lý tính",
+  "ref": [
+   [
+    "GT",
+    125
+   ]
+  ]
+ },
+ {
+  "id": "TB37",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận thức sự vật, hiện tượng một cách gián tiếp dựa trên các hình thức tư duy trừu tượng để phản ánh bản chất, quy luật là:",
+  "o": [
+   "Nhận thức thông thường",
+   "Nhận thức kinh nghiệm",
+   "Nhận thức lý luận",
+   "Nhận thức cảm tính"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.120): nhận thức lý luận là nhận thức gián tiếp, dựa trên các hình thức tư duy trừu tượng; nhận thức kinh nghiệm dựa trên quan sát trực tiếp.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nhận thức lý luận”.",
+   "Sai: không khớp với luận điểm “Nhận thức lý luận”.",
+   "Đúng. Lý luận: gián tiếp, trừu tượng · Kinh nghiệm: trực tiếp.",
+   "Sai: không khớp với luận điểm “Nhận thức lý luận”."
+  ],
+  "k": "Lý luận: gián tiếp, trừu tượng · Kinh nghiệm: trực tiếp.",
+  "law": "Nhận thức kinh nghiệm và nhận thức lý luận",
+  "ref": [
+   [
+    "GT",
+    120
+   ]
+  ]
+ },
+ {
+  "id": "TB38",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Phương châm “Học đi đôi với hành” thể hiện nguyên tắc nào của lý luận nhận thức Mác – Lênin?",
+  "o": [
+   "Thống nhất giữa lý luận và thực tiễn",
+   "Tuyệt đối hóa vai trò của lý luận",
+   "Chân lý có tính tuyệt đối",
+   "Tuyệt đối hóa vai trò của kinh nghiệm"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "“Học” gắn với lý luận, “hành” gắn với thực tiễn; nguyên tắc thống nhất lý luận và thực tiễn (giáo trình tr.123–124). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Đúng. Học đi đôi với hành → thống nhất lý luận – thực tiễn.",
+   "Sai: không khớp với luận điểm “Thống nhất giữa lý luận và thực tiễn”.",
+   "Sai: không khớp với luận điểm “Thống nhất giữa lý luận và thực tiễn”.",
+   "Sai: không khớp với luận điểm “Thống nhất giữa lý luận và thực tiễn”."
+  ],
+  "k": "Học đi đôi với hành → thống nhất lý luận – thực tiễn.",
+  "law": "Thống nhất giữa lý luận và thực tiễn",
+  "ref": [
+   [
+    "GT",
+    124
+   ]
+  ]
+ },
+ {
+  "id": "TB39",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một nhóm nghiên cứu khẳng định giống lúa mới cho năng suất cao; họ trồng thử trên nhiều vùng để xác nhận. Việc trồng thử thể hiện vai trò nào của thực tiễn?",
+  "o": [
+   "Thực tiễn là cơ sở của nhận thức",
+   "Thực tiễn là tiêu chuẩn kiểm tra chân lý",
+   "Thực tiễn là động lực của nhận thức",
+   "Thực tiễn là mục đích của nhận thức"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Kiểm nghiệm giả thuyết bằng thực nghiệm là dùng thực tiễn làm tiêu chuẩn của chân lý (giáo trình tr.122–123). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thực tiễn là tiêu chuẩn kiểm tra chân lý”.",
+   "Đúng. Kiểm chứng bằng thực nghiệm → tiêu chuẩn của chân lý.",
+   "Sai: không khớp với luận điểm “Thực tiễn là tiêu chuẩn kiểm tra chân lý”.",
+   "Sai: không khớp với luận điểm “Thực tiễn là tiêu chuẩn kiểm tra chân lý”."
+  ],
+  "k": "Kiểm chứng bằng thực nghiệm → tiêu chuẩn của chân lý.",
+  "law": "Thực tiễn là tiêu chuẩn của chân lý",
+  "ref": [
+   [
+    "GT",
+    122
+   ],
+   [
+    "GT",
+    123
+   ]
+  ]
+ },
+ {
+  "id": "TB40",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật biện chứng, thời gian có tính:",
+  "o": [
+   "Ba chiều – dài, rộng, cao",
+   "Một chiều – từ quá khứ đến hiện tại và tương lai",
+   "Có thể đảo ngược",
+   "Do ý thức con người quy định"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.66): không gian có ba chiều (dài, rộng, cao), thời gian chỉ có một chiều – từ quá khứ đến tương lai; cả hai đều khách quan, vĩnh cửu, vô tận.",
+  "w": [
+   "Sai: không khớp với luận điểm “Một chiều – từ quá khứ đến hiện tại và tương lai”.",
+   "Đúng. Không gian: 3 chiều · Thời gian: 1 chiều.",
+   "Sai: không khớp với luận điểm “Một chiều – từ quá khứ đến hiện tại và tương lai”.",
+   "Sai: không khớp với luận điểm “Một chiều – từ quá khứ đến hiện tại và tương lai”."
+  ],
+  "k": "Không gian: 3 chiều · Thời gian: 1 chiều.",
+  "law": "Không gian và thời gian",
+  "ref": [
+   [
+    "GT",
+    66
+   ]
+  ]
+ },
+ {
+  "id": "TB41",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nguồn gốc tự nhiên của ý thức gồm:",
+  "o": [
+   "Lao động và ngôn ngữ",
+   "Tri thức, tình cảm và ý chí",
+   "Bộ óc con người và mối quan hệ giữa con người với thế giới khách quan tạo nên hiện tượng phản ánh",
+   "Ý niệm tuyệt đối và tinh thần thế giới"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.70–71): nguồn gốc tự nhiên là bộ óc người và sự tác động của thế giới khách quan lên bộ óc tạo nên hiện tượng phản ánh; lao động và ngôn ngữ là nguồn gốc xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bộ óc con người và mối quan hệ giữa con người với thế giới khách quan tạo nên hiện tượng phản ánh”.",
+   "Sai: không khớp với luận điểm “Bộ óc con người và mối quan hệ giữa con người với thế giới khách quan tạo nên hiện tượng phản ánh”.",
+   "Đúng. Nguồn gốc tự nhiên: bộ óc + phản ánh · Nguồn gốc xã hội: lao động + ngôn ngữ.",
+   "Sai: không khớp với luận điểm “Bộ óc con người và mối quan hệ giữa con người với thế giới khách quan tạo nên hiện tượng phản ánh”."
+  ],
+  "k": "Nguồn gốc tự nhiên: bộ óc + phản ánh · Nguồn gốc xã hội: lao động + ngôn ngữ.",
+  "law": "Nguồn gốc tự nhiên của ý thức",
+  "ref": [
+   [
+    "GT",
+    71
+   ]
+  ]
+ },
+ {
+  "id": "TL01",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo chủ nghĩa duy vật lịch sử, trong quá trình sản xuất ra của cải vật chất, con người đồng thời:",
+  "o": [
+   "Sáng tạo ra ý niệm tuyệt đối",
+   "Chỉ thỏa mãn nhu cầu sinh học của cá nhân",
+   "Tách mình hoàn toàn khỏi giới tự nhiên",
+   "Sáng tạo ra toàn bộ đời sống vật chất và đời sống tinh thần của xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.132): bằng việc sản xuất ra của cải vật chất để duy trì sự tồn tại và phát triển của mình, con người đồng thời sáng tạo ra toàn bộ đời sống vật chất và đời sống tinh thần của xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “Sáng tạo ra toàn bộ đời sống vật chất và đời sống tinh thần của xã hội”.",
+   "Sai: không khớp với luận điểm “Sáng tạo ra toàn bộ đời sống vật chất và đời sống tinh thần của xã hội”.",
+   "Sai: không khớp với luận điểm “Sáng tạo ra toàn bộ đời sống vật chất và đời sống tinh thần của xã hội”.",
+   "Đúng. Sản xuất vật chất là cơ sở của toàn bộ đời sống xã hội."
+  ],
+  "k": "Sản xuất vật chất là cơ sở của toàn bộ đời sống xã hội.",
+  "law": "Vai trò của sản xuất vật chất",
+  "ref": [
+   [
+    "GT",
+    132
+   ]
+  ]
+ },
+ {
+  "id": "TL02",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phương thức sản xuất là sự thống nhất giữa:",
+  "o": [
+   "Người lao động và công cụ lao động",
+   "Cơ sở hạ tầng và kiến trúc thượng tầng",
+   "Tồn tại xã hội và ý thức xã hội",
+   "Lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.132): phương thức sản xuất là cách thức con người tiến hành sản xuất vật chất, là sự thống nhất giữa lực lượng sản xuất và quan hệ sản xuất tương ứng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất ở một trình độ nhất định và quan hệ sản xuất tương ứng”.",
+   "Đúng. Phương thức sản xuất = LLSX + QHSX."
+  ],
+  "k": "Phương thức sản xuất = LLSX + QHSX.",
+  "law": "Phương thức sản xuất",
+  "ref": [
+   [
+    "GT",
+    132
+   ]
+  ]
+ },
+ {
+  "id": "TL03",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong lực lượng sản xuất, nhân tố hàng đầu giữ vai trò quyết định là:",
+  "o": [
+   "Đối tượng lao động",
+   "Người lao động",
+   "Phương tiện lao động",
+   "Công cụ lao động"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.133): người lao động là chủ thể sáng tạo, nhân tố hàng đầu giữ vai trò quyết định trong lực lượng sản xuất; công cụ lao động là yếu tố động nhất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Người lao động”.",
+   "Đúng. Quyết định: người lao động · Động nhất: công cụ lao động.",
+   "Sai: không khớp với luận điểm “Người lao động”.",
+   "Sai: không khớp với luận điểm “Người lao động”."
+  ],
+  "k": "Quyết định: người lao động · Động nhất: công cụ lao động.",
+  "law": "Lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    132
+   ],
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "TL04",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Quặng sắt được khai thác để đưa vào lò luyện thép đóng vai trò là:",
+  "o": [
+   "Phương tiện lao động",
+   "Người lao động",
+   "Đối tượng lao động",
+   "Công cụ lao động"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Đối tượng lao động là bộ phận giới tự nhiên được đưa vào sản xuất, chịu sự tác động của con người (giáo trình tr.133). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Đối tượng lao động”.",
+   "Sai: không khớp với luận điểm “Đối tượng lao động”.",
+   "Đúng. Cái bị lao động tác động → đối tượng lao động.",
+   "Sai: không khớp với luận điểm “Đối tượng lao động”."
+  ],
+  "k": "Cái bị lao động tác động → đối tượng lao động.",
+  "law": "Lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "TL05",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Đường xá, kho bãi, phương tiện vận chuyển phục vụ sản xuất thuộc yếu tố nào?",
+  "o": [
+   "Công cụ lao động",
+   "Đối tượng lao động",
+   "Phương tiện lao động (thuộc tư liệu lao động)",
+   "Quan hệ sản xuất"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.133): tư liệu lao động gồm công cụ lao động và phương tiện lao động; đường xá, kho bãi, phương tiện vận chuyển là phương tiện lao động. Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Phương tiện lao động (thuộc tư liệu lao động)”.",
+   "Sai: không khớp với luận điểm “Phương tiện lao động (thuộc tư liệu lao động)”.",
+   "Đúng. Tư liệu lao động = công cụ lao động + phương tiện lao động.",
+   "Sai: không khớp với luận điểm “Phương tiện lao động (thuộc tư liệu lao động)”."
+  ],
+  "k": "Tư liệu lao động = công cụ lao động + phương tiện lao động.",
+  "law": "Lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "TL06",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Quan hệ sản xuất gồm những mặt nào?",
+  "o": [
+   "Quan hệ chính trị, quan hệ pháp quyền, quan hệ đạo đức",
+   "Quan hệ sở hữu tư liệu sản xuất, quan hệ tổ chức – quản lý sản xuất, quan hệ phân phối sản phẩm",
+   "Quan hệ giai cấp, quan hệ dân tộc, quan hệ nhân loại",
+   "Quan hệ giữa người với tự nhiên và giữa người với công cụ"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.135): quan hệ sản xuất gồm quan hệ sở hữu, quan hệ tổ chức – quản lý, quan hệ phân phối.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất, quan hệ tổ chức – quản lý sản xuất, quan hệ phân phối sản phẩm”.",
+   "Đúng. QHSX: sở hữu – tổ chức quản lý – phân phối.",
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất, quan hệ tổ chức – quản lý sản xuất, quan hệ phân phối sản phẩm”.",
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất, quan hệ tổ chức – quản lý sản xuất, quan hệ phân phối sản phẩm”."
+  ],
+  "k": "QHSX: sở hữu – tổ chức quản lý – phân phối.",
+  "law": "Quan hệ sản xuất",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "TL07",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi quan hệ sản xuất không còn phù hợp với trình độ phát triển của lực lượng sản xuất thì:",
+  "o": [
+   "Nó trở thành xiềng xích kìm hãm lực lượng sản xuất",
+   "Không có ảnh hưởng gì đến sản xuất",
+   "Nó luôn thúc đẩy lực lượng sản xuất phát triển nhanh hơn",
+   "Lực lượng sản xuất ngừng phát triển vĩnh viễn"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.136): QHSX phù hợp thì thúc đẩy LLSX; không phù hợp thì kìm hãm LLSX, dẫn đến mâu thuẫn và đòi hỏi thay thế QHSX cũ.",
+  "w": [
+   "Đúng. QHSX không phù hợp → kìm hãm LLSX.",
+   "Sai: không khớp với luận điểm “Nó trở thành xiềng xích kìm hãm lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Nó trở thành xiềng xích kìm hãm lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Nó trở thành xiềng xích kìm hãm lực lượng sản xuất”."
+  ],
+  "k": "QHSX không phù hợp → kìm hãm LLSX.",
+  "law": "Quy luật QHSX phù hợp với trình độ LLSX",
+  "ref": [
+   [
+    "GT",
+    136
+   ]
+  ]
+ },
+ {
+  "id": "TL08",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Thời kỳ trước đổi mới, việc tập thể hóa tư liệu sản xuất ồ ạt trong khi lực lượng sản xuất còn thấp kém là:",
+  "o": [
+   "Vận dụng đúng quy luật quan hệ sản xuất phù hợp với lực lượng sản xuất",
+   "Thực hiện quy luật đấu tranh giai cấp",
+   "Phát triển lực lượng sản xuất vượt trước quan hệ sản xuất",
+   "Vi phạm quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Đưa QHSX “đi trước” quá xa trình độ LLSX là vi phạm quy luật (giáo trình tr.136–137 nêu bài học về sự vận dụng quy luật này ở Việt Nam).",
+  "w": [
+   "Sai: không khớp với luận điểm “Vi phạm quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Vi phạm quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Vi phạm quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Đúng. QHSX vượt quá xa LLSX → vi phạm quy luật."
+  ],
+  "k": "QHSX vượt quá xa LLSX → vi phạm quy luật.",
+  "law": "Vận dụng quy luật LLSX – QHSX ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    137
+   ]
+  ]
+ },
+ {
+  "id": "TL09",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong kết cấu của cơ sở hạ tầng, bộ phận giữ vai trò chủ đạo, quyết định tính chất của cơ sở hạ tầng là:",
+  "o": [
+   "Quan hệ sản xuất tàn dư",
+   "Lực lượng sản xuất",
+   "Quan hệ sản xuất thống trị",
+   "Quan hệ sản xuất mầm mống"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.138): cơ sở hạ tầng gồm QHSX thống trị, QHSX tàn dư và QHSX mầm mống; QHSX thống trị giữ vai trò chủ đạo, quyết định tính chất của cơ sở hạ tầng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất thống trị”.",
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất thống trị”.",
+   "Đúng. CSHT: thống trị (chủ đạo) – tàn dư – mầm mống.",
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất thống trị”."
+  ],
+  "k": "CSHT: thống trị (chủ đạo) – tàn dư – mầm mống.",
+  "law": "Cơ sở hạ tầng",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ]
+ },
+ {
+  "id": "TL10",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong xã hội có giai cấp, bộ phận có quyền lực mạnh nhất trong kiến trúc thượng tầng là:",
+  "o": [
+   "Các tổ chức xã hội",
+   "Giáo hội",
+   "Nhà nước",
+   "Đảng phái chính trị"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.139): trong xã hội có giai cấp, nhà nước là bộ phận có quyền lực mạnh nhất của kiến trúc thượng tầng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nhà nước”.",
+   "Sai: không khớp với luận điểm “Nhà nước”.",
+   "Đúng. Nhà nước – bộ phận quyền lực mạnh nhất của KTTT.",
+   "Sai: không khớp với luận điểm “Nhà nước”."
+  ],
+  "k": "Nhà nước – bộ phận quyền lực mạnh nhất của KTTT.",
+  "law": "Kiến trúc thượng tầng",
+  "ref": [
+   [
+    "GT",
+    139
+   ]
+  ]
+ },
+ {
+  "id": "TL11",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng:",
+  "o": [
+   "Kiến trúc thượng tầng luôn biến đổi trước cơ sở hạ tầng",
+   "Kiến trúc thượng tầng quyết định cơ sở hạ tầng",
+   "Hai yếu tố tồn tại độc lập, không tác động nhau",
+   "Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.139–140): CSHT quyết định nguồn gốc, cơ cấu, tính chất và sự biến đổi của KTTT; KTTT có tính độc lập tương đối, tác động trở lại CSHT.",
+  "w": [
+   "Sai: không khớp với luận điểm “Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng”.",
+   "Sai: không khớp với luận điểm “Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng”.",
+   "Sai: không khớp với luận điểm “Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng”.",
+   "Đúng. CSHT quyết định KTTT; KTTT tác động trở lại."
+  ],
+  "k": "CSHT quyết định KTTT; KTTT tác động trở lại.",
+  "law": "Quan hệ CSHT – KTTT",
+  "ref": [
+   [
+    "GT",
+    139
+   ],
+   [
+    "GT",
+    140
+   ]
+  ]
+ },
+ {
+  "id": "TL12",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Để xây dựng cơ sở hạ tầng và kiến trúc thượng tầng xã hội chủ nghĩa ở Việt Nam, giáo trình lưu ý cần tránh:",
+  "o": [
+   "Đổi mới kinh tế gắn với đổi mới chính trị",
+   "Khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp quy luật khách quan",
+   "Kế thừa thành tựu văn minh nhân loại",
+   "Phát triển kinh tế nhiều thành phần"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.142): “cần phải tránh khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp các quy luật khách quan”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp quy luật khách quan”.",
+   "Đúng. Tránh chủ quan duy ý chí, nôn nóng.",
+   "Sai: không khớp với luận điểm “Khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp quy luật khách quan”.",
+   "Sai: không khớp với luận điểm “Khuynh hướng chủ quan duy ý chí, nôn nóng bất chấp quy luật khách quan”."
+  ],
+  "k": "Tránh chủ quan duy ý chí, nôn nóng.",
+  "law": "Vận dụng ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    142
+   ]
+  ]
+ },
+ {
+  "id": "TL13",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Kết cấu của một hình thái kinh tế – xã hội gồm các yếu tố cơ bản:",
+  "o": [
+   "Kinh tế, chính trị và văn hóa",
+   "Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng",
+   "Tồn tại xã hội, ý thức xã hội và con người",
+   "Giai cấp, dân tộc và nhà nước"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.143): hình thái kinh tế – xã hội là xã hội ở từng giai đoạn lịch sử nhất định, với một kiểu QHSX đặc trưng phù hợp với trình độ LLSX và một KTTT tương ứng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng”.",
+   "Đúng. Hình thái KT–XH: LLSX + QHSX + KTTT.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng”."
+  ],
+  "k": "Hình thái KT–XH: LLSX + QHSX + KTTT.",
+  "law": "Hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    143
+   ]
+  ]
+ },
+ {
+  "id": "TL14",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo giáo trình, yếu tố là tiêu chuẩn khách quan để phân biệt các thời đại kinh tế là:",
+  "o": [
+   "Nhà nước",
+   "Kiến trúc thượng tầng",
+   "Lực lượng sản xuất",
+   "Hệ tư tưởng"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.143): lực lượng sản xuất là tiêu chuẩn khách quan để phân biệt các thời đại kinh tế; quan hệ sản xuất là tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”.",
+   "Đúng. LLSX – phân biệt thời đại kinh tế · QHSX – phân biệt chế độ xã hội.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”."
+  ],
+  "k": "LLSX – phân biệt thời đại kinh tế · QHSX – phân biệt chế độ xã hội.",
+  "law": "Hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    143
+   ]
+  ]
+ },
+ {
+  "id": "TL15",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Định nghĩa kinh điển về giai cấp của V.I. Lênin được nêu trong tác phẩm:",
+  "o": [
+   "Nhà nước và cách mạng",
+   "Sáng kiến vĩ đại",
+   "Bút ký triết học",
+   "Làm gì?"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.150) trích định nghĩa giai cấp của Lênin trong tác phẩm “Sáng kiến vĩ đại” (1919).",
+  "w": [
+   "Sai: không khớp với luận điểm “Sáng kiến vĩ đại”.",
+   "Đúng. Định nghĩa giai cấp – “Sáng kiến vĩ đại”.",
+   "Sai: không khớp với luận điểm “Sáng kiến vĩ đại”.",
+   "Sai: không khớp với luận điểm “Sáng kiến vĩ đại”."
+  ],
+  "k": "Định nghĩa giai cấp – “Sáng kiến vĩ đại”.",
+  "law": "Định nghĩa giai cấp",
+  "ref": [
+   [
+    "GT",
+    149
+   ],
+   [
+    "GT",
+    150
+   ]
+  ]
+ },
+ {
+  "id": "TL16",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Thực chất của quan hệ giai cấp trong xã hội có giai cấp đối kháng là:",
+  "o": [
+   "Quan hệ giữa bóc lột và bị bóc lột",
+   "Quan hệ giữa người giàu và người nghèo",
+   "Quan hệ giữa thành thị và nông thôn",
+   "Quan hệ giữa lao động trí óc và lao động chân tay"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.150–151): thực chất của quan hệ giai cấp là quan hệ giữa tập đoàn người này chiếm đoạt lao động của tập đoàn người khác – bóc lột và bị bóc lột. Giàu – nghèo chỉ là biểu hiện bề ngoài.",
+  "w": [
+   "Đúng. Thực chất quan hệ giai cấp: bóc lột – bị bóc lột.",
+   "Sai: không khớp với luận điểm “Quan hệ giữa bóc lột và bị bóc lột”.",
+   "Sai: không khớp với luận điểm “Quan hệ giữa bóc lột và bị bóc lột”.",
+   "Sai: không khớp với luận điểm “Quan hệ giữa bóc lột và bị bóc lột”."
+  ],
+  "k": "Thực chất quan hệ giai cấp: bóc lột – bị bóc lột.",
+  "law": "Định nghĩa giai cấp",
+  "ref": [
+   [
+    "GT",
+    150
+   ],
+   [
+    "GT",
+    151
+   ]
+  ]
+ },
+ {
+  "id": "TL17",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Giai cấp gắn với phương thức sản xuất thống trị trong một xã hội nhất định được gọi là:",
+  "o": [
+   "Giai cấp tàn dư",
+   "Giai cấp không cơ bản",
+   "Giai cấp cơ bản",
+   "Tầng lớp trung gian"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.153): giai cấp cơ bản gắn với phương thức sản xuất thống trị; giai cấp không cơ bản gắn với phương thức sản xuất tàn dư hoặc mầm mống.",
+  "w": [
+   "Sai: không khớp với luận điểm “Giai cấp cơ bản”.",
+   "Sai: không khớp với luận điểm “Giai cấp cơ bản”.",
+   "Đúng. Giai cấp cơ bản ↔ phương thức sản xuất thống trị.",
+   "Sai: không khớp với luận điểm “Giai cấp cơ bản”."
+  ],
+  "k": "Giai cấp cơ bản ↔ phương thức sản xuất thống trị.",
+  "law": "Kết cấu xã hội – giai cấp",
+  "ref": [
+   [
+    "GT",
+    153
+   ]
+  ]
+ },
+ {
+  "id": "TL18",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong xã hội có giai cấp, đấu tranh giai cấp là:",
+  "o": [
+   "Hiện tượng tồn tại vĩnh viễn",
+   "Nguyên nhân sâu xa của mọi biến đổi xã hội",
+   "Hình thức vận động của tự nhiên",
+   "Động lực trực tiếp, quan trọng của lịch sử"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.156): đấu tranh giai cấp là một động lực trực tiếp, quan trọng của lịch sử xã hội có giai cấp; nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Động lực trực tiếp, quan trọng của lịch sử”.",
+   "Sai: không khớp với luận điểm “Động lực trực tiếp, quan trọng của lịch sử”.",
+   "Sai: không khớp với luận điểm “Động lực trực tiếp, quan trọng của lịch sử”.",
+   "Đúng. Đấu tranh giai cấp – động lực trực tiếp, quan trọng."
+  ],
+  "k": "Đấu tranh giai cấp – động lực trực tiếp, quan trọng.",
+  "law": "Đấu tranh giai cấp",
+  "ref": [
+   [
+    "GT",
+    156
+   ]
+  ]
+ },
+ {
+  "id": "TL19",
+  "ch": 3,
+  "tp": "Dân tộc",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Các hình thức cộng đồng người trước khi hình thành dân tộc là:",
+  "o": [
+   "Giai cấp, tầng lớp, nhóm xã hội",
+   "Hộ gia đình, dòng họ, cộng đồng tôn giáo",
+   "Gia đình, làng xã, quốc gia",
+   "Thị tộc, bộ lạc, bộ tộc"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.161–162): trước dân tộc, loài người đã trải qua các hình thức cộng đồng thị tộc, bộ lạc, bộ tộc.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thị tộc, bộ lạc, bộ tộc”.",
+   "Sai: không khớp với luận điểm “Thị tộc, bộ lạc, bộ tộc”.",
+   "Sai: không khớp với luận điểm “Thị tộc, bộ lạc, bộ tộc”.",
+   "Đúng. Thị tộc → bộ lạc → bộ tộc → dân tộc."
+  ],
+  "k": "Thị tộc → bộ lạc → bộ tộc → dân tộc.",
+  "law": "Các hình thức cộng đồng người trước dân tộc",
+  "ref": [
+   [
+    "GT",
+    163
+   ]
+  ]
+ },
+ {
+  "id": "TL20",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đặc trưng nào sau đây KHÔNG phải là đặc trưng của nhà nước?",
+  "o": [
+   "Có hệ thống thuế khóa để nuôi bộ máy nhà nước",
+   "Có bộ máy quyền lực chuyên nghiệp mang tính cưỡng chế",
+   "Quản lý dân cư trên một vùng lãnh thổ nhất định",
+   "Quản lý dân cư theo quan hệ huyết thống"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.175–176): nhà nước quản lý dân cư theo lãnh thổ (khác tổ chức thị tộc quản lý theo huyết thống), có bộ máy quyền lực chuyên nghiệp mang tính cưỡng chế và có hệ thống thuế khóa.",
+  "w": [
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Đúng. Nhà nước: lãnh thổ – bộ máy cưỡng chế – thuế khóa."
+  ],
+  "k": "Nhà nước: lãnh thổ – bộ máy cưỡng chế – thuế khóa.",
+  "law": "Đặc trưng của nhà nước",
+  "ref": [
+   [
+    "GT",
+    175
+   ],
+   [
+    "GT",
+    176
+   ]
+  ]
+ },
+ {
+  "id": "TL21",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong lịch sử có các kiểu nhà nước:",
+  "o": [
+   "Dân chủ, độc tài, quân phiệt",
+   "Quân chủ, cộng hòa, liên bang",
+   "Chủ nô, phong kiến, tư sản, vô sản",
+   "Đơn nhất, liên bang, liên minh"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.178): các kiểu nhà nước – chủ nô, phong kiến, tư sản, vô sản. Quân chủ, cộng hòa là hình thức nhà nước, không phải kiểu nhà nước.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chủ nô, phong kiến, tư sản, vô sản”.",
+   "Sai: không khớp với luận điểm “Chủ nô, phong kiến, tư sản, vô sản”.",
+   "Đúng. Kiểu nhà nước: chủ nô – phong kiến – tư sản – vô sản.",
+   "Sai: không khớp với luận điểm “Chủ nô, phong kiến, tư sản, vô sản”."
+  ],
+  "k": "Kiểu nhà nước: chủ nô – phong kiến – tư sản – vô sản.",
+  "law": "Các kiểu nhà nước",
+  "ref": [
+   [
+    "GT",
+    178
+   ]
+  ]
+ },
+ {
+  "id": "TL22",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguyên nhân sâu xa của cách mạng xã hội là:",
+  "o": [
+   "Ý chí của lãnh tụ",
+   "Mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời",
+   "Sự can thiệp của nước ngoài",
+   "Sự bất mãn của một nhóm người"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.183): nguyên nhân sâu xa của cách mạng xã hội là mâu thuẫn giữa LLSX tiến bộ và QHSX lỗi thời; biểu hiện về mặt xã hội là mâu thuẫn và đấu tranh giai cấp.",
+  "w": [
+   "Sai: không khớp với luận điểm “Mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời”.",
+   "Đúng. CMXH: nguyên nhân sâu xa – mâu thuẫn LLSX – QHSX.",
+   "Sai: không khớp với luận điểm “Mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời”.",
+   "Sai: không khớp với luận điểm “Mâu thuẫn giữa lực lượng sản xuất tiến bộ và quan hệ sản xuất lỗi thời”."
+  ],
+  "k": "CMXH: nguyên nhân sâu xa – mâu thuẫn LLSX – QHSX.",
+  "law": "Nguyên nhân của cách mạng xã hội",
+  "ref": [
+   [
+    "GT",
+    183
+   ]
+  ]
+ },
+ {
+  "id": "TL23",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khuynh hướng chỉ coi trọng cách mạng xã hội mà coi thường cải cách xã hội trong phong trào công nhân quốc tế được gọi là:",
+  "o": [
+   "Cải lương",
+   "Hữu khuynh",
+   "Tả khuynh",
+   "Cơ hội chủ nghĩa"
+  ],
+  "a": 2,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.183): khuynh hướng tả khuynh chỉ coi trọng cách mạng mà coi thường cải cách; hữu khuynh chỉ coi trọng cải cách mà phủ nhận cách mạng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tả khuynh”.",
+   "Sai: không khớp với luận điểm “Tả khuynh”.",
+   "Đúng. Chỉ trọng cách mạng → tả khuynh · Chỉ trọng cải cách → hữu khuynh.",
+   "Sai: không khớp với luận điểm “Tả khuynh”."
+  ],
+  "k": "Chỉ trọng cách mạng → tả khuynh · Chỉ trọng cải cách → hữu khuynh.",
+  "law": "Cách mạng xã hội và cải cách",
+  "ref": [
+   [
+    "GT",
+    183
+   ]
+  ]
+ },
+ {
+  "id": "TL24",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Yếu tố nào sau đây KHÔNG thuộc tồn tại xã hội?",
+  "o": [
+   "Phương thức sản xuất vật chất",
+   "Hệ tư tưởng chính trị",
+   "Điều kiện tự nhiên – hoàn cảnh địa lý",
+   "Dân số và mật độ dân số"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.188): tồn tại xã hội gồm phương thức sản xuất vật chất, điều kiện tự nhiên – hoàn cảnh địa lý, dân số và mật độ dân số. Hệ tư tưởng thuộc ý thức xã hội.",
+  "w": [
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Đúng. Tồn tại xã hội: phương thức sản xuất – tự nhiên – dân số.",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng)."
+  ],
+  "k": "Tồn tại xã hội: phương thức sản xuất – tự nhiên – dân số.",
+  "law": "Tồn tại xã hội",
+  "ref": [
+   [
+    "GT",
+    188
+   ]
+  ]
+ },
+ {
+  "id": "TL25",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo các cấp độ phản ánh, ý thức xã hội gồm:",
+  "o": [
+   "Tự ý thức, tiềm thức và vô thức",
+   "Tâm lý xã hội và hệ tư tưởng",
+   "Tri thức, tình cảm và ý chí",
+   "Cảm giác, tri giác và biểu tượng"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.190–191): xét theo trình độ có ý thức xã hội thông thường và lý luận; xét theo cấp độ có tâm lý xã hội và hệ tư tưởng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tâm lý xã hội và hệ tư tưởng”.",
+   "Đúng. Ý thức xã hội: thông thường – lý luận; tâm lý xã hội – hệ tư tưởng.",
+   "Sai: không khớp với luận điểm “Tâm lý xã hội và hệ tư tưởng”.",
+   "Sai: không khớp với luận điểm “Tâm lý xã hội và hệ tư tưởng”."
+  ],
+  "k": "Ý thức xã hội: thông thường – lý luận; tâm lý xã hội – hệ tư tưởng.",
+  "law": "Kết cấu ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    190
+   ],
+   [
+    "GT",
+    191
+   ]
+  ]
+ },
+ {
+  "id": "TL26",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong xã hội có giai cấp đối kháng, hệ tư tưởng của giai cấp thống trị bao giờ cũng:",
+  "o": [
+   "Phản ánh lợi ích của giai cấp bị trị",
+   "Đứng ngoài và trên các giai cấp",
+   "Bảo vệ lợi ích của toàn xã hội một cách khách quan",
+   "Bảo vệ địa vị và lợi ích của giai cấp thống trị"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.191): hệ tư tưởng của giai cấp thống trị trong xã hội có giai cấp đối kháng bao giờ cũng bảo vệ địa vị và lợi ích của giai cấp thống trị.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bảo vệ địa vị và lợi ích của giai cấp thống trị”.",
+   "Sai: không khớp với luận điểm “Bảo vệ địa vị và lợi ích của giai cấp thống trị”.",
+   "Sai: không khớp với luận điểm “Bảo vệ địa vị và lợi ích của giai cấp thống trị”.",
+   "Đúng. Hệ tư tưởng thống trị bảo vệ lợi ích giai cấp thống trị."
+  ],
+  "k": "Hệ tư tưởng thống trị bảo vệ lợi ích giai cấp thống trị.",
+  "law": "Tính giai cấp của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    191
+   ]
+  ]
+ },
+ {
+  "id": "TL27",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Chế độ phong kiến đã bị xóa bỏ từ lâu nhưng tư tưởng “trọng nam khinh nữ” vẫn còn tồn tại. Hiện tượng này thể hiện:",
+  "o": [
+   "Ý thức xã hội có thể vượt trước tồn tại xã hội",
+   "Ý thức xã hội không chịu tác động của tồn tại xã hội",
+   "Tồn tại xã hội phụ thuộc vào ý thức xã hội",
+   "Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.198): ý thức xã hội có tính độc lập tương đối, thường lạc hậu so với tồn tại xã hội – tồn tại xã hội cũ mất đi nhưng ý thức xã hội tương ứng vẫn tồn tại dai dẳng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội”.",
+   "Đúng. Tư tưởng cũ tồn tại dai dẳng → ý thức xã hội lạc hậu hơn tồn tại xã hội."
+  ],
+  "k": "Tư tưởng cũ tồn tại dai dẳng → ý thức xã hội lạc hậu hơn tồn tại xã hội.",
+  "law": "Tính độc lập tương đối của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    198
+   ]
+  ]
+ },
+ {
+  "id": "TL28",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Những dự báo khoa học đúng đắn về xu hướng phát triển của xã hội (như dự báo tri thức trở thành lực lượng sản xuất trực tiếp) thể hiện:",
+  "o": [
+   "Ý thức xã hội quyết định tồn tại xã hội",
+   "Tồn tại xã hội và ý thức xã hội không liên quan",
+   "Ý thức xã hội luôn lạc hậu so với tồn tại xã hội",
+   "Ý thức xã hội có thể vượt trước tồn tại xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.198): tư tưởng khoa học tiên tiến có thể vượt trước, dự báo tương lai – ví dụ dự báo tri thức trở thành lực lượng sản xuất trực tiếp đã được thời đại trí tuệ nhân tạo xác nhận.",
+  "w": [
+   "Sai: không khớp với luận điểm “Ý thức xã hội có thể vượt trước tồn tại xã hội”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội có thể vượt trước tồn tại xã hội”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội có thể vượt trước tồn tại xã hội”.",
+   "Đúng. Dự báo khoa học → ý thức xã hội vượt trước."
+  ],
+  "k": "Dự báo khoa học → ý thức xã hội vượt trước.",
+  "law": "Tính độc lập tương đối của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    198
+   ]
+  ]
+ },
+ {
+  "id": "TL29",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật lịch sử, con người là:",
+  "o": [
+   "Sản phẩm của ý niệm tuyệt đối",
+   "Thực thể thuần túy sinh học",
+   "Thực thể thuần túy tinh thần",
+   "Thực thể tự nhiên – xã hội có ý thức, chủ thể sáng tạo ra mọi giá trị vật chất và tinh thần"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.78): “Con người là một thực thể tự nhiên – xã hội có ý thức, chủ thể sáng tạo ra mọi giá trị vật chất và tinh thần”; tr.201 trình bày sự thống nhất giữa mặt sinh học và mặt xã hội.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thực thể tự nhiên – xã hội có ý thức, chủ thể sáng tạo ra mọi giá trị vật chất và tinh thần”.",
+   "Sai: không khớp với luận điểm “Thực thể tự nhiên – xã hội có ý thức, chủ thể sáng tạo ra mọi giá trị vật chất và tinh thần”.",
+   "Sai: không khớp với luận điểm “Thực thể tự nhiên – xã hội có ý thức, chủ thể sáng tạo ra mọi giá trị vật chất và tinh thần”.",
+   "Đúng. Con người: thực thể sinh học – xã hội."
+  ],
+  "k": "Con người: thực thể sinh học – xã hội.",
+  "law": "Bản chất con người",
+  "ref": [
+   [
+    "GT",
+    78
+   ],
+   [
+    "GT",
+    201
+   ]
+  ]
+ },
+ {
+  "id": "TL30",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Quần chúng nhân dân có vai trò:",
+  "o": [
+   "Chỉ là người thực hiện ý chí của lãnh tụ",
+   "Là lực lượng sản xuất cơ bản, động lực của các cuộc cách mạng và sáng tạo các giá trị tinh thần",
+   "Không ảnh hưởng đến tiến trình lịch sử",
+   "Chỉ giữ vai trò trong lĩnh vực kinh tế"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.212–213): quần chúng nhân dân là lực lượng sản xuất cơ bản của xã hội, là động lực cơ bản của mọi cuộc cách mạng xã hội, là người sáng tạo ra những giá trị văn hóa tinh thần.",
+  "w": [
+   "Sai: không khớp với luận điểm “Là lực lượng sản xuất cơ bản, động lực của các cuộc cách mạng và sáng tạo các giá trị tinh thần”.",
+   "Đúng. Quần chúng: sản xuất của cải – động lực cách mạng – sáng tạo tinh thần.",
+   "Sai: không khớp với luận điểm “Là lực lượng sản xuất cơ bản, động lực của các cuộc cách mạng và sáng tạo các giá trị tinh thần”.",
+   "Sai: không khớp với luận điểm “Là lực lượng sản xuất cơ bản, động lực của các cuộc cách mạng và sáng tạo các giá trị tinh thần”."
+  ],
+  "k": "Quần chúng: sản xuất của cải – động lực cách mạng – sáng tạo tinh thần.",
+  "law": "Vai trò của quần chúng nhân dân",
+  "ref": [
+   [
+    "GT",
+    212
+   ],
+   [
+    "GT",
+    213
+   ]
+  ]
+ },
+ {
+  "id": "TL31",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu nói của Chủ tịch Hồ Chí Minh: “Dễ trăm lần không dân cũng chịu, khó vạn lần dân liệu cũng xong” thể hiện quan điểm:",
+  "o": [
+   "Cá nhân kiệt xuất là động lực duy nhất của lịch sử",
+   "Vĩ nhân quyết định tiến trình lịch sử",
+   "Lịch sử do Thượng đế an bài",
+   "Quần chúng nhân dân là chủ thể sáng tạo chân chính ra lịch sử"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Câu nói khẳng định sức mạnh quyết định của nhân dân – phù hợp quan điểm duy vật lịch sử về vai trò quần chúng (giáo trình tr.212). Câu nói là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân là chủ thể sáng tạo chân chính ra lịch sử”.",
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân là chủ thể sáng tạo chân chính ra lịch sử”.",
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân là chủ thể sáng tạo chân chính ra lịch sử”.",
+   "Đúng. “Khó vạn lần dân liệu cũng xong” → vai trò quần chúng."
+  ],
+  "k": "“Khó vạn lần dân liệu cũng xong” → vai trò quần chúng.",
+  "law": "Vai trò của quần chúng nhân dân",
+  "ref": [
+   [
+    "GT",
+    212
+   ]
+  ]
+ },
+ {
+  "id": "TL32",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo chủ nghĩa duy vật lịch sử, lãnh tụ có vai trò:",
+  "o": [
+   "Thay thế vai trò của quần chúng",
+   "Nắm bắt xu thế khách quan, định hướng, tổ chức phong trào; thúc đẩy hoặc kìm hãm tiến trình lịch sử",
+   "Không có ảnh hưởng gì tới lịch sử",
+   "Quyết định chiều hướng phát triển của lịch sử"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình: lãnh tụ nắm bắt xu thế, định hướng chiến lược, tổ chức lực lượng; có thể thúc đẩy hay kìm hãm sự phát triển nhưng không quyết định xu hướng phát triển của lịch sử.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nắm bắt xu thế khách quan, định hướng, tổ chức phong trào; thúc đẩy hoặc kìm hãm tiến trình lịch sử”.",
+   "Đúng. Lãnh tụ: định hướng, tổ chức; thúc đẩy/kìm hãm – không quyết định xu hướng lịch sử.",
+   "Sai: không khớp với luận điểm “Nắm bắt xu thế khách quan, định hướng, tổ chức phong trào; thúc đẩy hoặc kìm hãm tiến trình lịch sử”.",
+   "Sai: không khớp với luận điểm “Nắm bắt xu thế khách quan, định hướng, tổ chức phong trào; thúc đẩy hoặc kìm hãm tiến trình lịch sử”."
+  ],
+  "k": "Lãnh tụ: định hướng, tổ chức; thúc đẩy/kìm hãm – không quyết định xu hướng lịch sử.",
+  "law": "Vai trò của lãnh tụ",
+  "ref": [
+   [
+    "GT",
+    213
+   ],
+   [
+    "GT",
+    214
+   ]
+  ]
+ },
+ {
+  "id": "TL33",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một doanh nghiệp may thay máy may đạp chân bằng dây chuyền tự động, năng suất tăng gấp nhiều lần. Sự thay đổi này trước hết là sự phát triển của yếu tố nào?",
+  "o": [
+   "Kiến trúc thượng tầng",
+   "Công cụ lao động",
+   "Đối tượng lao động",
+   "Quan hệ sở hữu"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Công cụ lao động là yếu tố động nhất, cách mạng nhất của lực lượng sản xuất, thước đo trình độ chinh phục tự nhiên (giáo trình tr.133). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Công cụ lao động”.",
+   "Đúng. Đổi mới máy móc → phát triển công cụ lao động.",
+   "Sai: không khớp với luận điểm “Công cụ lao động”.",
+   "Sai: không khớp với luận điểm “Công cụ lao động”."
+  ],
+  "k": "Đổi mới máy móc → phát triển công cụ lao động.",
+  "law": "Lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "TL34",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nguyên nhân sâu xa dẫn đến sự ra đời của giai cấp là:",
+  "o": [
+   "Sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” tương đối",
+   "Chiến tranh giữa các bộ lạc",
+   "Sự khác nhau về tôn giáo",
+   "Sự xuất hiện của nhà nước"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.152): nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất tạo ra “của dư”; nguyên nhân trực tiếp là chế độ tư hữu.",
+  "w": [
+   "Đúng. Sâu xa: LLSX phát triển, có của dư · Trực tiếp: tư hữu.",
+   "Sai: không khớp với luận điểm “Sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” tương đối”.",
+   "Sai: không khớp với luận điểm “Sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” tương đối”.",
+   "Sai: không khớp với luận điểm “Sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” tương đối”."
+  ],
+  "k": "Sâu xa: LLSX phát triển, có của dư · Trực tiếp: tư hữu.",
+  "law": "Nguồn gốc giai cấp",
+  "ref": [
+   [
+    "GT",
+    152
+   ]
+  ]
+ },
+ {
+  "id": "TL35",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ý thức xã hội được hình thành trực tiếp từ hoạt động thực tiễn hằng ngày, chưa được hệ thống hóa, khái quát thành lý luận là:",
+  "o": [
+   "Ý thức xã hội thông thường",
+   "Ý thức khoa học",
+   "Ý thức lý luận",
+   "Hệ tư tưởng"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn) dựa trên giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK – không phải câu của tài liệu gốc.",
+  "e": "Giáo trình (tr.190): ý thức xã hội thông thường là tri thức, quan niệm hình thành trực tiếp trong hoạt động hằng ngày, chưa được hệ thống hóa.",
+  "w": [
+   "Đúng. Ý thức thông thường: trực tiếp, chưa hệ thống.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội thông thường”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội thông thường”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội thông thường”."
+  ],
+  "k": "Ý thức thông thường: trực tiếp, chưa hệ thống.",
+  "law": "Ý thức xã hội thông thường và lý luận",
+  "ref": [
+   [
+    "GT",
+    190
+   ]
+  ]
+ }
+]

@@ -126,3 +126,10 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 - **Đã kiểm chứng:** đáp án khớp giáo trình/slide hoặc phản hồi LMS.
 - **Cần kiểm tra lại:** nguồn mâu thuẫn giáo trình, hoặc đề không có đáp án và giáo trình không nêu trực tiếp.
 - Kiến thức ngoài tài liệu được ghi rõ “kiến thức bổ sung, không có trong slide”.
+
+## 8. Câu hỏi tự tạo (tách riêng, không thuộc ngân hàng có nguồn)
+
+- 97 câu trắc nghiệm do Claude soạn ngày 19/12/2026 theo yêu cầu của người học, lưu ở `bank/gen.json`, mã `TK..` (Chương 1: 21), `TB..` (Chương 2: 41), `TL..` (Chương 3: 35). Mức độ: Nhớ 42 · Hiểu 32 · Vận dụng 23.
+- Bám câu chữ giáo trình 2021 và kiểu ra đề của đề 1494 + 100 câu Tài liệu học tập ĐHBK (nguyên văn, điền khuyết, tục ngữ, tình huống). Mỗi câu ghi trang giáo trình; khi soạn đã kiểm tra tự động rằng cụm từ then chốt có thật trên trang được ghi. Ví dụ, tục ngữ ngoài tài liệu được ghi “kiến thức bổ sung, không có trong slide”.
+- Đã loại các câu trùng ý với ngân hàng có nguồn (đối chiếu độ giống lời dẫn + đáp án) và các câu không tìm được căn cứ trong giáo trình.
+- Trên website: mục “Câu hỏi tự tạo” riêng ở trang Luyện đề (3 bộ theo chương + “Đề kiểm tra từ câu tự tạo” 40 câu/50 phút, tỉ lệ 10/17/13); ô “Trộn câu tự tạo” (mặc định tắt) quyết định có trộn câu tự tạo vào ôn theo chương, đề thi thử và tìm kiếm hay không. Câu tự tạo luôn mang nhãn “Câu tự tạo” và không tính vào các số liệu kiểm kê ở trên.

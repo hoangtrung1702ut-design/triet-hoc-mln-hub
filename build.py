@@ -5,7 +5,7 @@ import json, glob, sys, collections, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 Q = []
-for f in sorted(glob.glob(os.path.join(ROOT, 'bank', '*.json'))):
+for f in sorted(glob.glob(os.path.join(ROOT, 'bank', 'ch*.json'))):
     Q += json.load(open(f, encoding='utf-8'))
 byid = {q['id']: q for q in Q}
 
@@ -273,11 +273,18 @@ PAGES_PATH = os.path.join(ROOT, 'pages.json')  # văn bản tài liệu (không 
 pages = json.load(open(PAGES_PATH, encoding='utf-8')) if os.path.exists(PAGES_PATH) else None
 if pages is None: print('Lưu ý: không có pages.json → bỏ qua bước kiểm tra trang tham chiếu.')
 REQ = ['id', 'ch', 'tp', 'ty', 'q', 'st', 'e', 'k', 'law', 'ref', 'd']
-for q in Q:
+# Câu tự tạo (Claude soạn) – lưu riêng ở bank/gen.json, KHÔNG trộn vào ngân hàng có nguồn; mã TK/TB/TL.
+GEN = json.load(open(os.path.join(ROOT, 'bank', 'gen.json'), encoding='utf-8')) if os.path.exists(os.path.join(ROOT, 'bank', 'gen.json')) else []
+GPRE = {'TK': 1, 'TB': 2, 'TL': 3}
+for q in GEN:
+    if not q.get('gen') or GPRE.get(q['id'][:2]) != q.get('ch') or q['id'] in byid: errs.append(f'{q["id"]}: câu tự tạo sai mã/chương hoặc thiếu cờ gen')
+    if q.get('ty') != 'mcq': errs.append(f'{q["id"]}: câu tự tạo phải là trắc nghiệm')
+if len({q['id'] for q in GEN}) != len(GEN): errs.append('mã câu tự tạo bị trùng')
+for q in Q + GEN:
     k = q.get('id', '?')
     for f in REQ:
         if f not in q or q[f] in (None, ''): errs.append(f'{k}: thiếu {f}')
-    if PREFIX.get(k[:1]) != q.get('ch'): errs.append(f'{k}: mã câu không khớp chương {q.get("ch")}')
+    if not q.get('gen') and PREFIX.get(k[:1]) != q.get('ch'): errs.append(f'{k}: mã câu không khớp chương {q.get("ch")}')
     if q.get('d') not in (1, 2, 3): errs.append(f'{k}: mức độ d lạ')
     if q.get('ty') in ('mcq', 'tf'):
         if not isinstance(q.get('o'), list) or len(q['o']) < 2: errs.append(f'{k}: thiếu phương án'); continue
@@ -322,6 +329,18 @@ for q in Q:
 out = {'version': '2026-12-19', 'chapters': [{k: v for k, v in c.items() if k != 'prefix'} for c in CHAPTERS],
        'docs': {k: {'name': v['name'], 'unit': v['unit']} for k, v in DOCS.items()},
        'exams': EXAMS, 'questions': Q}
+GEN_EXAMS = []
+for c in CHAPTERS:
+    gq = [q for q in GEN if q['ch'] == c['n']]
+    if not gq: continue
+    eid = f'gen{c["n"]}'
+    GEN_EXAMS.append({'id': eid, 'name': f'Câu tự tạo – Chương {c["n"]}', 'term': 'Câu hỏi tự tạo (Claude soạn)', 'date': '', 'shift': '', 'time': 0, 'kind': 'gen',
+                      'file': 'Soạn từ giáo trình Triết học Mác – Lênin 2021, theo kiểu ra đề của đề thi 1494 và 100 câu Tài liệu học tập ĐHBK',
+                      'note': 'Không phải câu của tài liệu gốc. Mỗi câu ghi trang giáo trình làm căn cứ.',
+                      'items': [{'no': i + 1, 'id': q['id'], 'page': None, 'perm': None} for i, q in enumerate(gq)]})
+    for i, q in enumerate(gq): q['src'] = [{'exam': eid, 'no': i + 1, 'page': None}]
+out['gen'] = GEN
+out['genExams'] = GEN_EXAMS
 os.makedirs(os.path.join(ROOT, 'site'), exist_ok=True)
 json.dump(out, open(os.path.join(ROOT, 'site', 'bank.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
 
@@ -339,4 +358,4 @@ review = [q for q in Q if q['st'] != 'v']
 with open(os.path.join(ROOT, 'review_list.txt'), 'w', encoding='utf-8') as f:
     for q in review:
         f.write(f'{q["id"]} [{q["st"]}] ' + '; '.join(f'{names[s["exam"]]} câu {s["no"]}' for s in used[q['id']]) + f'\n   {q.get("nt", "")}\n')
-print('Cần kiểm tra lại:', len(review), '· Build OK – không có lỗi.')
+print('Câu tự tạo:', len(GEN), dict(collections.Counter(q['ch'] for q in GEN)), '· Cần kiểm tra lại:', len(review), '· Build OK – không có lỗi.')
