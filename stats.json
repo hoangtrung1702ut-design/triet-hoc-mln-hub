@@ -1,0 +1,34 @@
+{
+ "files_read": 7,
+ "sources": 5,
+ "extracted": 146,
+ "unique": 106,
+ "dupes": 40,
+ "per_ch": {
+  "1": 35,
+  "2": 36,
+  "3": 35
+ },
+ "per_ty": {
+  "mcq": 60,
+  "essay": 18,
+  "recall": 28
+ },
+ "per_st": {
+  "v": 102,
+  "r": 4
+ },
+ "per_d": {
+  "1": 50,
+  "2": 37,
+  "3": 19
+ },
+ "per_source": {
+  "c1q30": 30,
+  "c2q30": 30,
+  "bt40": 40,
+  "c3q28": 28,
+  "gtoq": 18
+ },
+ "multi_source": 40
+}

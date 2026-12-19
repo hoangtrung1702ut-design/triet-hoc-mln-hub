@@ -1,0 +1,1253 @@
+[
+ {
+  "id": "K01",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo triết học Mác - Lênin, phép biện chứng là học thuyết về",
+  "o": [
+   "những vấn đề chung nhất của giới tự nhiên và của tư duy con người",
+   "những quan niệm về thế giới, vị trí của con người trong thế giới",
+   "mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất",
+   "sự thống nhất biện chứng giữa hoạt động lý luận và hoạt động thực tiễn"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 8: C (phản hồi LMS)",
+  "e": "Giáo trình nêu: C. Mác và Ph. Ăngghen kế thừa hạt nhân hợp lý trong phép biện chứng duy tâm để xây dựng phép biện chứng duy vật “với tư cách là học thuyết về mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất”. Hai nội dung cốt lõi của phép biện chứng chính là hai nguyên lý: mối liên hệ phổ biến và sự phát triển.",
+  "w": [
+   "Sai: “những vấn đề chung nhất của giới tự nhiên và tư duy” gần với cách hiểu về đối tượng của triết học nói chung, không phải định nghĩa phép biện chứng.",
+   "Sai: “quan niệm về thế giới và vị trí con người trong thế giới” là nội dung của thế giới quan.",
+   "Đúng: phép biện chứng là học thuyết về mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất.",
+   "Sai: sự thống nhất giữa lý luận và thực tiễn là một nguyên tắc của lý luận nhận thức, không phải định nghĩa phép biện chứng."
+  ],
+  "k": "Phép biện chứng duy vật = học thuyết về mối liên hệ phổ biến và về sự phát triển dưới hình thức hoàn bị nhất.",
+  "law": "Khái niệm phép biện chứng duy vật",
+  "ref": [
+   [
+    "GT",
+    24
+   ],
+   [
+    "GT",
+    85
+   ],
+   [
+    "SL2",
+    45
+   ]
+  ]
+ },
+ {
+  "id": "K02",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguồn gốc lý luận trực tiếp của triết học Mác là kế thừa thế giới quan duy vật, vô thần của Feuerbach và nội dung hợp lý trong",
+  "o": [
+   "phép biện chứng của Feuerbach",
+   "phép siêu hình của Feuerbach",
+   "phép siêu hình của Hegel",
+   "phép biện chứng của Hegel"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 15: A (phản hồi LMS)",
+  "e": "Triết học cổ điển Đức, đặc biệt “hạt nhân hợp lý” trong triết học Hegel và Feuerbach, là nguồn gốc lý luận trực tiếp của triết học Mác. Từ Feuerbach, Mác kế thừa chủ nghĩa duy vật, vô thần; từ Hegel, Mác kế thừa phép biện chứng (sau khi cải tạo khỏi tính duy tâm). Slide Chương 1 tóm tắt: “Hêghen – Phép biện chứng; Phoiơbắc – Chủ nghĩa duy vật”.",
+  "w": [
+   "Sai: Feuerbach để lại chủ nghĩa duy vật (nhưng còn siêu hình); phép biện chứng là di sản của Hegel.",
+   "Sai: phép siêu hình không phải là “nội dung hợp lý” được Mác kế thừa.",
+   "Sai: Hegel là nhà biện chứng (duy tâm), không phải nhà siêu hình.",
+   "Đúng: Mác kế thừa phép biện chứng của Hegel, gạt bỏ vỏ duy tâm thần bí."
+  ],
+  "k": "Nguồn gốc lý luận trực tiếp: chủ nghĩa duy vật của Feuerbach + phép biện chứng của Hegel (triết học cổ điển Đức).",
+  "law": "Nguồn gốc lý luận của triết học Mác",
+  "ref": [
+   [
+    "GT",
+    26
+   ],
+   [
+    "SL1",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "K03",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thuật ngữ “Triết học” φιλοσοφία (tiếng Hy Lạp) có nghĩa là",
+  "o": [
+   "sự truy tìm chân lý",
+   "yêu mến sự thông thái",
+   "chiêm ngưỡng khoa học",
+   "khát khao tri thức"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 22: A (phản hồi LMS)",
+  "e": "Philosophia xuất hiện ở Hy Lạp cổ đại với nghĩa là “yêu mến sự thông thái” (yêu thích trí tuệ). Người Hy Lạp hiểu philosophia vừa là giải thích vũ trụ, định hướng nhận thức và hành vi, vừa là khát vọng tìm kiếm chân lý.",
+  "w": [
+   "Sai: “truy tìm bản chất đối tượng” là nghĩa của chữ “triết” ở Trung Hoa cổ đại, không phải nghĩa gốc của từ Hy Lạp.",
+   "Đúng: philosophia = yêu mến sự thông thái.",
+   "Sai: “chiêm ngưỡng” là nghĩa gốc của thuật ngữ darśana ở Ấn Độ cổ đại.",
+   "Sai: khát vọng tri thức là hàm ý đi kèm, không phải nghĩa của thuật ngữ."
+  ],
+  "k": "Trung Hoa: triết = trí; Ấn Độ: darśana = chiêm ngưỡng; Hy Lạp: philosophia = yêu mến sự thông thái.",
+  "law": "Khái niệm triết học (Philosophia)",
+  "ref": [
+   [
+    "GT",
+    11
+   ],
+   [
+    "SL1",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "K04",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Mác và Ăngghen đã thực hiện bước chuyển lập trường từ dân chủ cách mạng và nhân đạo chủ nghĩa sang lập trường của",
+  "o": [
+   "giai cấp tư sản và nhân đạo cộng sản",
+   "giai cấp công nhân và nhân đạo cộng sản",
+   "chuyên chính vô sản và chủ nghĩa cộng sản",
+   "liên minh công nhân, nông dân và trí thức"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 25: B (phản hồi LMS)",
+  "e": "Giáo trình viết: C. Mác và Ph. Ăngghen “đã thực hiện một bước chuyển lập trường từ dân chủ cách mạng và nhân đạo chủ nghĩa sang lập trường giai cấp công nhân và nhân đạo cộng sản”. Chỉ đứng trên lập trường giai cấp công nhân mới đưa ra được quan điểm duy vật lịch sử.",
+  "w": [
+   "Sai: Mác và Ăngghen phê phán, không đứng trên lập trường giai cấp tư sản.",
+   "Đúng: lập trường giai cấp công nhân và nhân đạo cộng sản (nguyên văn giáo trình).",
+   "Sai: “chuyên chính vô sản” là một nội dung lý luận về sau, không phải tên gọi của bước chuyển lập trường này.",
+   "Sai: “liên minh công – nông – trí thức” là khái niệm thuộc lý luận cách mạng sau này."
+  ],
+  "k": "Bước chuyển lập trường: dân chủ cách mạng + nhân đạo chủ nghĩa → giai cấp công nhân + nhân đạo cộng sản.",
+  "law": "Nhân tố chủ quan trong sự hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "K05",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Từ năm 1841 đến năm 1844, tư tưởng triết học của Mác đã quá độ từ chủ nghĩa duy tâm và dân chủ cách mạng sang",
+  "o": [
+   "chủ nghĩa duy vật và chủ nghĩa cộng sản",
+   "chủ nghĩa tự do và chủ nghĩa nhân đạo",
+   "chủ nghĩa tông phái và quan điểm vô thần",
+   "chủ nghĩa thực dụng và tư tưởng tiến bộ"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 38: C (phản hồi LMS)",
+  "e": "Giáo trình chia ba thời kỳ: (1) 1841–1844: quá độ từ chủ nghĩa duy tâm và dân chủ cách mạng sang chủ nghĩa duy vật và chủ nghĩa cộng sản; (2) 1844–1848: đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử; (3) 1848–1895: bổ sung, phát triển toàn diện lý luận triết học.",
+  "w": [
+   "Đúng: 1841–1844 là thời kỳ chuyển sang chủ nghĩa duy vật và chủ nghĩa cộng sản.",
+   "Sai: chủ nghĩa tự do, nhân đạo là điểm xuất phát (tinh thần nhân đạo, yêu tự do), không phải điểm đến.",
+   "Sai: không có “chủ nghĩa tông phái” trong mô tả của giáo trình.",
+   "Sai: chủ nghĩa thực dụng không liên quan đến quá trình này."
+  ],
+  "k": "1841–1844: duy tâm + dân chủ cách mạng → duy vật + cộng sản; 1844–1848: nêu nguyên lý; 1848–1895: phát triển toàn diện.",
+  "law": "Các thời kỳ hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    29
+   ],
+   [
+    "SL1",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "K06",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thuật ngữ triết học: “Gnosticism” có nghĩa là",
+  "o": [
+   "khẳng định khả năng nhận thức của con người",
+   "đề cao nhận thức của con người về yếu tố bẩm sinh",
+   "phủ định khả năng nhận thức của con người",
+   "nghi ngờ khả năng nhận thức của con người"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1)",
+  "e": "Học thuyết triết học khẳng định khả năng nhận thức của con người được gọi là thuyết khả tri (gnosticism, thuyết có thể biết). Ngược lại là thuyết bất khả tri (agnosticism) phủ nhận khả năng đó; còn hoài nghi luận nghi ngờ khả năng nhận thức.",
+  "w": [
+   "Đúng: gnosticism = thuyết khả tri, khẳng định khả năng nhận thức.",
+   "Sai: đề cao yếu tố bẩm sinh là đặc điểm của một số quan niệm duy tâm về nhận thức, không phải nghĩa của thuật ngữ.",
+   "Sai: phủ định khả năng nhận thức là agnosticism (thuyết bất khả tri).",
+   "Sai: nghi ngờ khả năng nhận thức là hoài nghi luận."
+  ],
+  "k": "Gnosticism – khả tri (có thể biết); Agnosticism – bất khả tri (không thể biết).",
+  "law": "Thuyết khả tri (Gnosticism)",
+  "ref": [
+   [
+    "GT",
+    20
+   ],
+   [
+    "SL1",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K07",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Triết học Mác - Lênin nhận định mặt trái cơ bản nhất trong sự phát triển của chủ nghĩa tư bản là tình trạng",
+  "o": [
+   "bóc lột, nô dịch, thống trị người lao động ngày càng gay gắt",
+   "bạo lực, thất nghiệp, nghèo đói tăng nhanh trong toàn xã hội",
+   "thất học, tệ nạn xã hội và phân biệt chủng tộc ngày càng sâu sắc",
+   "dân chủ hình thức và chính sách ngu dân diễn ra ở khắp nơi"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 18: C (phản hồi LMS)",
+  "nt": "Giáo trình không có câu nguyên văn “mặt trái cơ bản nhất”; đáp án trùng với phản hồi LMS (Bài tập tổng hợp, câu 18) và phù hợp nội dung giáo trình tr.25 (mâu thuẫn, bất công, đối kháng xã hội ngày càng sâu sắc).",
+  "e": "Giáo trình mô tả: chủ nghĩa tư bản làm của cải tăng lên nhưng “bất công xã hội tăng thêm, đối kháng xã hội sâu sắc hơn”, xung đột vô sản – tư sản trở thành đấu tranh giai cấp. Gốc rễ của các hiện tượng đó là quan hệ bóc lột, nô dịch, thống trị người lao động – mặt trái cơ bản nhất.",
+  "w": [
+   "Đúng: tình trạng bóc lột, nô dịch, thống trị người lao động là bản chất của mặt trái chủ nghĩa tư bản.",
+   "Sai: bạo lực, thất nghiệp, nghèo đói là hệ quả, không phải mặt trái cơ bản nhất.",
+   "Sai: thất học, tệ nạn, phân biệt chủng tộc là hiện tượng phái sinh.",
+   "Sai: “dân chủ hình thức” là biểu hiện chính trị, không phải mặt trái cơ bản nhất."
+  ],
+  "k": "Mặt trái cơ bản nhất của chủ nghĩa tư bản là bóc lột, nô dịch, thống trị người lao động.",
+  "law": "Điều kiện kinh tế – xã hội ra đời triết học Mác",
+  "ref": [
+   [
+    "GT",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "K08",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Với ba phát minh định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào và thuyết tiến hóa, khoa học đã vạch ra cơ sở lý luận nào cho triết học?",
+  "o": [
+   "Các hình thức vận động khác nhau trong tính hiện hữu của giới tự nhiên",
+   "Các hình thức vận động khác nhau trong tính tồn tại của thế giới vật chất",
+   "Các hình thức vận động khác nhau trong tính thống nhất vật chất của thế giới",
+   "Các hình thức vận động khác nhau trong tính thống nhất tinh thần của thế giới"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1)",
+  "e": "Ba phát minh (định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa) đã vạch ra “mối liên hệ thống nhất giữa những dạng tồn tại khác nhau, các hình thức vận động khác nhau trong tính thống nhất vật chất của thế giới”, đồng thời vạch ra tính biện chứng của sự vận động, phát triển.",
+  "w": [
+   "Sai: “tính hiện hữu của giới tự nhiên” không phải cách diễn đạt của giáo trình.",
+   "Sai: “tính tồn tại của thế giới vật chất” chưa nói lên sự thống nhất – điểm mấu chốt của luận điểm.",
+   "Đúng: các hình thức vận động khác nhau trong tính thống nhất vật chất của thế giới.",
+   "Sai: “thống nhất tinh thần” là quan điểm duy tâm, trái ngược ý nghĩa của các phát minh."
+  ],
+  "k": "Ba phát minh lớn chứng minh tính thống nhất vật chất của thế giới và tính biện chứng của tự nhiên.",
+  "law": "Tiền đề khoa học tự nhiên của triết học Mác",
+  "ref": [
+   [
+    "GT",
+    28
+   ],
+   [
+    "SL1",
+    31
+   ]
+  ]
+ },
+ {
+  "id": "K09",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Vào những năm 40 của thế kỷ XIX, giai cấp đã phát triển mạnh mẽ cùng với sự phát triển của phương thức sản xuất tư bản chủ nghĩa là",
+  "o": [
+   "giai cấp tư sản và giai cấp tiểu tư sản",
+   "giai cấp nông dân và đội ngũ trí thức",
+   "giai cấp công nhân và giai cấp nông dân",
+   "giai cấp vô sản và giai cấp tư sản"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 6: C (phản hồi LMS)",
+  "e": "Giáo trình viết: “Giai cấp vô sản và giai cấp tư sản ra đời, lớn lên cùng với sự hình thành và phát triển của phương thức sản xuất tư bản chủ nghĩa trong lòng chế độ phong kiến.”",
+  "w": [
+   "Sai: tiểu tư sản không phải giai cấp cơ bản gắn với phương thức sản xuất tư bản chủ nghĩa.",
+   "Sai: nông dân là giai cấp cơ bản của xã hội phong kiến.",
+   "Sai: chỉ đúng một nửa (công nhân); nông dân không phải giai cấp phát triển cùng tư bản chủ nghĩa.",
+   "Đúng: giai cấp vô sản và giai cấp tư sản."
+  ],
+  "k": "Hai giai cấp cơ bản của phương thức sản xuất tư bản chủ nghĩa: vô sản và tư sản.",
+  "law": "Điều kiện kinh tế – xã hội ra đời triết học Mác",
+  "ref": [
+   [
+    "GT",
+    25
+   ],
+   [
+    "SL1",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "K10",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi xem xét về nguồn gốc xã hội và lập trường giai cấp, thì chủ nghĩa duy vật thường gắn với lợi ích của",
+  "o": [
+   "giai cấp địa chủ, quý tộc và quan lại",
+   "giai cấp và lực lượng tiến bộ trong lịch sử",
+   "tầng lớp vua chúa, địa chủ và quan lại",
+   "tầng lớp quý tộc, tiểu tư sản và tăng lữ"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 7: B (phản hồi LMS)",
+  "e": "Chủ nghĩa duy vật phản ánh hiện thực đúng như nó tồn tại và là công cụ giúp những lực lượng tiến bộ trong xã hội cải tạo hiện thực. Ngược lại, chủ nghĩa duy tâm có nguồn gốc xã hội từ sự tách rời lao động trí óc với lao động chân tay và thường được các giai cấp thống trị lợi dụng.",
+  "w": [
+   "Sai: địa chủ, quý tộc, quan lại là những lực lượng thống trị thường gắn với quan điểm duy tâm, tôn giáo.",
+   "Đúng: chủ nghĩa duy vật thường gắn với lợi ích của giai cấp và lực lượng tiến bộ trong lịch sử.",
+   "Sai: vua chúa, địa chủ, quan lại – tương tự phương án A.",
+   "Sai: tăng lữ là lực lượng gắn với tôn giáo, duy tâm."
+  ],
+  "k": "Duy vật – lực lượng tiến bộ; duy tâm – thường bị giai cấp thống trị lợi dụng.",
+  "law": "Chủ nghĩa duy vật – nguồn gốc xã hội, lập trường giai cấp",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "GT",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K11",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong triết học hiện đại, đặc biệt triết học mácxít, có hai phương pháp tư duy chung nhất đối lập nhau đó là",
+  "o": [
+   "phân tích và tổng hợp",
+   "biện chứng và siêu hình",
+   "diễn dịch và quy nạp",
+   "chứng minh và so sánh"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1)",
+  "e": "Giáo trình: trong triết học hiện đại, đặc biệt triết học mácxít, “biện chứng” và “siêu hình” được dùng trước hết để chỉ hai phương pháp tư duy chung nhất đối lập nhau: phương pháp biện chứng và phương pháp siêu hình.",
+  "w": [
+   "Sai: phân tích – tổng hợp là cặp phương pháp nhận thức chung, không đối lập nhau.",
+   "Đúng: biện chứng và siêu hình.",
+   "Sai: diễn dịch – quy nạp là các phương pháp suy luận logic, bổ sung cho nhau.",
+   "Sai: chứng minh, so sánh là thao tác tư duy cụ thể."
+  ],
+  "k": "Hai phương pháp tư duy chung nhất đối lập: biện chứng (xem xét trong liên hệ, vận động) và siêu hình (cô lập, tĩnh tại).",
+  "law": "Khái niệm biện chứng và siêu hình",
+  "ref": [
+   [
+    "GT",
+    22
+   ],
+   [
+    "SL1",
+    24
+   ]
+  ]
+ },
+ {
+  "id": "K12",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo triết học Mác - Lênin, nguồn gốc xã hội của chủ nghĩa duy tâm là do",
+  "o": [
+   "phân công lao động xã hội, chuyên ngành và chuyên môn hóa sản xuất",
+   "đấu tranh giai cấp nổ ra mạnh mẽ giữa các giai cấp không đối kháng",
+   "bảo vệ địa vị thống trị của các tầng lớp quý tộc, các nhà khoa học",
+   "tách rời lao động trí óc với lao động chân tay và đề cao lao động trí óc"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 14: A (phản hồi LMS)",
+  "e": "Giáo trình: bên cạnh nguồn gốc nhận thức, chủ nghĩa duy tâm có nguồn gốc xã hội: “sự tách rời lao động trí óc với lao động chân tay và địa vị thống trị của lao động trí óc đối với lao động chân tay” đã tạo ra quan niệm về vai trò quyết định của nhân tố tinh thần.",
+  "w": [
+   "Sai: phân công lao động, chuyên môn hóa là hiện tượng kinh tế, chưa chỉ ra điểm mấu chốt (tách rời và đề cao lao động trí óc).",
+   "Sai: đấu tranh giữa các giai cấp “không đối kháng” là cách nói không chính xác và không phải nguồn gốc của duy tâm.",
+   "Sai: các nhà khoa học không phải là “tầng lớp thống trị”; vế này lẫn lộn.",
+   "Đúng: tách rời lao động trí óc với lao động chân tay và đề cao lao động trí óc."
+  ],
+  "k": "Nguồn gốc xã hội của duy tâm: lao động trí óc tách khỏi và thống trị lao động chân tay.",
+  "law": "Nguồn gốc của chủ nghĩa duy tâm",
+  "ref": [
+   [
+    "GT",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K13",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học ra đời vào khoảng từ thế kỷ thứ VIII đến thế kỷ VI trước Công nguyên và phát triển mạnh mẽ ở",
+  "o": [
+   "Nga, Trung Quốc, Hy Lạp, Pháp",
+   "Trung Quốc, Ấn Độ, Hy Lạp",
+   "Đức, Nga, Hy Lạp, Pháp, Anh",
+   "Đức, Trung Quốc, Hy Lạp, Ấn Độ"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 3: D (phản hồi LMS)",
+  "e": "Triết học ra đời ở cả phương Đông và phương Tây gần như cùng thời (thế kỷ VIII – VI TCN) tại các trung tâm văn minh lớn thời cổ đại. Slide: ở phương Tây sớm nhất là Hy Lạp cổ đại; ở phương Đông sớm nhất là Trung Hoa và Ấn Độ cổ đại.",
+  "w": [
+   "Sai: Nga, Pháp không phải trung tâm triết học cổ đại.",
+   "Đúng: Trung Quốc, Ấn Độ, Hy Lạp.",
+   "Sai: Đức, Nga, Pháp, Anh là trung tâm triết học thời cận – hiện đại.",
+   "Sai: Đức không thuộc các trung tâm ra đời triết học thời cổ đại."
+  ],
+  "k": "Ba cái nôi triết học cổ đại: Trung Hoa, Ấn Độ, Hy Lạp (thế kỷ VIII – VI TCN).",
+  "law": "Nguồn gốc của triết học",
+  "ref": [
+   [
+    "GT",
+    8
+   ],
+   [
+    "SL1",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "K14",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Giữa những năm 40 của thế kỷ XIX, triết học Mác ra đời trong điều kiện phương thức sản xuất tư bản chủ nghĩa đã trở thành",
+  "o": [
+   "phương thức sản xuất chủ yếu",
+   "phương thức sản xuất thống trị",
+   "phương thức sản xuất mầm mống",
+   "phương thức sản xuất tàn dư"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 33: A (phản hồi LMS)",
+  "nt": "Giáo trình dùng cách diễn đạt “phương thức sản xuất tư bản chủ nghĩa được củng cố vững chắc”, “giai cấp tư sản trở thành giai cấp thống trị”; đáp án “thống trị” trùng phản hồi LMS (Bài tập tổng hợp, câu 33).",
+  "e": "Những năm 40 thế kỷ XIX, cách mạng công nghiệp làm phương thức sản xuất tư bản chủ nghĩa được củng cố vững chắc ở các nước chủ yếu châu Âu; chế độ tư bản được xác lập và giai cấp tư sản trở thành giai cấp thống trị. Vì vậy phương thức sản xuất tư bản chủ nghĩa lúc đó là phương thức sản xuất thống trị.",
+  "w": [
+   "Sai: “chủ yếu” chưa phản ánh đúng vị thế đã xác lập, chi phối toàn xã hội.",
+   "Đúng: phương thức sản xuất thống trị.",
+   "Sai: “mầm mống” là giai đoạn tư bản chủ nghĩa mới manh nha trong lòng xã hội phong kiến (trước đó nhiều thế kỷ).",
+   "Sai: “tàn dư” là phương thức sản xuất cũ đang mất dần."
+  ],
+  "k": "Thế kỷ XIX (thập niên 40): tư bản chủ nghĩa đã là phương thức sản xuất thống trị ở châu Âu.",
+  "law": "Điều kiện kinh tế – xã hội ra đời triết học Mác",
+  "ref": [
+   [
+    "GT",
+    24
+   ],
+   [
+    "GT",
+    25
+   ]
+  ]
+ },
+ {
+  "id": "K15",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt triết học hiện đại là mối quan hệ giữa",
+  "o": [
+   "ý thức với tồn tại",
+   "tồn tại với tư duy",
+   "thế giới với ý thức",
+   "tư duy với tồn tại"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1)",
+  "e": "Ph. Ăngghen viết: “Vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề quan hệ giữa tư duy với tồn tại”. Câu hỏi giữ đúng thứ tự từ ngữ của nguyên văn.",
+  "w": [
+   "Sai: đảo thứ tự so với nguyên văn của Ăngghen.",
+   "Sai: đảo thứ tự so với nguyên văn của Ăngghen.",
+   "Sai: “thế giới với ý thức” không phải nguyên văn.",
+   "Đúng: quan hệ giữa tư duy với tồn tại."
+  ],
+  "k": "Vấn đề cơ bản của triết học = quan hệ giữa tư duy với tồn tại (ý thức – vật chất); gồm hai mặt: bản thể luận và nhận thức luận.",
+  "law": "Vấn đề cơ bản của triết học (Ph. Ăngghen)",
+  "ref": [
+   [
+    "GT",
+    18
+   ],
+   [
+    "SL1",
+    14
+   ]
+  ]
+ },
+ {
+  "id": "K16",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học Mác – Lênin xác định đối tượng nghiên cứu chung của triết học là",
+  "o": [
+   "môi trường",
+   "thế giới",
+   "con người",
+   "xã hội"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1)",
+  "e": "Triết học nghiên cứu thế giới như một chỉnh thể, tìm ra những quy luật phổ biến nhất của tự nhiên, xã hội và tư duy. Môi trường, con người, xã hội đều chỉ là một bộ phận của thế giới, là đối tượng của các khoa học cụ thể.",
+  "w": [
+   "Sai: môi trường là đối tượng của khoa học môi trường.",
+   "Đúng: thế giới (với tư cách một chỉnh thể).",
+   "Sai: con người chỉ là một bộ phận (dù là vấn đề quan trọng) của đối tượng triết học.",
+   "Sai: xã hội là đối tượng của các khoa học xã hội cụ thể."
+  ],
+  "k": "Đối tượng của triết học là thế giới nói chung – các quan hệ phổ biến và quy luật chung nhất của tự nhiên, xã hội, tư duy.",
+  "law": "Đối tượng của triết học",
+  "ref": [
+   [
+    "GT",
+    13
+   ],
+   [
+    "SL1",
+    8
+   ]
+  ]
+ },
+ {
+  "id": "K17",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thuật ngữ “thế giới quan” trong triết học Mác - Lênin được hiểu là",
+  "o": [
+   "hệ thống quan điểm của con người về thế giới",
+   "tri thức, niềm tin, lý tưởng, quan điểm và ý chí",
+   "thế giới cảm tính, thế giới tinh thần và thế giới lý tính",
+   "thế giới vật chất, thực tiễn xã hội và thế giới ý thức"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1)",
+  "e": "Giáo trình: “Khái niệm thế giới quan, hiểu một cách ngắn gọn, là hệ thống quan điểm của con người về thế giới.” Định nghĩa đầy đủ: hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về thế giới và vị trí của con người trong thế giới đó.",
+  "w": [
+   "Đúng: hệ thống quan điểm của con người về thế giới.",
+   "Sai: tri thức, niềm tin, lý tưởng… là các thành phần của thế giới quan, không phải định nghĩa.",
+   "Sai: không có cách chia “thế giới cảm tính – tinh thần – lý tính” như vậy.",
+   "Sai: liệt kê các “thế giới” không phải là khái niệm thế giới quan."
+  ],
+  "k": "Thế giới quan = hệ thống quan điểm của con người về thế giới; triết học là hạt nhân lý luận của thế giới quan.",
+  "law": "Khái niệm thế giới quan",
+  "ref": [
+   [
+    "GT",
+    15
+   ],
+   [
+    "SL1",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "K18",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi triết gia Berkeley khẳng định: mọi sự vật, hiện tượng chỉ là phức hợp những cảm giác của cá nhân con người là ông đã biểu hiện lập trường của",
+  "o": [
+   "chủ nghĩa duy tâm khách quan",
+   "chủ nghĩa duy vật biện chứng",
+   "chủ nghĩa duy tâm chủ quan",
+   "chủ nghĩa duy vật chất phác"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 4: A (phản hồi LMS)",
+  "e": "Chủ nghĩa duy tâm chủ quan thừa nhận tính thứ nhất của ý thức con người, phủ nhận sự tồn tại khách quan của hiện thực và khẳng định mọi sự vật, hiện tượng chỉ là “phức hợp của những cảm giác” – đúng như luận điểm của Berkeley.",
+  "w": [
+   "Sai: duy tâm khách quan coi tinh thần khách quan (ý niệm tuyệt đối…) có trước, không coi sự vật là phức hợp cảm giác cá nhân.",
+   "Sai: duy vật biện chứng thừa nhận vật chất tồn tại khách quan.",
+   "Đúng: duy tâm chủ quan.",
+   "Sai: duy vật chất phác đồng nhất vật chất với một chất cụ thể (nước, lửa…)."
+  ],
+  "k": "Duy tâm chủ quan: sự vật là phức hợp cảm giác (Berkeley, Hume). Duy tâm khách quan: ý niệm/tinh thần khách quan có trước (Platon, Hegel).",
+  "law": "Chủ nghĩa duy tâm chủ quan",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "SL1",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "K19",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Mác và Ăngghen đã vận dụng và mở rộng quan điểm duy vật biện chứng vào nghiên cứu lịch sử xã hội để sáng tạo ra",
+  "o": [
+   "chủ nghĩa vô thần khoa học",
+   "chủ nghĩa cộng sản khoa học",
+   "chủ nghĩa hiện thực phê phán",
+   "chủ nghĩa duy vật lịch sử"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1)",
+  "e": "Mác và Ăngghen vận dụng, mở rộng quan điểm duy vật biện chứng vào nghiên cứu xã hội, sáng tạo ra chủ nghĩa duy vật lịch sử – nội dung chủ yếu của bước ngoặt cách mạng trong triết học, khắc phục tính không triệt để của chủ nghĩa duy vật cũ (duy tâm khi giải thích xã hội).",
+  "w": [
+   "Sai: chủ nghĩa vô thần khoa học là một hệ quả, không phải thành tựu chính của việc mở rộng sang lịch sử xã hội.",
+   "Sai: chủ nghĩa cộng sản khoa học (chủ nghĩa xã hội khoa học) là bộ phận khác của chủ nghĩa Mác.",
+   "Sai: chủ nghĩa hiện thực phê phán là một trào lưu văn học.",
+   "Đúng: chủ nghĩa duy vật lịch sử."
+  ],
+  "k": "Duy vật biện chứng mở rộng vào xã hội → chủ nghĩa duy vật lịch sử.",
+  "law": "Chủ nghĩa duy vật lịch sử",
+  "ref": [
+   [
+    "GT",
+    35
+   ],
+   [
+    "SL1",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "K20",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học Mác – Lênin xác định đặc trưng của tri thức triết học là có tính",
+  "o": [
+   "hệ thống, lý luận và sâu sắc",
+   "hệ thống, toàn diện và chung nhất",
+   "hệ thống, lý luận và chung nhất",
+   "hệ thống, toàn diện và phổ biến"
+  ],
+  "a": 2,
+  "st": "r",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1)",
+  "nt": "Giáo trình (tr.12) viết: “tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới”. Không phương án nào trùng nguyên văn; đáp án C theo file 30 câu Chương 1 (không có trong bài LMS 40 câu để đối chiếu). Nên hỏi lại giảng viên.",
+  "e": "Theo file câu hỏi, đặc trưng của tri thức triết học là tính hệ thống, lý luận và chung nhất: triết học là hệ thống quan điểm lý luận chung nhất về thế giới. Giáo trình diễn đạt là “hệ thống, lôgích và trừu tượng”.",
+  "w": [
+   "Sai theo đáp án tài liệu: “sâu sắc” không phải đặc trưng được nêu.",
+   "Sai theo đáp án tài liệu: “toàn diện” là yêu cầu của phương pháp luận, không phải đặc trưng tri thức triết học.",
+   "Đúng theo tài liệu: hệ thống, lý luận và chung nhất.",
+   "Sai theo đáp án tài liệu: “phổ biến” mô tả quy luật, không phải đặc trưng tri thức."
+  ],
+  "k": "Giáo trình: tri thức triết học mang tính hệ thống, lôgích, trừu tượng; triết học là hệ thống quan điểm lý luận chung nhất.",
+  "law": "Đặc điểm của tri thức triết học",
+  "ref": [
+   [
+    "GT",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "K21",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi Hegel khẳng định: ý niệm tuyệt đối có trước thế giới tự nhiên có sau, ông đã thể hiện lập trường của",
+  "o": [
+   "phép biện chứng duy vật",
+   "chủ nghĩa duy tâm chủ quan",
+   "phép biện chứng duy tâm",
+   "chủ nghĩa duy tâm khách quan"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 26: B (phản hồi LMS)",
+  "e": "Chủ nghĩa duy tâm khách quan thừa nhận tính thứ nhất của ý thức nhưng coi đó là thứ tinh thần khách quan có trước và tồn tại độc lập với con người (ý niệm tuyệt đối, tinh thần tuyệt đối). Hegel coi ý niệm tuyệt đối là bản thể sinh ra toàn bộ thế giới.",
+  "w": [
+   "Sai: phép biện chứng duy vật coi vật chất có trước.",
+   "Sai: duy tâm chủ quan coi cảm giác cá nhân có trước, không phải ý niệm tuyệt đối.",
+   "Sai một phần: Hegel đúng là nhà biện chứng duy tâm, nhưng câu hỏi hỏi về lập trường giải quyết vấn đề cơ bản (cái gì có trước) – đó là duy tâm khách quan.",
+   "Đúng: chủ nghĩa duy tâm khách quan."
+  ],
+  "k": "Hegel: “ý niệm tuyệt đối” có trước → duy tâm khách quan (về phương pháp: biện chứng duy tâm).",
+  "law": "Chủ nghĩa duy tâm khách quan",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "GT",
+    69
+   ],
+   [
+    "SL2",
+    19
+   ]
+  ]
+ },
+ {
+  "id": "K22",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Vào những năm 40 của thế kỷ XIX, một trong những nhân tố chính trị - xã hội quan trọng cho sự ra đời của triết học Mác là sự xuất hiện của",
+  "o": [
+   "giai cấp vô sản trên vũ đài lịch sử với tính cách một lực lượng chính trị - xã hội độc lập",
+   "chủ nghĩa tư bản tự do cạnh tranh chuyển sang chủ nghĩa tư bản độc quyền nhà nước",
+   "các thợ dệt ở Châu Âu đình công và phong trào Hiến chương Anh giành thắng lợi",
+   "quá trình giáo dục tinh thần cách mạng và nhân đạo của người cha truyền lại cho Mác"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 12: B (phản hồi LMS)",
+  "e": "Giáo trình: “Sự xuất hiện của giai cấp vô sản trên vũ đài lịch sử với tư cách một lực lượng chính trị – xã hội độc lập là nhân tố chính trị – xã hội quan trọng cho sự ra đời triết học Mác.”",
+  "w": [
+   "Đúng: giai cấp vô sản xuất hiện như một lực lượng chính trị – xã hội độc lập.",
+   "Sai: chủ nghĩa tư bản chuyển sang độc quyền diễn ra cuối thế kỷ XIX – đầu XX (thời Lênin).",
+   "Sai: phong trào Hiến chương Anh, khởi nghĩa thợ dệt là ví dụ minh họa, không phải nhân tố được nêu; phong trào Hiến chương cũng không “giành thắng lợi”.",
+   "Sai: giáo dục gia đình là yếu tố cá nhân, không phải nhân tố chính trị – xã hội."
+  ],
+  "k": "Nhân tố chính trị – xã hội: giai cấp vô sản trở thành lực lượng chính trị – xã hội độc lập.",
+  "law": "Điều kiện chính trị – xã hội ra đời triết học Mác",
+  "ref": [
+   [
+    "GT",
+    25
+   ],
+   [
+    "SL1",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "K23",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Một trong những điều kiện lịch sử - xã hội quan trọng dẫn đến sự ra đời triết học Mác là thực tiễn đấu tranh của",
+  "o": [
+   "giai cấp nông dân với giai cấp địa chủ",
+   "tầng lớp trí thức với giai cấp tư sản",
+   "liên minh công - nông với giai cấp tư sản",
+   "giai cấp vô sản với giai cấp tư sản"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 37: D (phản hồi LMS)",
+  "e": "Giáo trình: “Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác.” Đó là thực tiễn đấu tranh giữa giai cấp vô sản và giai cấp tư sản.",
+  "w": [
+   "Sai: đấu tranh nông dân – địa chủ là mâu thuẫn của xã hội phong kiến.",
+   "Sai: trí thức không phải một giai cấp đối kháng với tư sản.",
+   "Sai: liên minh công – nông là vấn đề chiến lược cách mạng về sau.",
+   "Đúng: đấu tranh của giai cấp vô sản với giai cấp tư sản."
+  ],
+  "k": "Thực tiễn đấu tranh của giai cấp vô sản chống tư sản là cơ sở chủ yếu và trực tiếp cho sự ra đời triết học Mác.",
+  "law": "Thực tiễn cách mạng của giai cấp vô sản",
+  "ref": [
+   [
+    "GT",
+    25
+   ],
+   [
+    "GT",
+    26
+   ],
+   [
+    "SL1",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "K24",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Khi giải quyết vấn đề cơ bản của triết học, chủ nghĩa duy tâm được sắp xếp vào nhóm",
+  "o": [
+   "đa nguyên luận",
+   "nhất nguyên luận",
+   "bất khả tri luận",
+   "nhị nguyên luận"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1)",
+  "e": "Học thuyết chỉ thừa nhận một trong hai thực thể (vật chất hoặc tinh thần) là bản nguyên của thế giới gọi là nhất nguyên luận (nhất nguyên duy vật hoặc nhất nguyên duy tâm). Chủ nghĩa duy tâm chỉ thừa nhận tinh thần là bản nguyên nên thuộc nhất nguyên luận.",
+  "w": [
+   "Sai: đa nguyên luận thừa nhận nhiều bản nguyên.",
+   "Đúng: duy tâm (và duy vật) đều là nhất nguyên luận.",
+   "Sai: bất khả tri liên quan mặt thứ hai (khả năng nhận thức), không phải cách phân loại bản nguyên.",
+   "Sai: nhị nguyên luận coi vật chất và tinh thần là hai bản nguyên song song."
+  ],
+  "k": "Duy vật và duy tâm đều là nhất nguyên luận; nhị nguyên luận coi vật chất và tinh thần ngang nhau.",
+  "law": "Nhất nguyên luận và nhị nguyên luận",
+  "ref": [
+   [
+    "GT",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K25",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Dựa vào điều kiện kinh tế - xã hội, nguồn gốc lý luận và tiền đề khoa học tự nhiên, có thể khẳng định triết học Mác ra đời là",
+  "o": [
+   "tất yếu lịch sử",
+   "đỉnh cao của tư duy",
+   "mốc vạch thời đại",
+   "thiên tài của Mác"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 32: A (phản hồi LMS)",
+  "e": "Giáo trình: triết học Mác cũng như toàn bộ chủ nghĩa Mác “ra đời như một tất yếu lịch sử”, vì đời sống và thực tiễn đòi hỏi và vì những tiền đề kinh tế – xã hội, lý luận, khoa học tự nhiên đã chín muồi.",
+  "w": [
+   "Đúng: tất yếu lịch sử.",
+   "Sai: “đỉnh cao tư duy” là đánh giá về giá trị, không phải kết luận rút ra từ các điều kiện ra đời.",
+   "Sai: “mốc vạch thời đại” là ý nghĩa, không phải tính chất của sự ra đời.",
+   "Sai: nhân tố chủ quan (thiên tài) quan trọng nhưng không phải kết luận từ các điều kiện khách quan."
+  ],
+  "k": "Kinh tế – xã hội + nguồn gốc lý luận + tiền đề khoa học tự nhiên ⇒ triết học Mác ra đời là tất yếu lịch sử.",
+  "law": "Tính tất yếu của sự ra đời triết học Mác",
+  "ref": [
+   [
+    "GT",
+    28
+   ]
+  ]
+ },
+ {
+  "id": "K26",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Sắp xếp theo trật tự các tính chất biểu hiện sự vận động và phát triển của chủ nghĩa duy vật theo đúng trình tự phát triển của tư duy triết học",
+  "o": [
+   "biện chứng – siêu hình – chất phác",
+   "tầm thường – chất phác – biện chứng",
+   "siêu hình – tầm thường – biện chứng",
+   "chất phác – siêu hình – biện chứng"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 31: D (phản hồi LMS)",
+  "e": "Chủ nghĩa duy vật trải qua ba hình thức cơ bản theo trình tự lịch sử: chất phác (cổ đại) → siêu hình (thế kỷ XV–XVIII) → biện chứng (do Mác và Ăngghen sáng lập, Lênin phát triển).",
+  "w": [
+   "Sai: đảo ngược trình tự lịch sử.",
+   "Sai: “tầm thường” không phải hình thức cơ bản và không đứng đầu.",
+   "Sai: siêu hình không đi trước chất phác.",
+   "Đúng: chất phác – siêu hình – biện chứng."
+  ],
+  "k": "Ba hình thức của chủ nghĩa duy vật: chất phác → siêu hình → biện chứng.",
+  "law": "Các hình thức của chủ nghĩa duy vật",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "SL1",
+    17
+   ],
+   [
+    "SL1",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "K27",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Mục đích cuối cùng thể hiện trong các học thuyết của Mác và Ăngghen là nhằm giải phóng",
+  "o": [
+   "giai cấp công nhân, nông dân và người lao động",
+   "giai cấp dân nông, người lao động và trí thức",
+   "liên minh công – nông và lao động trí óc",
+   "giai cấp công nhân, con người và nhân loại"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 29: D (phản hồi LMS)",
+  "e": "Giáo trình: lập trường giai cấp công nhân giúp nghiên cứu khoa học “nhằm giải đáp vấn đề giải phóng con người, giải phóng giai cấp, giải phóng nhân loại”; triết học Mác vì mục tiêu giải phóng con người, trước hết là giai cấp công nhân.",
+  "w": [
+   "Sai: chưa đạt tới mục tiêu cuối cùng là giải phóng con người, nhân loại.",
+   "Sai: “giai cấp dân nông” không có nghĩa; liệt kê sai.",
+   "Sai: liên minh công – nông và lao động trí óc là lực lượng, không phải mục đích cuối cùng.",
+   "Đúng: giải phóng giai cấp công nhân, con người và nhân loại."
+  ],
+  "k": "Mục đích cuối cùng: giải phóng giai cấp công nhân → giải phóng con người → giải phóng nhân loại.",
+  "law": "Mục tiêu giải phóng con người của chủ nghĩa Mác",
+  "ref": [
+   [
+    "GT",
+    29
+   ],
+   [
+    "GT",
+    37
+   ]
+  ]
+ },
+ {
+  "id": "K28",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Những phát minh lớn của khoa học tự nhiên cuối thế kỷ XIX đầu thế kỷ XX đã chỉ rõ tính hạn chế và sự bất lực của phương pháp tư duy",
+  "o": [
+   "lý luận",
+   "trừu tượng",
+   "biện chứng",
+   "siêu hình"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 1: A (phản hồi LMS)",
+  "e": "Giáo trình: “Những phát minh lớn của khoa học tự nhiên làm bộc lộ rõ tính hạn chế và sự bất lực của phương pháp tư duy siêu hình trong việc nhận thức thế giới.” Lưu ý: giáo trình đặt nhận định này trong phần tiền đề khoa học tự nhiên (thế kỷ XIX).",
+  "w": [
+   "Sai: “lý luận” không phải tên một phương pháp tư duy đối lập.",
+   "Sai: tư duy trừu tượng là năng lực chung của tư duy.",
+   "Sai: các phát minh lại khẳng định phương pháp biện chứng.",
+   "Đúng: phương pháp tư duy siêu hình."
+  ],
+  "k": "Các phát minh khoa học tự nhiên bác bỏ phương pháp siêu hình, khẳng định tư duy biện chứng.",
+  "law": "Phương pháp siêu hình",
+  "ref": [
+   [
+    "GT",
+    27
+   ]
+  ],
+  "nt": "Đề ghi “cuối thế kỷ XIX đầu thế kỷ XX”; giáo trình (tr.27) nêu nhận định này khi nói về các phát minh khoa học tự nhiên làm tiền đề cho triết học Mác (nửa đầu thế kỷ XIX). Đáp án không thay đổi (trùng phản hồi LMS)."
+ },
+ {
+  "id": "K29",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong các tác phẩm nghiên cứu về chủ nghĩa tư bản đương thời, bộ Tư bản được đánh giá là một công trình đồ sộ của Mác về",
+  "o": [
+   "đấu tranh giai cấp",
+   "vai trò của nhà nước",
+   "lịch sử xã hội loài người",
+   "kinh tế chính trị học"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 1)",
+  "e": "Bộ Tư bản (tập 1 xuất bản 1867) là tác phẩm khoa học chủ yếu của C. Mác, công trình nghiên cứu kinh tế chính trị học về phương thức sản xuất tư bản chủ nghĩa, đồng thời là sự vận dụng chủ nghĩa duy vật lịch sử.",
+  "w": [
+   "Sai: đấu tranh giai cấp được bàn trong Tư bản nhưng không phải chủ đề chính.",
+   "Sai: vai trò nhà nước không phải chủ đề của bộ Tư bản.",
+   "Sai: lịch sử xã hội loài người không phải đối tượng nghiên cứu chuyên biệt của Tư bản.",
+   "Đúng: kinh tế chính trị học."
+  ],
+  "k": "Bộ Tư bản – công trình đồ sộ về kinh tế chính trị học của C. Mác.",
+  "law": "Bộ Tư bản",
+  "ref": [
+   [
+    "GT",
+    34
+   ]
+  ]
+ },
+ {
+  "id": "K30",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ở Tây Âu thời trung cổ, khi quyền lực của Giáo hội bao trùm mọi lĩnh vực đời sống xã hội thì đã xảy ra hiện tượng",
+  "o": [
+   "những nội dung chính của triết học là chủ nghĩa mặc khải, chú giải các tín điều tôn giáo theo duy tâm và Nho giáo",
+   "triết học chịu sự quy định, chi phối của hệ tư tưởng Kitô giáo, Chính thống giáo, Tin lành và Bàlamôn giáo",
+   "triết học trở thành nô lệ của thần học, nền triết học tự nhiên bị thay bằng nền triết học kinh viện",
+   "đối tượng của triết học là niềm tin tôn giáo, thiên đường, địa ngục, thuyết địa tâm và chủ nghĩa duy vật"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 21: A (phản hồi LMS)",
+  "e": "Giáo trình: ở Tây Âu thời trung cổ, khi quyền lực Giáo hội bao trùm mọi lĩnh vực, triết học trở thành “nữ tì của thần học”; “nền triết học tự nhiên bị thay bằng nền triết học kinh viện”, chịu sự chi phối của hệ tư tưởng Kitô giáo.",
+  "w": [
+   "Sai: Nho giáo là học thuyết phương Đông, không thuộc Tây Âu trung cổ.",
+   "Sai: Bàlamôn giáo là tôn giáo Ấn Độ; giáo trình chỉ nói Kitô giáo.",
+   "Đúng: triết học thành nô lệ (nữ tì) của thần học, triết học tự nhiên bị thay bằng triết học kinh viện.",
+   "Sai: chủ nghĩa duy vật không thể là đối tượng của triết học kinh viện."
+  ],
+  "k": "Trung cổ Tây Âu: triết học là nữ tì của thần học; triết học kinh viện thay triết học tự nhiên.",
+  "law": "Đối tượng của triết học trong lịch sử",
+  "ref": [
+   [
+    "GT",
+    14
+   ],
+   [
+    "SL1",
+    9
+   ]
+  ]
+ },
+ {
+  "id": "K31",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "essay",
+  "d": 3,
+  "q": "Triết học và vấn đề cơ bản của triết học.",
+  "model": "1. Khái lược về triết học (tr.8–17)\n– Nguồn gốc: nhận thức (tư duy trừu tượng, năng lực khái quát phát triển) và xã hội (phân công lao động, lao động trí óc tách khỏi lao động chân tay, xuất hiện giai cấp); ra đời khoảng thế kỷ VIII–VI TCN ở Trung Hoa, Ấn Độ, Hy Lạp.\n– Khái niệm: triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí con người trong thế giới, là khoa học về những quy luật chung nhất của tự nhiên, xã hội và tư duy.\n– Đối tượng thay đổi qua lịch sử (Hy Lạp: triết học tự nhiên; Trung cổ: triết học kinh viện; Mác: quy luật chung nhất…); triết học là hạt nhân lý luận của thế giới quan.\n2. Vấn đề cơ bản của triết học (tr.17–22)\n– Ăngghen: quan hệ giữa tư duy với tồn tại.\n– Mặt thứ nhất (bản thể luận): vật chất hay ý thức có trước, cái nào quyết định → chủ nghĩa duy vật (chất phác, siêu hình, biện chứng) và chủ nghĩa duy tâm (chủ quan, khách quan); nhất nguyên – nhị nguyên.\n– Mặt thứ hai (nhận thức luận): con người có nhận thức được thế giới không → thuyết khả tri, thuyết bất khả tri (Hume, Kant), hoài nghi luận.\n3. Biện chứng và siêu hình (tr.22–24): hai phương pháp tư duy đối lập; các hình thức của phép biện chứng (chất phác cổ đại → duy tâm cổ điển Đức → duy vật).\n4. Ý nghĩa: giải quyết vấn đề cơ bản là tiêu chuẩn phân biệt các trường phái; người học cần đứng trên lập trường duy vật biện chứng.",
+  "k": "Vấn đề cơ bản của triết học là quan hệ giữa tư duy với tồn tại, gồm mặt bản thể luận và mặt nhận thức luận.",
+  "ref": [
+   [
+    "GT",
+    8
+   ],
+   [
+    "GT",
+    17
+   ],
+   [
+    "GT",
+    18
+   ],
+   [
+    "GT",
+    20
+   ],
+   [
+    "GT",
+    22
+   ]
+  ],
+  "law": "Giáo trình Chương 1, mục I",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "K32",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "essay",
+  "d": 3,
+  "q": "Những tiền đề của sự ra đời triết học Mác - Lênin.",
+  "model": "1. Điều kiện kinh tế – xã hội (tr.24–26)\n– Phương thức sản xuất tư bản chủ nghĩa được củng cố và phát triển trong điều kiện cách mạng công nghiệp.\n– Giai cấp vô sản xuất hiện trên vũ đài lịch sử như một lực lượng chính trị – xã hội độc lập (khởi nghĩa Lyon 1831, 1834; phong trào Hiến chương Anh; thợ dệt Xilêdi).\n– Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời triết học Mác.\n2. Nguồn gốc lý luận (tr.26–27): triết học cổ điển Đức (phép biện chứng của Hegel, chủ nghĩa duy vật của Feuerbach); kinh tế chính trị cổ điển Anh (A. Smith, D. Ricardo); chủ nghĩa xã hội không tưởng Pháp (Xanh Ximông, Phuriê).\n3. Tiền đề khoa học tự nhiên (tr.27–28): định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa của Darwin → chứng minh tính thống nhất vật chất và tính biện chứng của thế giới.\n4. Nhân tố chủ quan (tr.28–29): thiên tài và hoạt động thực tiễn của Mác và Ăngghen; bước chuyển lập trường sang giai cấp công nhân và nhân đạo cộng sản.\n5. Kết luận: triết học Mác ra đời là một tất yếu lịch sử.",
+  "k": "Bốn tiền đề: kinh tế – xã hội, lý luận, khoa học tự nhiên, nhân tố chủ quan ⇒ triết học Mác ra đời là tất yếu lịch sử.",
+  "ref": [
+   [
+    "GT",
+    24
+   ],
+   [
+    "GT",
+    25
+   ],
+   [
+    "GT",
+    26
+   ],
+   [
+    "GT",
+    27
+   ],
+   [
+    "GT",
+    28
+   ],
+   [
+    "SL1",
+    28
+   ]
+  ],
+  "law": "Giáo trình Chương 1, mục II.1.a",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "K33",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "essay",
+  "d": 3,
+  "q": "Thực chất và ý nghĩa cuộc cách mạng trong triết học do C. Mác và Ph. Ăngghen thực hiện. Những nội dung chủ yếu V.I. Lênin bổ sung và phát triển triết học Mác.",
+  "model": "1. Thực chất cuộc cách mạng trong triết học (tr.35–37)\n– Khắc phục tính chất trực quan, siêu hình của chủ nghĩa duy vật cũ và tính duy tâm, thần bí của phép biện chứng duy tâm → thống nhất chủ nghĩa duy vật với phép biện chứng (chủ nghĩa duy vật biện chứng).\n– Vận dụng, mở rộng quan điểm duy vật biện chứng vào xã hội → sáng tạo chủ nghĩa duy vật lịch sử.\n– Bổ sung những đặc tính mới: tính thực tiễn – cách mạng, tính khoa học và tính đảng thống nhất; triết học trở thành vũ khí lý luận của giai cấp công nhân, gắn lý luận với thực tiễn.\n2. Ý nghĩa: bước ngoặt cách mạng trong lịch sử triết học; trở thành thế giới quan khoa học của giai cấp công nhân và nhân dân lao động.\n3. Giai đoạn V.I. Lênin (tr.38–45)\n– Hoàn cảnh: chủ nghĩa tư bản chuyển sang chủ nghĩa đế quốc; cuộc khủng hoảng vật lý học; các trào lưu xét lại.\n– Nội dung: tác phẩm “Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán” với định nghĩa vật chất, lý luận phản ánh, vai trò của thực tiễn; phát triển phép biện chứng (Bút ký triết học); phát triển chủ nghĩa duy vật lịch sử, lý luận về nhà nước, cách mạng, chuyên chính vô sản, chính sách kinh tế mới.",
+  "k": "Thực chất: thống nhất duy vật với biện chứng, sáng tạo duy vật lịch sử, gắn triết học với thực tiễn cách mạng của giai cấp công nhân.",
+  "ref": [
+   [
+    "GT",
+    35
+   ],
+   [
+    "GT",
+    36
+   ],
+   [
+    "GT",
+    37
+   ],
+   [
+    "GT",
+    38
+   ],
+   [
+    "SL1",
+    34
+   ],
+   [
+    "SL1",
+    35
+   ]
+  ],
+  "law": "Giáo trình Chương 1, mục II.1.c–d",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "K34",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "essay",
+  "d": 3,
+  "q": "Đối tượng và chức năng của triết học Mác - Lênin.",
+  "model": "1. Khái niệm (tr.45): triết học Mác – Lênin là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy – thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ.\n2. Đối tượng (tr.46): giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng; nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy. Phân biệt với các khoa học cụ thể (nghiên cứu quy luật riêng) nhưng có quan hệ gắn bó với chúng.\n3. Chức năng (tr.47–48)\n– Chức năng thế giới quan: đem lại thế giới quan duy vật biện chứng, giúp nhận thức đúng thế giới, xác định thái độ và cách thức hoạt động; là cơ sở đấu tranh chống thế giới quan duy tâm, tôn giáo, phản khoa học.\n– Chức năng phương pháp luận: trang bị hệ thống nguyên tắc phương pháp luận chung nhất (toàn diện, lịch sử – cụ thể, phát triển…), tránh chủ nghĩa chủ quan, giáo điều, máy móc.\n– Ngoài ra còn chức năng nhận thức, giá trị, dự báo, phê phán.",
+  "k": "Hai chức năng cơ bản: thế giới quan và phương pháp luận.",
+  "ref": [
+   [
+    "GT",
+    45
+   ],
+   [
+    "GT",
+    46
+   ],
+   [
+    "GT",
+    47
+   ],
+   [
+    "GT",
+    48
+   ],
+   [
+    "SL1",
+    40
+   ],
+   [
+    "SL1",
+    41
+   ]
+  ],
+  "law": "Giáo trình Chương 1, mục II.2",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "K35",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "essay",
+  "d": 3,
+  "q": "Vai trò của triết học Mác - Lênin trong đời sống xã hội và trong thời đại ngày nay.",
+  "model": "1. Là thế giới quan, phương pháp luận khoa học và cách mạng cho con người trong nhận thức và thực tiễn (tr.48–51): giúp đánh giá đúng các hiện tượng, tránh sai lầm do chủ nghĩa chủ quan, duy ý chí; là cơ sở để tiếp thu tri thức các khoa học khác.\n2. Là cơ sở thế giới quan và phương pháp luận khoa học, cách mạng để phân tích xu hướng phát triển của xã hội trong cách mạng khoa học – công nghệ hiện đại (tr.51–53): giúp nhận thức các vấn đề toàn cầu, xu thế thời đại, đấu tranh với các quan điểm sai trái.\n3. Là cơ sở lý luận khoa học của công cuộc xây dựng chủ nghĩa xã hội trên thế giới và sự nghiệp đổi mới theo định hướng xã hội chủ nghĩa ở Việt Nam (tr.53–54): sự nghiệp đổi mới toàn diện tất yếu phải dựa trên cơ sở lý luận khoa học, trong đó hạt nhân là phép biện chứng duy vật; đổi mới được mở đường bằng đổi mới tư duy lý luận.\n4. Liên hệ: người học vận dụng thế giới quan, phương pháp luận vào học tập, rèn luyện, hoạt động thực tiễn.",
+  "k": "Ba vai trò: thế giới quan – phương pháp luận; cơ sở phân tích xu hướng thời đại; cơ sở lý luận của công cuộc đổi mới.",
+  "ref": [
+   [
+    "GT",
+    48
+   ],
+   [
+    "GT",
+    51
+   ],
+   [
+    "GT",
+    53
+   ],
+   [
+    "SL1",
+    42
+   ]
+  ],
+  "law": "Giáo trình Chương 1, mục II.3",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ }
+]

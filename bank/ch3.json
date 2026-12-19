@@ -1,0 +1,880 @@
+[
+ {
+  "id": "L01",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Học thuyết hình thái kinh tế - xã hội của Mác đã giải quyết một cách khoa học về vấn đề phân loại các chế độ xã hội và:",
+  "st": "v",
+  "srcAns": "D. Tiến trình lịch sử (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Tiến trình lịch sử\n\nĐối chiếu giáo trình: Giáo trình (tr.145): học thuyết hình thái kinh tế – xã hội “đã giải quyết một cách khoa học về vấn đề phân loại các chế độ xã hội và phân kỳ lịch sử”.",
+  "e": "Học thuyết hình thái kinh tế – xã hội lấy sản xuất vật chất và phương thức sản xuất làm cơ sở để phân loại các chế độ xã hội và phân chia các giai đoạn (phân kỳ) của tiến trình lịch sử, thay cho cách giải thích duy tâm trước Mác.",
+  "k": "Học thuyết hình thái kinh tế – xã hội: phân loại chế độ xã hội + phân kỳ (tiến trình) lịch sử.",
+  "law": "Giá trị khoa học của học thuyết hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    145
+   ]
+  ],
+  "nt": "Giáo trình dùng cụm “phân kỳ lịch sử”; tài liệu P03 ghi “tiến trình lịch sử” – cùng nội dung."
+ },
+ {
+  "id": "L02",
+  "ch": 3,
+  "tp": "Dân tộc",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Triết học Mác – Lênin cho rằng: sự hình thành dân tộc ở châu Á không gắn liền với sự phát triển của:",
+  "st": "v",
+  "srcAns": "A. Chủ nghĩa tư bản (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: A. Chủ nghĩa tư bản\n\nĐối chiếu giáo trình: Giáo trình (tr.168): ở Trung Quốc, Ấn Độ, Việt Nam… dân tộc được hình thành rất sớm, “không gắn với sự ra đời của chủ nghĩa tư bản”.",
+  "e": "Ở châu Âu, dân tộc hình thành gắn với sự ra đời của chủ nghĩa tư bản. Ở phương Đông (châu Á), do nhu cầu trị thủy, chống ngoại xâm, dân tộc hình thành sớm hơn nhiều, trước khi có chủ nghĩa tư bản.",
+  "k": "Châu Âu: dân tộc gắn với chủ nghĩa tư bản · Châu Á (Việt Nam): hình thành sớm, không gắn với chủ nghĩa tư bản.",
+  "law": "Đặc thù hình thành dân tộc ở phương Đông",
+  "ref": [
+   [
+    "GT",
+    168
+   ]
+  ]
+ },
+ {
+  "id": "L03",
+  "ch": 3,
+  "tp": "Dân tộc",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Chủ nghĩa duy vật lịch sử đã chỉ rõ một trong những phương thức cơ bản hình thành dân tộc là dân tộc được hình thành từ nhiều:",
+  "st": "v",
+  "srcAns": "B. Bộ tộc khác nhau trong một quốc gia (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Bộ tộc khác nhau trong một quốc gia\n\nĐối chiếu giáo trình: Giáo trình (tr.167): “Phương thức thứ nhất, dân tộc hình thành từ nhiều bộ tộc khác nhau trong một quốc gia.” (phương thức thứ hai: từ một bộ tộc phát triển lên).",
+  "e": "Ở châu Âu, có hai phương thức hình thành dân tộc: từ nhiều bộ tộc khác nhau trong một quốc gia, hoặc từ một bộ tộc phát triển lên. Quá trình này vừa là thống nhất lãnh thổ, vừa là thống nhất thị trường, ngôn ngữ, văn hóa.",
+  "k": "Hai phương thức (châu Âu): từ nhiều bộ tộc trong một quốc gia; hoặc từ một bộ tộc phát triển thành dân tộc.",
+  "law": "Phương thức hình thành dân tộc ở châu Âu",
+  "ref": [
+   [
+    "GT",
+    167
+   ]
+  ]
+ },
+ {
+  "id": "L04",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử, kết cấu của cơ sở hạ tầng là quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư và:",
+  "st": "v",
+  "srcAns": "A. Quan hệ sản xuất mầm mống (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: A. Quan hệ sản xuất mầm mống\n\nĐối chiếu giáo trình: Giáo trình (tr.138): “Cấu trúc của cơ sở hạ tầng bao gồm: quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống”; quan hệ sản xuất thống trị đặc trưng cho cơ sở hạ tầng.",
+  "e": "Cơ sở hạ tầng là toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội: quan hệ sản xuất thống trị (giữ vai trò chủ đạo), tàn dư (của xã hội cũ) và mầm mống (của xã hội tương lai).",
+  "k": "Cơ sở hạ tầng = QHSX thống trị + QHSX tàn dư + QHSX mầm mống.",
+  "law": "Kết cấu cơ sở hạ tầng",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ]
+ },
+ {
+  "id": "L05",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Trong mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng, nhiệm vụ bảo vệ duy trì, củng cố lợi ích kinh tế của giai cấp thống trị xã hội là của:",
+  "st": "v",
+  "srcAns": "D. Kiến trúc thượng tầng (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Kiến trúc thượng tầng\n\nĐối chiếu giáo trình: Giáo trình (tr.141): chức năng xã hội cơ bản của kiến trúc thượng tầng “là vai trò bảo vệ duy trì, củng cố lợi ích kinh tế của giai cấp thống trị xã hội”.",
+  "e": "Cơ sở hạ tầng quyết định kiến trúc thượng tầng; kiến trúc thượng tầng (nhà nước, pháp luật, hệ tư tưởng…) tác động trở lại, củng cố, bảo vệ cơ sở hạ tầng sinh ra nó, tức là bảo vệ lợi ích kinh tế của giai cấp thống trị.",
+  "k": "Kiến trúc thượng tầng có chức năng bảo vệ, duy trì, củng cố cơ sở hạ tầng và lợi ích kinh tế của giai cấp thống trị.",
+  "law": "Tác động trở lại của kiến trúc thượng tầng",
+  "ref": [
+   [
+    "GT",
+    141
+   ]
+  ]
+ },
+ {
+  "id": "L06",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Chủ nghĩa duy vật lịch sử khẳng định: nguyên nhân trực tiếp dẫn đến sự ra đời giai cấp là do:",
+  "st": "v",
+  "srcAns": "C. Xuất hiện chế độ sở hữu tư nhân về tư liệu sản xuất (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Xuất hiện chế độ sở hữu tư nhân về tư liệu sản xuất\n\nĐối chiếu giáo trình: Giáo trình (tr.152): “Nguyên nhân trực tiếp đưa tới sự ra đời của giai cấp là xã hội xuất hiện chế độ tư hữu về tư liệu sản xuất.” Nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất làm xuất hiện “của dư”.",
+  "e": "Phân biệt hai tầng nguyên nhân: sâu xa – lực lượng sản xuất phát triển, năng suất tăng, có của dư; trực tiếp – chế độ tư hữu về tư liệu sản xuất xuất hiện, chia xã hội thành người có và người không có tư liệu sản xuất.",
+  "k": "Giai cấp: nguyên nhân sâu xa – LLSX phát triển, có của dư; nguyên nhân trực tiếp – chế độ tư hữu về tư liệu sản xuất.",
+  "law": "Nguồn gốc giai cấp",
+  "ref": [
+   [
+    "GT",
+    152
+   ]
+  ]
+ },
+ {
+  "id": "L07",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Trong các kết cấu của ý thức xã hội, yếu tố nào nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội ở những giai đoạn phát triển nhất định?",
+  "st": "r",
+  "srcAns": "D. Tư tưởng đạo đức (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Tư tưởng đạo đức\n\nĐối chiếu giáo trình: Giáo trình (tr.189): “Trong tâm lý xã hội có tình cảm, tâm trạng, truyền thống,... nảy sinh từ tồn tại xã hội và phản ánh tồn tại xã hội ở những giai đoạn phát triển nhất định.”",
+  "e": "Câu hỏi trích gần nguyên văn câu mô tả TÂM LÝ XÃ HỘI của giáo trình. Đáp án tài liệu P03 là “Tư tưởng đạo đức” – không khớp với giáo trình. Khi đi thi, nếu có phương án “tâm lý xã hội” hoặc “tình cảm, tâm trạng, truyền thống” thì nên cân nhắc phương án đó.",
+  "k": "Ý thức xã hội gồm tâm lý xã hội (tình cảm, tâm trạng, truyền thống…) và hệ tư tưởng xã hội.",
+  "law": "Kết cấu ý thức xã hội – tâm lý xã hội",
+  "ref": [
+   [
+    "GT",
+    189
+   ]
+  ],
+  "nt": "Mâu thuẫn giữa đáp án P03 (“Tư tưởng đạo đức”) và giáo trình tr.189 (câu này mô tả tâm lý xã hội: tình cảm, tâm trạng, truyền thống). Nguồn không có các phương án để đối chiếu – cần hỏi lại giảng viên."
+ },
+ {
+  "id": "L08",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Chủ nghĩa duy vật lịch sử khẳng định: cơ sở tồn tại và phát triển của xã hội loài người là:",
+  "st": "v",
+  "srcAns": "B. Sản xuất và tái sản xuất ra đời sống hiện thực (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Sản xuất và tái sản xuất ra đời sống hiện thực\n\nĐối chiếu giáo trình: Giáo trình (tr.131): quá trình sản xuất trong xã hội loài người “chính là sự sản xuất xã hội – sản xuất và tái sản xuất ra đời sống hiện thực”.",
+  "e": "Để tồn tại, con người phải sản xuất. Sản xuất xã hội (sản xuất và tái sản xuất đời sống hiện thực) là cơ sở của sự tồn tại và phát triển xã hội; trong đó sản xuất vật chất giữ vai trò nền tảng.",
+  "k": "Cơ sở tồn tại và phát triển của xã hội: sản xuất và tái sản xuất ra đời sống hiện thực (trước hết là sản xuất vật chất).",
+  "law": "Sản xuất vật chất là cơ sở tồn tại và phát triển xã hội",
+  "ref": [
+   [
+    "GT",
+    131
+   ]
+  ]
+ },
+ {
+  "id": "L09",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Chủ nghĩa duy vật lịch sử khẳng định: tiêu chí quan trọng nhất để đánh giá trình độ phát triển của xã hội là:",
+  "st": "v",
+  "srcAns": "C. Năng suất lao động xã hội (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Năng suất lao động xã hội\n\nĐối chiếu giáo trình: Giáo trình không có câu nguyên văn. Tr.42: Lênin chỉ rõ năng suất lao động “là cái quan trọng nhất, chủ yếu nhất” bảo đảm thắng lợi của chế độ xã hội mới; tr.134: trình độ công cụ lao động quyết định năng suất lao động xã hội.",
+  "e": "Năng suất lao động xã hội phản ánh trực tiếp trình độ phát triển của lực lượng sản xuất (người lao động, công cụ, khoa học – công nghệ), nên được xem là tiêu chí quan trọng nhất đánh giá trình độ phát triển của một xã hội.",
+  "k": "Năng suất lao động xã hội – thước đo tổng hợp trình độ lực lượng sản xuất, tiêu chí quan trọng nhất đánh giá trình độ phát triển xã hội.",
+  "law": "Năng suất lao động",
+  "ref": [
+   [
+    "GT",
+    42
+   ],
+   [
+    "GT",
+    134
+   ]
+  ],
+  "nt": "Giáo trình 2021 không có câu nguyên văn; đáp án P03 phù hợp ý tr.42 và tr.134."
+ },
+ {
+  "id": "L10",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Triết học Mác – Lênin khẳng định: Trong bất kỳ xã hội nào, lực lượng đóng vai trò quyết định đối với sự phát triển của lịch sử xã hội là:",
+  "st": "v",
+  "srcAns": "D. Quần chúng nhân dân (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Quần chúng nhân dân\n\nĐối chiếu giáo trình: Giáo trình (tr.212): “Quần chúng nhân dân là chủ thể sáng tạo chân chính, là động lực phát triển của lịch sử.”",
+  "e": "Quần chúng nhân dân là lực lượng sản xuất cơ bản, trực tiếp sáng tạo của cải vật chất và giá trị tinh thần, là lực lượng cơ bản của mọi cuộc cách mạng; vì vậy họ quyết định sự phát triển của lịch sử. Lãnh tụ có vai trò quan trọng nhưng không quyết định.",
+  "k": "Quần chúng nhân dân là chủ thể sáng tạo chân chính, quyết định sự phát triển của lịch sử.",
+  "law": "Vai trò của quần chúng nhân dân",
+  "ref": [
+   [
+    "GT",
+    212
+   ]
+  ]
+ },
+ {
+  "id": "L11",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật lịch sử: nguyên nhân trực tiếp dẫn đến cách mạng xã hội là do:",
+  "st": "v",
+  "srcAns": "D. Đấu tranh giai cấp (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Đấu tranh giai cấp\n\nĐối chiếu giáo trình: Giáo trình (tr.182): cách mạng xã hội có nguồn gốc sâu xa từ mâu thuẫn giữa lực lượng sản xuất và quan hệ sản xuất; “trong xã hội có giai cấp, đấu tranh giai cấp là nguyên nhân trực tiếp dẫn đến cách mạng xã hội”.",
+  "e": "Phân biệt: nguyên nhân sâu xa (kinh tế) – mâu thuẫn LLSX tiến bộ với QHSX lỗi thời; nguyên nhân trực tiếp – đấu tranh giai cấp phát triển đến đỉnh cao.",
+  "k": "Cách mạng xã hội: sâu xa – mâu thuẫn LLSX/QHSX; trực tiếp – đấu tranh giai cấp.",
+  "law": "Nguồn gốc của cách mạng xã hội",
+  "ref": [
+   [
+    "GT",
+    182
+   ]
+  ]
+ },
+ {
+  "id": "L12",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo triết học Mác - Lênin, ý thức xã hội bao gồm những yếu tố cơ bản là:",
+  "st": "v",
+  "srcAns": "C. Tâm lý xã hội và hệ tư tưởng xã hội (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Tâm lý xã hội và hệ tư tưởng xã hội\n\nĐối chiếu giáo trình: Giáo trình (tr.189): “Ý thức xã hội bao gồm tâm lý xã hội và hệ tư tưởng xã hội.”",
+  "e": "Tâm lý xã hội phản ánh trực tiếp, tự phát đời sống hằng ngày; hệ tư tưởng là trình độ cao, phản ánh gián tiếp, khái quát, tự giác. Hai bộ phận có quan hệ biện chứng.",
+  "k": "Ý thức xã hội = tâm lý xã hội + hệ tư tưởng xã hội.",
+  "law": "Kết cấu của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    189
+   ],
+   [
+    "GT",
+    190
+   ]
+  ]
+ },
+ {
+  "id": "L13",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật lịch sử, công cụ nào được nhà nước sử dụng để nuôi dưỡng bộ máy chính quyền?",
+  "st": "v",
+  "srcAns": "C. Thuế khóa (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Thuế khóa\n\nĐối chiếu giáo trình: Giáo trình (tr.176): “Ba là, nhà nước có hệ thống thuế khóa để nuôi bộ máy chính quyền.”",
+  "e": "Ba đặc trưng của nhà nước: quản lý cư dân trên một vùng lãnh thổ nhất định; có hệ thống các cơ quan quyền lực chuyên nghiệp mang tính cưỡng chế; có hệ thống thuế khóa để nuôi bộ máy chính quyền.",
+  "k": "Đặc trưng nhà nước: lãnh thổ – bộ máy quyền lực chuyên nghiệp – thuế khóa.",
+  "law": "Đặc trưng cơ bản của nhà nước",
+  "ref": [
+   [
+    "GT",
+    175
+   ],
+   [
+    "GT",
+    176
+   ]
+  ]
+ },
+ {
+  "id": "L14",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Chủ nghĩa duy vật lịch sử cho rằng: nếu tuyệt đối vai trò của lãnh tụ sẽ dẫn đến:",
+  "st": "v",
+  "srcAns": "B. Tệ sùng bái cá nhân (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Tệ sùng bái cá nhân\n\nĐối chiếu giáo trình: Giáo trình (tr.214): không thể tuyệt đối hóa vai trò lãnh tụ “dẫn đến tệ sùng bái cá nhân, thần thánh hóa lãnh tụ, coi nhẹ quần chúng nhân dân”.",
+  "e": "Lãnh tụ là người đề ra đường lối, tổ chức phong trào, nhưng sức mạnh của lãnh tụ bắt nguồn từ quần chúng. Tuyệt đối hóa lãnh tụ dẫn tới sùng bái cá nhân; ngược lại, hạ thấp lãnh tụ dẫn tới tình trạng vô chính phủ.",
+  "k": "Tuyệt đối hóa lãnh tụ → tệ sùng bái cá nhân.",
+  "law": "Quan hệ lãnh tụ – quần chúng",
+  "ref": [
+   [
+    "GT",
+    214
+   ]
+  ]
+ },
+ {
+  "id": "L15",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Lênin cho rằng nhà nước ra đời khi những mâu thuẫn giai cấp không thể điều hòa được. Điều đó có nghĩa là ông muốn nhấn mạnh đến:",
+  "st": "r",
+  "srcAns": "D. Bản chất của nhà nước (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Bản chất của nhà nước\n\nĐối chiếu giáo trình: Giáo trình đặt luận điểm của Lênin (“biểu hiện của mâu thuẫn giai cấp không thể điều hòa được”) trong mục a) NGUỒN GỐC của nhà nước (tr.173–174) và kết luận: nguyên nhân trực tiếp dẫn tới sự xuất hiện nhà nước là mâu thuẫn giai cấp gay gắt không thể điều hòa.",
+  "e": "Luận điểm của Lênin cho thấy nhà nước chỉ ra đời và tồn tại trong xã hội có mâu thuẫn giai cấp – vì thế có thể hiểu nó nói lên cả nguồn gốc lẫn bản chất giai cấp của nhà nước. Giáo trình trình bày luận điểm này trong phần nguồn gốc, còn tài liệu P03 chọn “bản chất”.",
+  "k": "Nhà nước là sản phẩm và biểu hiện của mâu thuẫn giai cấp không thể điều hòa; về bản chất là công cụ thống trị của giai cấp thống trị.",
+  "law": "Nguồn gốc và bản chất của nhà nước",
+  "ref": [
+   [
+    "GT",
+    173
+   ],
+   [
+    "GT",
+    174
+   ]
+  ],
+  "nt": "Đáp án P03 là “Bản chất của nhà nước”, nhưng giáo trình (tr.173–174) trình bày câu nói của Lênin trong mục “Nguồn gốc của nhà nước”. Nguồn không có các phương án – cần hỏi lại giảng viên."
+ },
+ {
+  "id": "L16",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Theo các nhà triết học duy vật lịch sử, trong mối quan hệ giữa tồn tại xã hội và ý thức xã hội, ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội là do:",
+  "st": "v",
+  "srcAns": "A. Sức mạnh của thói quen, tập quán, truyền thống (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: A. Sức mạnh của thói quen, tập quán, truyền thống\n\nĐối chiếu giáo trình: Giáo trình (tr.198): ý thức xã hội thường lạc hậu hơn tồn tại xã hội do: tồn tại xã hội biến đổi nhanh mà ý thức chưa phản ánh kịp; sức mạnh của thói quen, truyền thống, tập quán và tính bảo thủ của một số hình thái ý thức; ý thức xã hội gắn với lợi ích của những nhóm, giai cấp lạc hậu.",
+  "e": "Đây là biểu hiện thứ nhất của tính độc lập tương đối của ý thức xã hội. Đáp án tài liệu chọn nguyên nhân “sức mạnh của thói quen, tập quán, truyền thống” – một trong ba nguyên nhân giáo trình nêu.",
+  "k": "Ý thức xã hội lạc hậu hơn tồn tại xã hội do: tồn tại xã hội đổi nhanh; sức ỳ của thói quen, truyền thống; lợi ích của lực lượng lạc hậu.",
+  "law": "Tính độc lập tương đối của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    198
+   ]
+  ]
+ },
+ {
+  "id": "L17",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Trong quá trình sản xuất và tái sản xuất ra đời sống hiện thực, ngoài phương diện sản xuất vật chất và sản xuất tinh thần thì sản xuất xã hội còn bao gồm hình thức nào?",
+  "st": "v",
+  "srcAns": "B. Sản xuất ra bản thân con người (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Sản xuất ra bản thân con người\n\nĐối chiếu giáo trình: Giáo trình (tr.131): sản xuất xã hội “bao gồm ba phương diện không tách rời nhau là sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người”.",
+  "e": "Trong ba phương diện, sản xuất vật chất giữ vai trò cơ sở; sản xuất tinh thần tạo ra giá trị tinh thần; sản xuất ra bản thân con người bảo đảm duy trì nòi giống và phát triển con người.",
+  "k": "Sản xuất xã hội = sản xuất vật chất + sản xuất tinh thần + sản xuất ra bản thân con người.",
+  "law": "Ba phương diện của sản xuất xã hội",
+  "ref": [
+   [
+    "GT",
+    131
+   ]
+  ]
+ },
+ {
+  "id": "L18",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Trong các yếu tố cơ bản của tồn tại xã hội: yếu tố tạo thành toàn bộ sinh hoạt vật chất của xã hội là:",
+  "st": "v",
+  "srcAns": "A. Phương thức sản xuất vật chất (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: A. Phương thức sản xuất vật chất\n\nĐối chiếu giáo trình: Giáo trình (tr.188): tồn tại xã hội là toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất của xã hội, gồm phương thức sản xuất vật chất, điều kiện tự nhiên – hoàn cảnh địa lý, dân số và mật độ dân số…; trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất.",
+  "e": "Phương thức sản xuất vật chất (thống nhất LLSX và QHSX) là yếu tố cơ bản nhất của tồn tại xã hội, quyết định toàn bộ sinh hoạt vật chất của xã hội.",
+  "k": "Tồn tại xã hội: phương thức sản xuất (cơ bản nhất) + điều kiện tự nhiên + dân số.",
+  "law": "Tồn tại xã hội và các yếu tố của nó",
+  "ref": [
+   [
+    "GT",
+    188
+   ]
+  ]
+ },
+ {
+  "id": "L19",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Triết học Mác - Lênin khẳng định: tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau là:",
+  "st": "v",
+  "srcAns": "B. Quan hệ sản xuất (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Quan hệ sản xuất\n\nĐối chiếu giáo trình: Giáo trình (tr.143): quan hệ sản xuất là “tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau”; lực lượng sản xuất là tiêu chuẩn khách quan phân biệt các thời đại kinh tế.",
+  "e": "Mỗi chế độ xã hội được đặc trưng bởi một kiểu quan hệ sản xuất (trước hết là quan hệ sở hữu tư liệu sản xuất). Cần phân biệt: LLSX – phân biệt thời đại kinh tế; QHSX – phân biệt bản chất chế độ xã hội.",
+  "k": "QHSX – tiêu chuẩn quan trọng nhất phân biệt bản chất các chế độ xã hội; LLSX – phân biệt các thời đại kinh tế.",
+  "law": "Cấu trúc hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    143
+   ]
+  ]
+ },
+ {
+  "id": "L20",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Trong thời trung cổ ở phương Tây, quyền lực nhà nước bị phân tán bởi nhiều thế lực phong kiến cát cứ ở các địa phương khác nhau, là biểu hiện của hình thức:",
+  "st": "v",
+  "srcAns": "D. Nhà nước phong kiến phân quyền (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Nhà nước phong kiến phân quyền\n\nĐối chiếu giáo trình: Giáo trình (tr.179): nhà nước phong kiến tồn tại dưới hai hình thức cơ bản là tập quyền và phân quyền; quyền lực phân tán ở các thế lực cát cứ là phong kiến phân quyền.",
+  "e": "Tập quyền: quyền lực tập trung ở trung ương (vua). Phân quyền: quyền lực bị chia cắt giữa các lãnh chúa địa phương – điển hình ở phương Tây thời trung cổ.",
+  "k": "Phong kiến tập quyền – quyền lực tập trung; phong kiến phân quyền – quyền lực phân tán cho các thế lực cát cứ.",
+  "law": "Kiểu và hình thức nhà nước",
+  "ref": [
+   [
+    "GT",
+    179
+   ]
+  ]
+ },
+ {
+  "id": "L21",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Về tính tất yếu của sự ra đời và tồn tại của nhà nước, chủ nghĩa Mác – Lênin cho rằng: nhà nước “tự tiêu vong” khi:",
+  "st": "v",
+  "srcAns": "D. Nhà nước vô sản đã hoàn thành chức năng của mình (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Nhà nước vô sản đã hoàn thành chức năng của mình\n\nĐối chiếu giáo trình: Giáo trình (tr.180): khi xã hội phát triển đến giai đoạn cộng sản chủ nghĩa, xã hội tồn tại theo nguyên tắc “tự giác” thì nhà nước “tự tiêu vong”.",
+  "e": "Nhà nước gắn với giai cấp; khi giai cấp và đấu tranh giai cấp không còn, nhà nước vô sản hoàn thành sứ mệnh lịch sử và tự tiêu vong.",
+  "k": "Nhà nước vô sản “tự tiêu vong” khi hoàn thành chức năng của mình (giai cấp không còn).",
+  "law": "Sự tiêu vong của nhà nước",
+  "ref": [
+   [
+    "GT",
+    180
+   ]
+  ]
+ },
+ {
+  "id": "L22",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Triết học Mác - Lênin khẳng định điều kiện tiên quyết, cần thiết và chủ yếu quyết định sự hình thành và phát triển của con người cả về phương diện sinh vật và phương diện xã hội là:",
+  "st": "v",
+  "srcAns": "C. Lao động (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Lao động\n\nĐối chiếu giáo trình: Giáo trình (tr.201): “Lao động là điều kiện tiên quyết, cần thiết và chủ yếu quyết định sự hình thành và phát triển của con người cả về phương diện sinh học lẫn phương diện xã hội.”",
+  "e": "Nhờ lao động, con người tách khỏi giới động vật, hoàn thiện cơ thể, hình thành ý thức, ngôn ngữ và các quan hệ xã hội.",
+  "k": "Lao động – điều kiện tiên quyết, chủ yếu hình thành con người (sinh học và xã hội).",
+  "law": "Vai trò của lao động đối với con người",
+  "ref": [
+   [
+    "GT",
+    201
+   ]
+  ]
+ },
+ {
+  "id": "L23",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Theo chủ nghĩa duy vật lịch sử: những tri thức, những quan niệm của con người hình thành một cách trực tiếp trong các hoạt động hằng ngày được gọi là:",
+  "st": "r",
+  "srcAns": "C. Kinh nghiệm, tâm lý xã hội (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: C. Kinh nghiệm, tâm lý xã hội\n\nĐối chiếu giáo trình: Giáo trình (tr.190): “Ý thức xã hội thông thường hay ý thức thường ngày là những tri thức, những quan niệm của con người hình thành một cách trực tiếp trong hoạt động thực tiễn hằng ngày…”.",
+  "e": "Câu hỏi trích gần nguyên văn định nghĩa ý thức xã hội THÔNG THƯỜNG. Đáp án P03 “Kinh nghiệm, tâm lý xã hội” không trùng thuật ngữ của giáo trình (ý thức thông thường khác với tâm lý xã hội – hai cách phân chia khác nhau).",
+  "k": "Ý thức thông thường – hình thành trực tiếp trong hoạt động hằng ngày; ý thức lý luận – hệ thống hóa, khái quát.",
+  "law": "Các cấp độ của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    190
+   ]
+  ],
+  "nt": "Đáp án P03 “Kinh nghiệm, tâm lý xã hội” khác với giáo trình tr.190 (định nghĩa này là của “ý thức xã hội thông thường”). Nguồn không có các phương án – cần hỏi lại giảng viên."
+ },
+ {
+  "id": "L24",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Khi nghiên cứu về lực lượng sản xuất hiện đại, các nhà triết học duy vật cho rằng: yếu tố có khả năng vượt trước và thâm nhập vào tất cả các yếu tố của sản xuất chính là:",
+  "st": "v",
+  "srcAns": "D. Khoa học (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Khoa học\n\nĐối chiếu giáo trình: Giáo trình (tr.134): khoa học có khả năng phát triển “vượt trước” và thâm nhập vào tất cả các yếu tố của sản xuất, trở thành mắt khâu bên trong của quá trình sản xuất; tri thức khoa học trở thành lực lượng sản xuất trực tiếp.",
+  "e": "Trong lực lượng sản xuất hiện đại, khoa học không chỉ là tri thức mà kết tinh vào người lao động, công cụ, công nghệ, quản lý – trở thành lực lượng sản xuất trực tiếp.",
+  "k": "Khoa học có khả năng “vượt trước”, thâm nhập mọi yếu tố sản xuất, trở thành lực lượng sản xuất trực tiếp.",
+  "law": "Khoa học trong lực lượng sản xuất hiện đại",
+  "ref": [
+   [
+    "GT",
+    134
+   ]
+  ]
+ },
+ {
+  "id": "L25",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 2,
+  "q": "Theo quan điểm duy vật lịch sử: Dấu hiệu chủ yếu quy định địa vị kinh tế - xã hội của các giai cấp là các mối quan hệ kinh tế - vật chất giữa các tập đoàn người trong một:",
+  "st": "v",
+  "srcAns": "B. Quan hệ sản xuất (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Quan hệ sản xuất\n\nĐối chiếu giáo trình: Giáo trình (tr.149–150): các giai cấp là những tập đoàn người có địa vị kinh tế – xã hội khác nhau trong một hệ thống sản xuất xã hội nhất định; quan hệ sản xuất (sở hữu, tổ chức quản lý, phân phối) quy định địa vị đó.",
+  "e": "Dấu hiệu chủ yếu quy định giai cấp là quan hệ đối với tư liệu sản xuất – tức là vị trí trong quan hệ sản xuất, từ đó quy định vai trò quản lý và cách thức hưởng thụ của cải.",
+  "k": "Địa vị giai cấp do vị trí trong quan hệ sản xuất (trước hết quan hệ sở hữu tư liệu sản xuất) quy định.",
+  "law": "Định nghĩa giai cấp của Lênin",
+  "ref": [
+   [
+    "GT",
+    149
+   ],
+   [
+    "GT",
+    150
+   ]
+  ]
+ },
+ {
+  "id": "L26",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo triết học Mác – Lênin, lịch sử xã hội loài người là một tiến trình nối tiếp nhau của các:",
+  "st": "v",
+  "srcAns": "D. Hình thái kinh tế - xã hội (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: D. Hình thái kinh tế - xã hội\n\nĐối chiếu giáo trình: Giáo trình (tr.144): “lịch sử xã hội loài người là một tiến trình nối tiếp nhau từ thấp đến cao của các hình thái kinh tế – xã hội: cộng sản nguyên thủy – chiếm hữu nô lệ – phong kiến – tư bản chủ nghĩa và cộng sản chủ nghĩa”.",
+  "e": "Sự phát triển các hình thái kinh tế – xã hội là quá trình lịch sử – tự nhiên: diễn ra theo quy luật khách quan, nhưng có thể có “bỏ qua” một hay vài hình thái trong điều kiện cụ thể.",
+  "k": "Lịch sử = tiến trình nối tiếp các hình thái kinh tế – xã hội, là quá trình lịch sử – tự nhiên.",
+  "law": "Tiến trình lịch sử – tự nhiên",
+  "ref": [
+   [
+    "GT",
+    144
+   ]
+  ]
+ },
+ {
+  "id": "L27",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo Mác: toàn bộ kiến trúc thượng tầng đồ sộ cũng bị đảo lộn, biến đổi khi:",
+  "st": "v",
+  "srcAns": "A. Cơ sở kinh tế thay đổi (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: A. Cơ sở kinh tế thay đổi\n\nĐối chiếu giáo trình: Giáo trình (tr.140) trích C. Mác: “cơ sở kinh tế thay đổi thì toàn bộ cái kiến trúc thượng tầng đồ sộ cũng bị đảo lộn ít nhiều nhanh chóng”.",
+  "e": "Cơ sở hạ tầng quyết định sự ra đời, cơ cấu, tính chất và sự vận động của kiến trúc thượng tầng; khi cơ sở kinh tế thay đổi, kiến trúc thượng tầng thay đổi theo (nhanh với chính trị, pháp luật; chậm với tôn giáo, nghệ thuật…).",
+  "k": "Cơ sở kinh tế thay đổi → kiến trúc thượng tầng đảo lộn, biến đổi.",
+  "law": "Vai trò quyết định của cơ sở hạ tầng",
+  "ref": [
+   [
+    "GT",
+    140
+   ]
+  ]
+ },
+ {
+  "id": "L28",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "essay",
+  "fmt": "recall",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử, ở bất kỳ giai đoạn lịch sử nào, hình thái kinh tế - xã hội đều bao gồm 03 bộ phận cơ bản là lực lượng sản xuất, quan hệ sản xuất và:",
+  "st": "v",
+  "srcAns": "B. Kiến trúc thượng tầng (tài liệu P03 – không kèm các phương án khác)",
+  "model": "Đáp án theo tài liệu: B. Kiến trúc thượng tầng\n\nĐối chiếu giáo trình: Giáo trình (tr.143): hình thái kinh tế – xã hội gồm ba yếu tố cơ bản, phổ biến: lực lượng sản xuất, quan hệ sản xuất (cơ sở hạ tầng), kiến trúc thượng tầng.",
+  "e": "Hình thái kinh tế – xã hội là xã hội ở từng nấc thang lịch sử với một kiểu quan hệ sản xuất phù hợp với trình độ lực lượng sản xuất và một kiến trúc thượng tầng dựng trên đó.",
+  "k": "Hình thái KT–XH = LLSX + QHSX (cơ sở hạ tầng) + kiến trúc thượng tầng.",
+  "law": "Phạm trù hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    143
+   ]
+  ]
+ },
+ {
+  "id": "L29",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "essay",
+  "d": 3,
+  "q": "Nội dung cơ bản của học thuyết hình thái kinh tế - xã hội; ý nghĩa phương pháp luận đối với sự nghiệp đổi mới ở Việt Nam.",
+  "model": "1. Sản xuất vật chất là cơ sở tồn tại và phát triển xã hội (tr.131–132): sản xuất xã hội gồm sản xuất vật chất, sản xuất tinh thần, sản xuất ra con người.\n2. Biện chứng giữa lực lượng sản xuất và quan hệ sản xuất (tr.132–138): khái niệm phương thức sản xuất, LLSX (người lao động + tư liệu sản xuất; khoa học trở thành LLSX trực tiếp), QHSX (sở hữu – tổ chức quản lý – phân phối); quy luật QHSX phù hợp với trình độ LLSX.\n3. Biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng (tr.138–143): CSHT quyết định KTTT; KTTT tác động trở lại.\n4. Sự phát triển các hình thái kinh tế – xã hội là quá trình lịch sử – tự nhiên (tr.143–145): khái niệm hình thái KT–XH (LLSX, QHSX, KTTT); tiến trình nối tiếp các hình thái; khả năng “bỏ qua”.\n5. Giá trị và ý nghĩa đối với Việt Nam (tr.145–147): là cơ sở khoa học xác định con đường quá độ lên chủ nghĩa xã hội, bỏ qua chế độ tư bản chủ nghĩa; phát triển LLSX đi đôi xây dựng QHSX phù hợp; kết hợp đổi mới kinh tế với đổi mới chính trị; phê phán quan điểm “cáo chung của lịch sử” (Fukuyama), “va chạm văn minh” (Huntington).",
+  "k": "LLSX quyết định QHSX; CSHT quyết định KTTT; lịch sử là quá trình lịch sử – tự nhiên của các hình thái KT–XH.",
+  "ref": [
+   [
+    "GT",
+    131
+   ],
+   [
+    "GT",
+    132
+   ],
+   [
+    "GT",
+    135
+   ],
+   [
+    "GT",
+    138
+   ],
+   [
+    "GT",
+    143
+   ],
+   [
+    "GT",
+    145
+   ],
+   [
+    "GT",
+    146
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục I",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L30",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về giai cấp và đấu tranh giai cấp; ý nghĩa phương pháp luận trong nhận thức thực tiễn đấu tranh giai cấp ở Việt Nam và trên thế giới.",
+  "model": "1. Giai cấp (tr.149–154): định nghĩa của Lênin (các tập đoàn người khác nhau về địa vị trong hệ thống sản xuất, quan hệ với tư liệu sản xuất, vai trò tổ chức quản lý, cách thức và quy mô hưởng thụ; tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác). Nguồn gốc: sâu xa – LLSX phát triển, có của dư; trực tiếp – chế độ tư hữu. Kết cấu xã hội – giai cấp: giai cấp cơ bản, không cơ bản, tầng lớp trung gian.\n2. Đấu tranh giai cấp (tr.154–157): tất yếu do đối lập lợi ích căn bản; là động lực trực tiếp của lịch sử trong xã hội có giai cấp, đỉnh cao là cách mạng xã hội.\n3. Đấu tranh giai cấp của giai cấp vô sản (tr.157–160): khi chưa có chính quyền (kinh tế, chính trị, tư tưởng; chính trị là cao nhất); trong thời kỳ quá độ – điều kiện, nội dung, hình thức mới.\n4. Việt Nam (tr.160–161): quá độ gián tiếp từ xã hội thuộc địa, nửa phong kiến; đấu tranh giai cấp là tất yếu, diễn ra gay go, phức tạp trên tất cả các lĩnh vực; mục tiêu là thực hiện thắng lợi mục tiêu độc lập dân tộc và chủ nghĩa xã hội, đấu tranh với tàn dư tư tưởng lạc hậu và âm mưu “diễn biến hòa bình”.",
+  "k": "Giai cấp gắn với chế độ tư hữu; đấu tranh giai cấp là động lực trực tiếp của lịch sử xã hội có giai cấp.",
+  "ref": [
+   [
+    "GT",
+    149
+   ],
+   [
+    "GT",
+    152
+   ],
+   [
+    "GT",
+    154
+   ],
+   [
+    "GT",
+    157
+   ],
+   [
+    "GT",
+    160
+   ],
+   [
+    "GT",
+    161
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục II.1",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L31",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về nhà nước; sự vận dụng của Đảng Cộng sản Việt Nam trong xây dựng Nhà nước Việt Nam.",
+  "model": "1. Nguồn gốc (tr.173–174): sâu xa – LLSX phát triển, dư thừa của cải, chế độ tư hữu; trực tiếp – mâu thuẫn giai cấp gay gắt không thể điều hòa.\n2. Bản chất (tr.174–175): nhà nước là tổ chức chính trị của giai cấp thống trị về kinh tế, bảo vệ trật tự hiện hành, đàn áp sự phản kháng của giai cấp khác.\n3. Đặc trưng (tr.175–176): quản lý cư dân theo lãnh thổ; bộ máy quyền lực chuyên nghiệp mang tính cưỡng chế; hệ thống thuế khóa.\n4. Chức năng (tr.176–178): thống trị chính trị và xã hội; đối nội và đối ngoại.\n5. Kiểu và hình thức nhà nước (tr.178–181): chủ nô, phong kiến (tập quyền, phân quyền), tư sản, vô sản; nhà nước vô sản sẽ “tự tiêu vong”.\n6. Việt Nam (tr.181): từ nhà nước Việt Nam Dân chủ Cộng hòa (1945) đến chủ trương xây dựng Nhà nước pháp quyền xã hội chủ nghĩa của nhân dân, do nhân dân, vì nhân dân; quyền lực thuộc về nhân dân, nền tảng là liên minh công nhân – nông dân – trí thức.",
+  "k": "Nhà nước là sản phẩm của mâu thuẫn giai cấp không thể điều hòa, là công cụ của giai cấp thống trị.",
+  "ref": [
+   [
+    "GT",
+    173
+   ],
+   [
+    "GT",
+    174
+   ],
+   [
+    "GT",
+    175
+   ],
+   [
+    "GT",
+    176
+   ],
+   [
+    "GT",
+    178
+   ],
+   [
+    "GT",
+    181
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục III.1",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L32",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về cách mạng xã hội, phương pháp cách mạng xã hội. Sự vận dụng của Đảng Cộng sản Việt Nam trong cách mạng Việt Nam.",
+  "model": "1. Nguồn gốc (tr.181–182): sâu xa – mâu thuẫn giữa LLSX tiến bộ với QHSX lỗi thời; trực tiếp – đấu tranh giai cấp.\n2. Bản chất (tr.182–186): khái niệm rộng – hẹp; tính chất, lực lượng, động lực của cách mạng; điều kiện khách quan và nhân tố chủ quan; tình thế cách mạng, thời cơ.\n3. Phương pháp cách mạng (tr.186–187): bạo lực cách mạng và hòa bình; lựa chọn phù hợp điều kiện lịch sử – cụ thể.\n4. Cách mạng xã hội trên thế giới hiện nay và Việt Nam (tr.187–188): cảnh giác với chiến lược “diễn biến hòa bình”, “tự diễn biến”, “tự chuyển hóa”; Đảng lãnh đạo, kết hợp sức mạnh dân tộc với sức mạnh thời đại.",
+  "k": "Cách mạng xã hội: nguồn gốc sâu xa là mâu thuẫn LLSX – QHSX, nguyên nhân trực tiếp là đấu tranh giai cấp.",
+  "ref": [
+   [
+    "GT",
+    181
+   ],
+   [
+    "GT",
+    182
+   ],
+   [
+    "GT",
+    186
+   ],
+   [
+    "GT",
+    187
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục III.2",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L33",
+  "ch": 3,
+  "tp": "Dân tộc",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về dân tộc; quan hệ giai cấp - dân tộc - nhân loại; ý nghĩa phương pháp luận đối với cách mạng Việt Nam.",
+  "model": "1. Các hình thức cộng đồng trước dân tộc (tr.162–164): thị tộc, bộ lạc, bộ tộc.\n2. Dân tộc (tr.164–168): khái niệm; đặc trưng (cộng đồng về lãnh thổ, kinh tế, ngôn ngữ, văn hóa – tâm lý; có nhà nước và pháp luật thống nhất); quá trình hình thành ở châu Âu (gắn chủ nghĩa tư bản, hai phương thức) và đặc thù phương Đông, Việt Nam (hình thành sớm, gắn dựng nước – giữ nước).\n3. Quan hệ giai cấp – dân tộc (tr.168–170): giai cấp quyết định dân tộc; vấn đề dân tộc ảnh hưởng đến giai cấp; giải phóng dân tộc là tiền đề giải phóng giai cấp (Hồ Chí Minh).\n4. Quan hệ giai cấp, dân tộc với nhân loại (tr.170–172).\n5. Ý nghĩa với Việt Nam: kết hợp sức mạnh dân tộc với sức mạnh thời đại; độc lập dân tộc gắn với chủ nghĩa xã hội.",
+  "k": "Giai cấp quyết định dân tộc; giải phóng dân tộc là tiền đề để giải phóng giai cấp.",
+  "ref": [
+   [
+    "GT",
+    162
+   ],
+   [
+    "GT",
+    164
+   ],
+   [
+    "GT",
+    167
+   ],
+   [
+    "GT",
+    168
+   ],
+   [
+    "GT",
+    169
+   ],
+   [
+    "GT",
+    170
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục II.2–3",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L34",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về con người; ý nghĩa trong sự nghiệp đổi mới ở Việt Nam hiện nay.",
+  "model": "1. Con người là thực thể sinh học – xã hội (tr.200–202); khác con vật từ khi sản xuất ra tư liệu sinh hoạt; là sản phẩm của lịch sử và chủ thể của lịch sử.\n2. Bản chất con người (tr.204): “là tổng hòa những quan hệ xã hội”.\n3. Hiện tượng tha hóa con người và giải phóng con người (tr.204–208).\n4. Quan hệ cá nhân – xã hội; vai trò quần chúng nhân dân và lãnh tụ (tr.208–214).\n5. Tư tưởng Hồ Chí Minh và vấn đề con người trong sự nghiệp đổi mới (tr.214–219): con người là trung tâm, mục tiêu và động lực của phát triển; xây dựng con người Việt Nam phát triển toàn diện, phát triển nguồn nhân lực chất lượng cao.",
+  "k": "Bản chất con người là tổng hòa những quan hệ xã hội; con người là trung tâm, mục tiêu, động lực của phát triển.",
+  "ref": [
+   [
+    "GT",
+    200
+   ],
+   [
+    "GT",
+    204
+   ],
+   [
+    "GT",
+    207
+   ],
+   [
+    "GT",
+    211
+   ],
+   [
+    "GT",
+    214
+   ],
+   [
+    "GT",
+    218
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục V",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L35",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "essay",
+  "d": 3,
+  "q": "Quan điểm của triết học Mác - Lênin về ý thức xã hội. Ý nghĩa trong sự nghiệp đổi mới ở Việt Nam hiện nay.",
+  "model": "1. Tồn tại xã hội (tr.188): toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất; yếu tố: phương thức sản xuất (cơ bản nhất), điều kiện tự nhiên, dân số.\n2. Ý thức xã hội (tr.189–197): khái niệm; kết cấu (tâm lý xã hội – hệ tư tưởng; ý thức thông thường – ý thức lý luận); tính giai cấp; các hình thái (chính trị, pháp quyền, đạo đức, nghệ thuật, tôn giáo, khoa học, triết học).\n3. Quan hệ biện chứng (tr.197–200): tồn tại xã hội quyết định ý thức xã hội; ý thức xã hội có tính độc lập tương đối (thường lạc hậu, có thể vượt trước, có tính kế thừa, các hình thái tác động qua lại, tác động trở lại tồn tại xã hội).\n4. Ý nghĩa: xây dựng ý thức xã hội mới phải gắn với cải tạo đời sống vật chất; đồng thời chủ động đấu tranh xóa bỏ tàn dư tư tưởng cũ, phát huy vai trò của ý thức tiến bộ trong công cuộc đổi mới.",
+  "k": "Tồn tại xã hội quyết định ý thức xã hội; ý thức xã hội có tính độc lập tương đối.",
+  "ref": [
+   [
+    "GT",
+    188
+   ],
+   [
+    "GT",
+    189
+   ],
+   [
+    "GT",
+    191
+   ],
+   [
+    "GT",
+    197
+   ],
+   [
+    "GT",
+    198
+   ]
+  ],
+  "law": "Giáo trình Chương 3, mục IV",
+  "st": "v",
+  "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ }
+]
