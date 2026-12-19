@@ -127,7 +127,7 @@
   ],
   "a": 3,
   "st": "v",
-  "srcAns": "D (tô vàng trong file 30 câu Chương 2); Bài tập tổng hợp 40 câu – câu 19: C (phản hồi LMS)",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 2); Bài tập tổng hợp 40 câu – câu 19: C (phản hồi LMS); Tài liệu học tập ĐHBK – câu 44: sách không kèm đáp án",
   "e": "Phát triển diễn ra theo đường “xoáy ốc”: sau hai lần phủ định, sự vật dường như lặp lại cái ban đầu nhưng trên cơ sở cao hơn. Đường xoáy ốc thể hiện tính kế thừa, tính lặp lại và tính tiến lên của sự phát triển.",
   "w": [
    "Sai: elip (vòng kín) lặp lại là quan niệm tuần hoàn, phủ nhận sự tiến lên.",
@@ -772,7 +772,7 @@
   ],
   "a": 3,
   "st": "v",
-  "srcAns": "D (tô vàng trong file 30 câu Chương 2)",
+  "srcAns": "D (tô vàng trong file 30 câu Chương 2); Tài liệu học tập ĐHBK – câu 32: sách không kèm đáp án",
   "e": "Định nghĩa vật chất của Lênin giải quyết cả hai mặt vấn đề cơ bản của triết học trên lập trường duy vật biện chứng: vật chất là cái có trước, ý thức có sau; con người có thể nhận thức được thế giới (ý thức là sự chép lại, chụp lại, phản ánh vật chất).",
   "w": [
    "Sai: duy tâm khách quan coi tinh thần khách quan có trước.",
@@ -2015,5 +2015,1072 @@
    ]
   ],
   "lo": 1
+ },
+ {
+  "id": "B51",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nội dung của chủ nghĩa duy vật biện chứng được xây dựng trên cơ sở lý giải một cách khoa học về:",
+  "o": [
+   "Vật chất, ý thức và mối quan hệ biện chứng giữa chúng",
+   "Tính thống nhất vật chất của thế giới",
+   "Tự nhiên, xã hội và tư duy",
+   "Mối quan hệ giữa tư duy và tồn tại"
+  ],
+  "a": 0,
+  "st": "r",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 16)",
+  "e": "Chủ nghĩa duy vật biện chứng được xây dựng trên cơ sở giải quyết khoa học vấn đề vật chất, ý thức và quan hệ biện chứng giữa chúng (mục I Chương 2 giáo trình). Tính thống nhất vật chất chỉ là một nội dung.",
+  "w": [
+   "Đúng. Nền tảng của CNDVBC: quan niệm khoa học về vật chất, ý thức và quan hệ giữa chúng.",
+   "Sai: không khớp với luận điểm “Vật chất, ý thức và mối quan hệ biện chứng giữa chúng”.",
+   "Sai: không khớp với luận điểm “Vật chất, ý thức và mối quan hệ biện chứng giữa chúng”.",
+   "Sai: không khớp với luận điểm “Vật chất, ý thức và mối quan hệ biện chứng giữa chúng”."
+  ],
+  "k": "Nền tảng của CNDVBC: quan niệm khoa học về vật chất, ý thức và quan hệ giữa chúng.",
+  "law": "Chủ nghĩa duy vật biện chứng",
+  "ref": [
+   [
+    "GT",
+    55
+   ],
+   [
+    "GT",
+    79
+   ]
+  ],
+  "nt": "Sách không có đáp án; giáo trình không có câu nguyên văn. A là phương án bao quát nhất."
+ },
+ {
+  "id": "B52",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thuộc tính cơ bản nhất của mọi tồn tại vật chất trong định nghĩa vật chất của V. I. Lênin là:",
+  "o": [
+   "Tồn tại chủ quan",
+   "Tồn tại khách quan",
+   "Tồn tại trong ý thức",
+   "Tồn tại trong cảm giác"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 31)",
+  "e": "Giáo trình (tr.60): thứ nhất, vật chất là thực tại khách quan – thuộc tính cơ bản để phân biệt vật chất với cái không phải vật chất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tồn tại khách quan”.",
+   "Đúng. Thuộc tính cơ bản của vật chất: tồn tại khách quan.",
+   "Sai: không khớp với luận điểm “Tồn tại khách quan”.",
+   "Sai: không khớp với luận điểm “Tồn tại khách quan”."
+  ],
+  "k": "Thuộc tính cơ bản của vật chất: tồn tại khách quan.",
+  "law": "Định nghĩa vật chất của Lênin",
+  "ref": [
+   [
+    "GT",
+    60
+   ],
+   [
+    "SL2",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "B53",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phương thức tồn tại của vật chất là:",
+  "o": [
+   "Không gian",
+   "Vận động",
+   "Thời gian",
+   "Khách quan"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 33)",
+  "e": "Vận động là phương thức tồn tại của vật chất; không gian, thời gian là hình thức tồn tại.",
+  "w": [
+   "Sai: không khớp với luận điểm “Vận động”.",
+   "Đúng. Vận động = phương thức tồn tại; không gian, thời gian = hình thức tồn tại.",
+   "Sai: không khớp với luận điểm “Vận động”.",
+   "Sai: không khớp với luận điểm “Vận động”."
+  ],
+  "k": "Vận động = phương thức tồn tại; không gian, thời gian = hình thức tồn tại.",
+  "law": "Phương thức tồn tại của vật chất",
+  "ref": [
+   [
+    "GT",
+    62
+   ],
+   [
+    "SL2",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "B54",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật biện chứng, không gian và thời gian là:",
+  "o": [
+   "Những sự quy ước chung của con người",
+   "Những phương thức tồn tại của vật chất",
+   "Những hình thức tồn tại của vật chất",
+   "Những sự sáng tạo của Thượng Đế"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 34)",
+  "e": "Không gian và thời gian là những hình thức tồn tại của vật chất (khác với vận động là phương thức tồn tại).",
+  "w": [
+   "Sai: không khớp với luận điểm “Những hình thức tồn tại của vật chất”.",
+   "Sai: không khớp với luận điểm “Những hình thức tồn tại của vật chất”.",
+   "Đúng. Không gian, thời gian – hình thức tồn tại của vật chất.",
+   "Sai: không khớp với luận điểm “Những hình thức tồn tại của vật chất”."
+  ],
+  "k": "Không gian, thời gian – hình thức tồn tại của vật chất.",
+  "law": "Không gian và thời gian",
+  "ref": [
+   [
+    "GT",
+    65
+   ],
+   [
+    "SL2",
+    16
+   ]
+  ]
+ },
+ {
+  "id": "B55",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật biện chứng, nhân tố trực tiếp và quan trọng nhất cho sự ra đời và phát triển của ý thức là:",
+  "o": [
+   "Ngôn ngữ",
+   "Lao động",
+   "Thế giới khách quan",
+   "Bộ óc con người"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 35)",
+  "e": "Lao động và ngôn ngữ là nguồn gốc xã hội trực tiếp, quan trọng nhất; trong đó lao động là nhân tố đầu tiên, quyết định (ngôn ngữ ra đời từ lao động).",
+  "w": [
+   "Sai: không khớp với luận điểm “Lao động”.",
+   "Đúng. Lao động – nhân tố quan trọng nhất cho sự ra đời ý thức.",
+   "Sai: không khớp với luận điểm “Lao động”.",
+   "Sai: không khớp với luận điểm “Lao động”."
+  ],
+  "k": "Lao động – nhân tố quan trọng nhất cho sự ra đời ý thức.",
+  "law": "Nguồn gốc xã hội của ý thức",
+  "ref": [
+   [
+    "GT",
+    72
+   ],
+   [
+    "GT",
+    73
+   ],
+   [
+    "SL2",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "B56",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhận định: “Phương thức tồn tại của ý thức và của một cái gì đó tồn tại đối với ý thức, đó là tri thức” là của nhà triết học nào?",
+  "o": [
+   "Ph. Ăngghen",
+   "C. Mác",
+   "V. I. Lênin",
+   "Hồ Chí Minh"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 36)",
+  "e": "Giáo trình (tr.75): “Theo C. Mác, ‘phương thức tồn tại của ý thức và của một cái gì đó đối với ý thức là tri thức…’”.",
+  "w": [
+   "Sai: không khớp với luận điểm “C. Mác”.",
+   "Đúng. C. Mác: phương thức tồn tại của ý thức là tri thức.",
+   "Sai: không khớp với luận điểm “C. Mác”.",
+   "Sai: không khớp với luận điểm “C. Mác”."
+  ],
+  "k": "C. Mác: phương thức tồn tại của ý thức là tri thức.",
+  "law": "Kết cấu của ý thức – tri thức",
+  "ref": [
+   [
+    "GT",
+    75
+   ]
+  ]
+ },
+ {
+  "id": "B57",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ý thức muốn tác động ngược lại vật chất phải thông qua:",
+  "o": [
+   "Hoạt động thực tiễn của con người",
+   "Khối óc của con người",
+   "Đôi bàn tay của con người",
+   "Quan hệ của con người"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 37)",
+  "e": "Giáo trình (tr.82): “sự tác động của ý thức đối với vật chất phải thông qua hoạt động thực tiễn của con người”.",
+  "w": [
+   "Đúng. Ý thức tác động vật chất qua hoạt động thực tiễn.",
+   "Sai: không khớp với luận điểm “Hoạt động thực tiễn của con người”.",
+   "Sai: không khớp với luận điểm “Hoạt động thực tiễn của con người”.",
+   "Sai: không khớp với luận điểm “Hoạt động thực tiễn của con người”."
+  ],
+  "k": "Ý thức tác động vật chất qua hoạt động thực tiễn.",
+  "law": "Tác động trở lại của ý thức",
+  "ref": [
+   [
+    "GT",
+    82
+   ]
+  ]
+ },
+ {
+  "id": "B58",
+  "ch": 2,
+  "tp": "Phép biện chứng duy vật – khái quát",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Phép biện chứng duy vật phản ánh hiện thực khách quan trong:",
+  "o": [
+   "Mối liên hệ phổ biến và sự phát triển",
+   "Sự cô lập và tĩnh tại",
+   "Sự thay đổi và có giới hạn",
+   "Sự phát triển và bất biến"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 38)",
+  "e": "Phép biện chứng duy vật là học thuyết về mối liên hệ phổ biến và sự phát triển.",
+  "w": [
+   "Đúng. Phép biện chứng: liên hệ phổ biến + phát triển.",
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến và sự phát triển”.",
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến và sự phát triển”.",
+   "Sai: không khớp với luận điểm “Mối liên hệ phổ biến và sự phát triển”."
+  ],
+  "k": "Phép biện chứng: liên hệ phổ biến + phát triển.",
+  "law": "Khái niệm phép biện chứng duy vật",
+  "ref": [
+   [
+    "GT",
+    85
+   ],
+   [
+    "SL2",
+    45
+   ]
+  ]
+ },
+ {
+  "id": "B59",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo phép biện chứng duy vật, chọn ý sai:",
+  "o": [
+   "Một nguyên nhân chỉ đưa đến một kết quả duy nhất",
+   "Một nguyên nhân có thể dẫn đến nhiều kết quả",
+   "Một kết quả có thể do nhiều nguyên nhân tạo nên",
+   "Nguyên nhân và kết quả có thể thay đổi vị trí cho nhau theo những quan hệ xác định."
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 39)",
+  "e": "Một nguyên nhân có thể sinh ra nhiều kết quả và một kết quả có thể do nhiều nguyên nhân; nguyên nhân – kết quả có thể chuyển hóa. Vì vậy “một nguyên nhân chỉ đưa đến một kết quả duy nhất” là SAI.",
+  "w": [
+   "Đúng – đây là nhận định SAI, đúng với yêu cầu của đề. Quan hệ nhân quả không phải một – một và có thể đổi chỗ.",
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn.",
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn.",
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn."
+  ],
+  "k": "Quan hệ nhân quả không phải một – một và có thể đổi chỗ.",
+  "law": "Cặp phạm trù nguyên nhân – kết quả",
+  "ref": [
+   [
+    "GT",
+    99
+   ],
+   [
+    "GT",
+    100
+   ],
+   [
+    "SL2",
+    59
+   ]
+  ]
+ },
+ {
+  "id": "B60",
+  "ch": 2,
+  "tp": "Phạm trù và các cặp phạm trù cơ bản",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Chọn ý sai sau đây:",
+  "o": [
+   "Nội dung quyết định hình thức, hình thức có tác động trở lại nội dung",
+   "Một nội dung có thể biểu hiện trong nhiều hình thức",
+   "Cùng một hình thức có thể chứa đựng nhiều nội dung",
+   "Nội dung và hình thức tồn tại biệt lập với nhau"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 40)",
+  "e": "Nội dung và hình thức thống nhất, gắn bó chặt chẽ; nói chúng tồn tại biệt lập là SAI.",
+  "w": [
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn.",
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn.",
+   "Nhận định này đúng theo phép biện chứng duy vật nên không phải là “ý sai” cần chọn.",
+   "Đúng – đây là nhận định SAI, đúng với yêu cầu của đề. Nội dung – hình thức thống nhất, không tách rời."
+  ],
+  "k": "Nội dung – hình thức thống nhất, không tách rời.",
+  "law": "Cặp phạm trù nội dung – hình thức",
+  "ref": [
+   [
+    "GT",
+    102
+   ],
+   [
+    "SL2",
+    61
+   ]
+  ]
+ },
+ {
+  "id": "B61",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật biện chứng, tìm câu đúng:",
+  "o": [
+   "Thế giới thống nhất bởi ý niệm tuyệt đối",
+   "Thế giới thống nhất bởi Chúa trời",
+   "Thế giới thống nhất ở ý thức con người",
+   "Thế giới thống nhất ở tính vật chất"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 41)",
+  "e": "Chủ nghĩa duy vật biện chứng khẳng định thế giới thống nhất ở tính vật chất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thế giới thống nhất ở tính vật chất”.",
+   "Sai: không khớp với luận điểm “Thế giới thống nhất ở tính vật chất”.",
+   "Sai: không khớp với luận điểm “Thế giới thống nhất ở tính vật chất”.",
+   "Đúng. Thế giới thống nhất ở tính vật chất."
+  ],
+  "k": "Thế giới thống nhất ở tính vật chất.",
+  "law": "Tính thống nhất vật chất của thế giới",
+  "ref": [
+   [
+    "GT",
+    67
+   ],
+   [
+    "SL2",
+    17
+   ]
+  ]
+ },
+ {
+  "id": "B62",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Các mối liên hệ mang những tính chất nào sau đây",
+  "o": [
+   "Tính khách quan - tính phổ biến - tính đa dạng, phong phú",
+   "Tính cụ thể - tính phổ biến - tính đa dạng",
+   "Tính trừu tượng - tính khách quan - tính phổ biến",
+   "Tính hệ thống - tính cụ thể - tính chủ quan"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 42)",
+  "e": "Mối liên hệ có tính khách quan, tính phổ biến, tính đa dạng, phong phú.",
+  "w": [
+   "Đúng. Liên hệ: khách quan – phổ biến – đa dạng, phong phú.",
+   "Sai: không khớp với luận điểm “Tính khách quan - tính phổ biến - tính đa dạng, phong phú”.",
+   "Sai: không khớp với luận điểm “Tính khách quan - tính phổ biến - tính đa dạng, phong phú”.",
+   "Sai: không khớp với luận điểm “Tính khách quan - tính phổ biến - tính đa dạng, phong phú”."
+  ],
+  "k": "Liên hệ: khách quan – phổ biến – đa dạng, phong phú.",
+  "law": "Nguyên lý về mối liên hệ phổ biến",
+  "ref": [
+   [
+    "GT",
+    88
+   ],
+   [
+    "SL2",
+    50
+   ]
+  ]
+ },
+ {
+  "id": "B63",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Quy luật Lượng – Chất biểu hiện nội dung nào?",
+  "o": [
+   "Chỉ ra nguồn gốc của sự vận động, phát triển",
+   "Chỉ ra cách thức của sự vận động, phát triển",
+   "Chỉ ra khuynh hướng của sự vận động, phát triển",
+   "Chỉ ra nguyên nhân của sự vận động, phát triển"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 43)",
+  "e": "Quy luật lượng – chất chỉ ra cách thức chung nhất của sự vận động, phát triển (giáo trình tr.108).",
+  "w": [
+   "Sai: không khớp với luận điểm “Chỉ ra cách thức của sự vận động, phát triển”.",
+   "Đúng. Lượng – chất: cách thức.",
+   "Sai: không khớp với luận điểm “Chỉ ra cách thức của sự vận động, phát triển”.",
+   "Sai: không khớp với luận điểm “Chỉ ra cách thức của sự vận động, phát triển”."
+  ],
+  "k": "Lượng – chất: cách thức.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    108
+   ]
+  ]
+ },
+ {
+  "id": "B64",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Sự thống nhất của các mặt đối lập mang tính chất:",
+  "o": [
+   "Tính cụ thể",
+   "Tuyệt đối, vĩnh viễn",
+   "Vừa tương đối, vừa tuyệt đối",
+   "Tương đối, tạm thời"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 45)",
+  "e": "Thống nhất giữa các mặt đối lập có tính tạm thời, tương đối, có điều kiện (giáo trình tr.112).",
+  "w": [
+   "Sai: không khớp với luận điểm “Tương đối, tạm thời”.",
+   "Sai: không khớp với luận điểm “Tương đối, tạm thời”.",
+   "Sai: không khớp với luận điểm “Tương đối, tạm thời”.",
+   "Đúng. Thống nhất: tương đối, tạm thời."
+  ],
+  "k": "Thống nhất: tương đối, tạm thời.",
+  "law": "Thống nhất và đấu tranh của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    112
+   ]
+  ]
+ },
+ {
+  "id": "B65",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Sự đấu tranh của các mặt đối lập mang tính chất nào sau đây:",
+  "o": [
+   "Vừa tương đối, vừa tuyệt đối",
+   "Tương đối, tạm thời",
+   "Tính ổn định",
+   "Tuyệt đối, vĩnh viễn"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 46)",
+  "e": "Giáo trình (tr.112): đấu tranh giữa các mặt đối lập có tính tuyệt đối, diễn ra liên tục trong suốt quá trình tồn tại của sự vật.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tuyệt đối, vĩnh viễn”.",
+   "Sai: không khớp với luận điểm “Tuyệt đối, vĩnh viễn”.",
+   "Sai: không khớp với luận điểm “Tuyệt đối, vĩnh viễn”.",
+   "Đúng. Đấu tranh: tuyệt đối."
+  ],
+  "k": "Đấu tranh: tuyệt đối.",
+  "law": "Thống nhất và đấu tranh của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    112
+   ],
+   [
+    "SL2",
+    78
+   ]
+  ]
+ },
+ {
+  "id": "B66",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Vì mâu thuẫn mang tính phong phú, đa dạng nên khi giải quyết mâu thuẫn cần phải:",
+  "o": [
+   "Chủ quan, duy ý chí",
+   "Áp dụng máy móc, rập khuôn, giáo điều",
+   "Tôn trọng quan điểm lịch sử - cụ thể",
+   "Tuân thủ kinh nghiệm từ trước"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 47)",
+  "e": "Vì mâu thuẫn đa dạng, phải phân tích cụ thể từng loại mâu thuẫn trong điều kiện lịch sử – cụ thể để có cách giải quyết phù hợp.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tôn trọng quan điểm lịch sử - cụ thể”.",
+   "Sai: không khớp với luận điểm “Tôn trọng quan điểm lịch sử - cụ thể”.",
+   "Đúng. Mâu thuẫn đa dạng → phân tích lịch sử – cụ thể.",
+   "Sai: không khớp với luận điểm “Tôn trọng quan điểm lịch sử - cụ thể”."
+  ],
+  "k": "Mâu thuẫn đa dạng → phân tích lịch sử – cụ thể.",
+  "law": "Ý nghĩa phương pháp luận của quy luật mâu thuẫn",
+  "ref": [
+   [
+    "GT",
+    113
+   ]
+  ]
+ },
+ {
+  "id": "B67",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Toàn bộ hoạt động vật chất có mục đích, mang tính lịch sử - xã hội của con người nhằm cải biến tự nhiên và xã hội là phạm trù:",
+  "o": [
+   "Thực tế",
+   "Thực tiễn",
+   "Thực nghiệm",
+   "Thực dụng"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 48)",
+  "e": "Đây là định nghĩa phạm trù thực tiễn của triết học Mác – Lênin.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thực tiễn”.",
+   "Đúng. Thực tiễn: hoạt động vật chất, có mục đích, lịch sử – xã hội, cải biến tự nhiên và xã hội.",
+   "Sai: không khớp với luận điểm “Thực tiễn”.",
+   "Sai: không khớp với luận điểm “Thực tiễn”."
+  ],
+  "k": "Thực tiễn: hoạt động vật chất, có mục đích, lịch sử – xã hội, cải biến tự nhiên và xã hội.",
+  "law": "Phạm trù thực tiễn",
+  "ref": [
+   [
+    "GT",
+    120
+   ],
+   [
+    "SL2",
+    100
+   ]
+  ]
+ },
+ {
+  "id": "B68",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong lý luận nhận thức, chủ nghĩa duy tâm thường:",
+  "o": [
+   "Xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức",
+   "Xem xét toàn diện, gắn quá trình nhận thức của con người với hoạt động thực tiễn trong điều kiện lịch sử - cụ thể",
+   "Xem xét phiến diện, gắn quá trình nhận thức của con người với hoạt động thực tiễn",
+   "Xem xét toàn diện, gắn quá trình nhận thức của con người từ trực quan sinh động đến tư duy trừu tượng rồi đến thực tiễn"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 49)",
+  "e": "Giáo trình (tr.20): nguồn gốc nhận thức của chủ nghĩa duy tâm là xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức.",
+  "w": [
+   "Đúng. Duy tâm: tuyệt đối hóa một mặt của nhận thức.",
+   "Sai: không khớp với luận điểm “Xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức”.",
+   "Sai: không khớp với luận điểm “Xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức”.",
+   "Sai: không khớp với luận điểm “Xem xét phiến diện, tuyệt đối hóa, thần thánh hóa một mặt, một đặc tính nào đó của quá trình nhận thức”."
+  ],
+  "k": "Duy tâm: tuyệt đối hóa một mặt của nhận thức.",
+  "law": "Nguồn gốc nhận thức của chủ nghĩa duy tâm",
+  "ref": [
+   [
+    "GT",
+    20
+   ],
+   [
+    "GT",
+    117
+   ]
+  ]
+ },
+ {
+  "id": "B69",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Giai đoạn nhận thức lý tính còn được gọi là:",
+  "o": [
+   "Nhận thức cảm quan",
+   "Trực quan sinh động",
+   "Tư duy trừu tượng",
+   "Nhận thức tiên thiên, tiên nghiệm"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 50)",
+  "e": "Nhận thức lý tính = tư duy trừu tượng; nhận thức cảm tính = trực quan sinh động.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tư duy trừu tượng”.",
+   "Sai: không khớp với luận điểm “Tư duy trừu tượng”.",
+   "Đúng. Lý tính = tư duy trừu tượng.",
+   "Sai: không khớp với luận điểm “Tư duy trừu tượng”."
+  ],
+  "k": "Lý tính = tư duy trừu tượng.",
+  "law": "Các giai đoạn nhận thức",
+  "ref": [
+   [
+    "GT",
+    125
+   ],
+   [
+    "SL2",
+    108
+   ]
+  ]
+ },
+ {
+  "id": "B70",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Những tri thức phù hợp với thực tại khách quan và được thực tiễn kiểm nghiệm là:",
+  "o": [
+   "Bản chất",
+   "Quy luật",
+   "Chân lý",
+   "Nguyên lý"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 51)",
+  "e": "Chân lý là tri thức phù hợp với hiện thực khách quan và được thực tiễn kiểm nghiệm.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chân lý”.",
+   "Sai: không khớp với luận điểm “Chân lý”.",
+   "Đúng. Chân lý = tri thức phù hợp hiện thực, được thực tiễn kiểm nghiệm.",
+   "Sai: không khớp với luận điểm “Chân lý”."
+  ],
+  "k": "Chân lý = tri thức phù hợp hiện thực, được thực tiễn kiểm nghiệm.",
+  "law": "Chân lý",
+  "ref": [
+   [
+    "GT",
+    127
+   ],
+   [
+    "SL2",
+    110
+   ]
+  ]
+ },
+ {
+  "id": "B71",
+  "ch": 2,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo triết học Mác – Lênin, chọn cụm từ đúng, điền vào chỗ trống: “Phép siêu hình đẩy lùi được …………… nhưng chính nó lại bị phép biện chứng hiện đại phủ định”",
+  "o": [
+   "Phép biện chứng cận đại",
+   "Phép biện chứng duy tâm",
+   "Phép biện chứng duy vật",
+   "Phép biện chứng cổ đại"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 52)",
+  "e": "Thời cận đại (XV–XVIII), phương pháp siêu hình thống trị, đẩy lùi phép biện chứng chất phác thời cổ đại; sau đó phép biện chứng (duy tâm cổ điển Đức, rồi duy vật) phủ định lại phương pháp siêu hình.",
+  "w": [
+   "Sai: không khớp với luận điểm “Phép biện chứng cổ đại”.",
+   "Sai: không khớp với luận điểm “Phép biện chứng cổ đại”.",
+   "Sai: không khớp với luận điểm “Phép biện chứng cổ đại”.",
+   "Đúng. Biện chứng cổ đại → siêu hình (cận đại) → biện chứng hiện đại."
+  ],
+  "k": "Biện chứng cổ đại → siêu hình (cận đại) → biện chứng hiện đại.",
+  "law": "Các hình thức của phép biện chứng",
+  "ref": [
+   [
+    "GT",
+    23
+   ],
+   [
+    "SL1",
+    25
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.23 trình bày các hình thức phép biện chứng nhưng không có câu nguyên văn này."
+ },
+ {
+  "id": "B72",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ai là người đã khẳng định: “Ý chí là một trong những yếu tố tạo nên sự nghiệp cách mạng của hàng triệu người trong cuộc đấu tranh giai cấp quyết liệt nhằm giải phóng mình, giải phóng nhân loại”",
+  "o": [
+   "Mác",
+   "Heghen",
+   "Lênin",
+   "Stalin"
+  ],
+  "a": 2,
+  "st": "r",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 54)",
+  "e": "Ý chí là một yếu tố của kết cấu ý thức (giáo trình tr.76). Luận điểm về vai trò của ý chí trong sự nghiệp cách mạng của hàng triệu người thường được dẫn là của V.I. Lênin.",
+  "w": [
+   "Sai: không khớp với luận điểm “Lênin”.",
+   "Sai: không khớp với luận điểm “Lênin”.",
+   "Đúng. Ý chí – yếu tố của ý thức, có vai trò lớn trong hoạt động cách mạng.",
+   "Sai: không khớp với luận điểm “Lênin”."
+  ],
+  "k": "Ý chí – yếu tố của ý thức, có vai trò lớn trong hoạt động cách mạng.",
+  "law": "Kết cấu của ý thức – ý chí",
+  "ref": [
+   [
+    "GT",
+    76
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Câu trích dẫn không có trong giáo trình 2021; đáp án C (Lênin) theo cách dẫn phổ biến – nên kiểm tra lại với giảng viên."
+ },
+ {
+  "id": "B73",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ: “Thất bại là mẹ thành công” là biểu hiện của:",
+  "o": [
+   "Tính kế thừa của phủ định biện chứng",
+   "Tính khách quan của phủ định biện chứng",
+   "Tính lặp lại của phủ định biện chứng",
+   "Tính cụ thể của phủ định biện chứng"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 55)",
+  "e": "Thành công kế thừa bài học, kinh nghiệm từ thất bại – thể hiện tính kế thừa của phủ định biện chứng.",
+  "w": [
+   "Đúng. Thất bại → bài học → thành công: tính kế thừa.",
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”.",
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”.",
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”."
+  ],
+  "k": "Thất bại → bài học → thành công: tính kế thừa.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    116
+   ],
+   [
+    "SL2",
+    85
+   ]
+  ]
+ },
+ {
+  "id": "B74",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ: “Trăm hay không bằng tay quen” là biểu hiện của:",
+  "o": [
+   "Kinh nghiệm chủ nghĩa",
+   "Bệnh giáo điều, máy móc",
+   "Chủ nghĩa kinh nghiệm phê phán",
+   "Chủ nghĩa thực dụng"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 56)",
+  "e": "Đề cao kinh nghiệm, coi nhẹ lý luận (“trăm hay” – hiểu biết lý thuyết) là biểu hiện kinh nghiệm chủ nghĩa; ngược lại tuyệt đối hóa lý luận là giáo điều.",
+  "w": [
+   "Đúng. Coi nhẹ lý luận → kinh nghiệm chủ nghĩa.",
+   "Sai: không khớp với luận điểm “Kinh nghiệm chủ nghĩa”.",
+   "Sai: không khớp với luận điểm “Kinh nghiệm chủ nghĩa”.",
+   "Sai: không khớp với luận điểm “Kinh nghiệm chủ nghĩa”."
+  ],
+  "k": "Coi nhẹ lý luận → kinh nghiệm chủ nghĩa.",
+  "law": "Thống nhất lý luận – thực tiễn",
+  "ref": [
+   [
+    "GT",
+    124
+   ],
+   [
+    "SL2",
+    104
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide: giáo trình 2021 không dùng thuật ngữ “kinh nghiệm chủ nghĩa”; slide Chương 2 (slide 104) nói về quán triệt quan điểm thực tiễn, khắc phục bệnh giáo điều."
+ },
+ {
+  "id": "B75",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ: “Nhập gia tùy tục” là biểu hiện của:",
+  "o": [
+   "Quan điểm phát triển",
+   "Quan điểm toàn diện",
+   "Quan điểm lịch sử - cụ thể",
+   "Quan điểm thực tiễn"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 57)",
+  "e": "Ứng xử phù hợp với hoàn cảnh, điều kiện cụ thể của từng nơi là quan điểm lịch sử – cụ thể.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan điểm lịch sử - cụ thể”.",
+   "Sai: không khớp với luận điểm “Quan điểm lịch sử - cụ thể”.",
+   "Đúng. Nhập gia tùy tục → lịch sử – cụ thể.",
+   "Sai: không khớp với luận điểm “Quan điểm lịch sử - cụ thể”."
+  ],
+  "k": "Nhập gia tùy tục → lịch sử – cụ thể.",
+  "law": "Quan điểm lịch sử – cụ thể",
+  "ref": [
+   [
+    "GT",
+    16
+   ],
+   [
+    "GT",
+    90
+   ]
+  ],
+  "nt": "Giáo trình 2021 gộp yêu cầu xem xét “trong không gian, thời gian nhất định” vào quan điểm toàn diện (tr.90); tr.16 nêu quan điểm “toàn diện, lịch sử, cụ thể và phát triển”."
+ },
+ {
+  "id": "B76",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ: “Còn da lông mọc, còn chồi nảy cây” là biểu hiện của:",
+  "o": [
+   "Quan điểm lịch sử - cụ thể",
+   "Quan điểm toàn diện",
+   "Quan điểm thực tiễn",
+   "Quan điểm phát triển"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 58)",
+  "e": "Câu tục ngữ thể hiện niềm tin vào khả năng phục hồi, phát triển của sự vật khi còn điều kiện – quan điểm phát triển.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan điểm phát triển”.",
+   "Sai: không khớp với luận điểm “Quan điểm phát triển”.",
+   "Sai: không khớp với luận điểm “Quan điểm phát triển”.",
+   "Đúng. Còn da lông mọc → quan điểm phát triển."
+  ],
+  "k": "Còn da lông mọc → quan điểm phát triển.",
+  "law": "Quan điểm phát triển",
+  "ref": [
+   [
+    "GT",
+    93
+   ],
+   [
+    "SL2",
+    55
+   ]
+  ]
+ },
+ {
+  "id": "B77",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 1,
+  "q": "V.I. Lênin đã khái quát con đường biện chứng của sự nhận thức chân lý khách quan như sau: Từ ……(1)……… đến ………(2)…….., và từ tư duy trừu tượng đến thực tiễn. Điền những cụm từ còn thiếu vào chỗ trống",
+  "o": [
+   "1 - trực quan sinh động, 2 - tư duy trừu tượng",
+   "1 - tư duy trừu tượng, 2 - trực quan sinh động",
+   "1 - lý luận, 2 - thực tiễn",
+   "1 - nhận thức thông thường, 2 - nhận thức khoa học"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 59)",
+  "e": "“Từ trực quan sinh động đến tư duy trừu tượng, và từ tư duy trừu tượng đến thực tiễn” (giáo trình tr.126).",
+  "w": [
+   "Đúng. Trực quan sinh động → tư duy trừu tượng → thực tiễn.",
+   "Sai: không khớp với luận điểm “1 - trực quan sinh động, 2 - tư duy trừu tượng”.",
+   "Sai: không khớp với luận điểm “1 - trực quan sinh động, 2 - tư duy trừu tượng”.",
+   "Sai: không khớp với luận điểm “1 - trực quan sinh động, 2 - tư duy trừu tượng”."
+  ],
+  "k": "Trực quan sinh động → tư duy trừu tượng → thực tiễn.",
+  "law": "Con đường biện chứng của nhận thức",
+  "ref": [
+   [
+    "GT",
+    126
+   ],
+   [
+    "SL2",
+    105
+   ]
+  ]
+ },
+ {
+  "id": "B78",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nếu tuyệt đối hóa vai trò của thực tiễn sẽ rơi vào………………",
+  "o": [
+   "Bệnh chủ quan duy ý chí, quan liêu, giáo điều",
+   "Chủ nghĩa thực dụng và kinh nghiệm chủ nghĩa",
+   "Chủ nghĩa duy tâm, bệnh giáo điều, ấu trĩ, tả khuynh",
+   "Bệnh ấu trĩ tả khuynh, quan liêu, thực dụng"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 60)",
+  "e": "Tuyệt đối hóa thực tiễn, coi nhẹ lý luận dẫn tới chủ nghĩa thực dụng và kinh nghiệm chủ nghĩa; tuyệt đối hóa lý luận dẫn tới giáo điều.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chủ nghĩa thực dụng và kinh nghiệm chủ nghĩa”.",
+   "Đúng. Tuyệt đối hóa thực tiễn → thực dụng, kinh nghiệm chủ nghĩa.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa thực dụng và kinh nghiệm chủ nghĩa”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa thực dụng và kinh nghiệm chủ nghĩa”."
+  ],
+  "k": "Tuyệt đối hóa thực tiễn → thực dụng, kinh nghiệm chủ nghĩa.",
+  "law": "Thống nhất lý luận – thực tiễn",
+  "ref": [
+   [
+    "GT",
+    124
+   ],
+   [
+    "SL2",
+    104
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide: giáo trình 2021 không nêu trực tiếp hậu quả của việc tuyệt đối hóa thực tiễn."
+ },
+ {
+  "id": "B79",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo Lênin: từ khẳng định đến phủ định, - từ sự phủ định đến “sự thống nhất” với cái bị khẳng định, không có cái đó, phép biện chứng trở thành một sự phủ định sạch trơn, một trò chơi hay là …",
+  "o": [
+   "chủ nghĩa kinh nghiệm",
+   "chủ nghĩa hoài nghi",
+   "chủ nghĩa biện chứng",
+   "chủ nghĩa siêu hình"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 61)",
+  "e": "Lênin nhấn mạnh tính kế thừa của phủ định biện chứng: thiếu “sự thống nhất” với cái bị khẳng định, phép biện chứng biến thành phủ định sạch trơn, trò chơi hay chủ nghĩa hoài nghi.",
+  "w": [
+   "Sai: không khớp với luận điểm “chủ nghĩa hoài nghi”.",
+   "Đúng. Phủ định biện chứng có kế thừa, không phải phủ định sạch trơn.",
+   "Sai: không khớp với luận điểm “chủ nghĩa hoài nghi”.",
+   "Sai: không khớp với luận điểm “chủ nghĩa hoài nghi”."
+  ],
+  "k": "Phủ định biện chứng có kế thừa, không phải phủ định sạch trơn.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    116
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.116 nói phủ định biện chứng không phải phủ định sạch trơn nhưng không trích câu này của Lênin."
+ },
+ {
+  "id": "B80",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ nào dưới đây thể hiện thực tiễn là động lực của nhận thức?",
+  "o": [
+   "Con vua thì lại làm vua",
+   "Con hơn cha là nhà có phúc",
+   "Kiến tha lâu cũng đầy tổ",
+   "Cái khó ló cái khôn"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 62)",
+  "e": "Yêu cầu, khó khăn của thực tiễn thúc đẩy con người nhận thức, sáng tạo → “Cái khó ló cái khôn”. “Kiến tha lâu…” là lượng – chất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Cái khó ló cái khôn”.",
+   "Sai: không khớp với luận điểm “Cái khó ló cái khôn”.",
+   "Sai: không khớp với luận điểm “Cái khó ló cái khôn”.",
+   "Đúng. Cái khó ló cái khôn → thực tiễn là động lực của nhận thức."
+  ],
+  "k": "Cái khó ló cái khôn → thực tiễn là động lực của nhận thức.",
+  "law": "Vai trò của thực tiễn",
+  "ref": [
+   [
+    "GT",
+    122
+   ],
+   [
+    "SL2",
+    102
+   ]
+  ]
  }
 ]

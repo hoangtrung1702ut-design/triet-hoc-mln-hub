@@ -109,13 +109,11 @@
   "id": "L06",
   "ch": 3,
   "tp": "Giai cấp và đấu tranh giai cấp",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 1,
-  "q": "Chủ nghĩa duy vật lịch sử khẳng định: nguyên nhân trực tiếp dẫn đến sự ra đời giai cấp là do:",
+  "q": "Nguyên nhân trực tiếp của sự ra đời giai cấp trong xã hội là:",
   "st": "v",
-  "srcAns": "C. Xuất hiện chế độ sở hữu tư nhân về tư liệu sản xuất (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: C. Xuất hiện chế độ sở hữu tư nhân về tư liệu sản xuất\n\nĐối chiếu giáo trình: Giáo trình (tr.152): “Nguyên nhân trực tiếp đưa tới sự ra đời của giai cấp là xã hội xuất hiện chế độ tư hữu về tư liệu sản xuất.” Nguyên nhân sâu xa là sự phát triển của lực lượng sản xuất làm xuất hiện “của dư”.",
+  "srcAns": "C. Xuất hiện chế độ sở hữu tư nhân về tư liệu sản xuất (P03); Tài liệu học tập ĐHBK – câu 87: D (sách không kèm đáp án, xác định theo giáo trình)",
   "e": "Phân biệt hai tầng nguyên nhân: sâu xa – lực lượng sản xuất phát triển, năng suất tăng, có của dư; trực tiếp – chế độ tư hữu về tư liệu sản xuất xuất hiện, chia xã hội thành người có và người không có tư liệu sản xuất.",
   "k": "Giai cấp: nguyên nhân sâu xa – LLSX phát triển, có của dư; nguyên nhân trực tiếp – chế độ tư hữu về tư liệu sản xuất.",
   "law": "Nguồn gốc giai cấp",
@@ -124,7 +122,21 @@
     "GT",
     152
    ]
-  ]
+  ],
+  "o": [
+   "Do sự phân hoá giữa giàu và nghèo trong xã hội",
+   "Do sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” tương đối",
+   "Do sự chênh lệch về khả năng giữa các tập đoàn người",
+   "Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất"
+  ],
+  "a": 3,
+  "w": [
+   "Sai: không khớp với luận điểm “Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất”.",
+   "Sai: không khớp với luận điểm “Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất”.",
+   "Sai: không khớp với luận điểm “Do sự xuất hiện chế độ tư hữu về tư liệu sản xuất”.",
+   "Đúng. Trực tiếp: tư hữu · Sâu xa: LLSX phát triển, có của dư."
+  ],
+  "nt": "Phương án A–D lấy từ 100 câu cuối Tài liệu học tập ĐHBK; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03."
  },
  {
   "id": "L07",
@@ -186,13 +198,11 @@
   "id": "L09",
   "ch": 3,
   "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 2,
-  "q": "Chủ nghĩa duy vật lịch sử khẳng định: tiêu chí quan trọng nhất để đánh giá trình độ phát triển của xã hội là:",
+  "q": "Chỉ tiêu quan trọng nhất đánh giá trình độ phát triển của nền sản xuất xã hội là:",
   "st": "v",
-  "srcAns": "C. Năng suất lao động xã hội (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: C. Năng suất lao động xã hội\n\nĐối chiếu giáo trình: Giáo trình không có câu nguyên văn. Tr.42: Lênin chỉ rõ năng suất lao động “là cái quan trọng nhất, chủ yếu nhất” bảo đảm thắng lợi của chế độ xã hội mới; tr.134: trình độ công cụ lao động quyết định năng suất lao động xã hội.",
+  "srcAns": "C. Năng suất lao động xã hội (P03); Tài liệu học tập ĐHBK – câu 70: B (sách không kèm đáp án, xác định theo giáo trình)",
   "e": "Năng suất lao động xã hội phản ánh trực tiếp trình độ phát triển của lực lượng sản xuất (người lao động, công cụ, khoa học – công nghệ), nên được xem là tiêu chí quan trọng nhất đánh giá trình độ phát triển của một xã hội.",
   "k": "Năng suất lao động xã hội – thước đo tổng hợp trình độ lực lượng sản xuất, tiêu chí quan trọng nhất đánh giá trình độ phát triển xã hội.",
   "law": "Năng suất lao động",
@@ -206,19 +216,30 @@
     134
    ]
   ],
-  "nt": "Giáo trình 2021 không có câu nguyên văn; đáp án P03 phù hợp ý tr.42 và tr.134."
+  "nt": "Giáo trình 2021 không có câu nguyên văn; đáp án P03 phù hợp ý tr.42 và tr.134. Phương án A–D lấy từ 100 câu cuối Tài liệu học tập ĐHBK; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03.",
+  "o": [
+   "Quy mô tổng sản phẩm quốc nội",
+   "Năng suất lao động xã hội",
+   "Thu nhập bình quân đầu người",
+   "Chỉ số phát triển con người"
+  ],
+  "a": 1,
+  "w": [
+   "Sai: không khớp với luận điểm “Năng suất lao động xã hội”.",
+   "Đúng. Năng suất lao động xã hội – chỉ tiêu quan trọng nhất.",
+   "Sai: không khớp với luận điểm “Năng suất lao động xã hội”.",
+   "Sai: không khớp với luận điểm “Năng suất lao động xã hội”."
+  ]
  },
  {
   "id": "L10",
   "ch": 3,
   "tp": "Con người và vai trò của quần chúng nhân dân",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 1,
-  "q": "Triết học Mác – Lênin khẳng định: Trong bất kỳ xã hội nào, lực lượng đóng vai trò quyết định đối với sự phát triển của lịch sử xã hội là:",
+  "q": "Đối tượng nào sau đây là chủ thể sáng tạo chân chính ra lịch sử, lực lượng quyết định sự phát triển của lịch sử theo quan điểm của chủ nghĩa duy vật lịch sử?",
   "st": "v",
-  "srcAns": "D. Quần chúng nhân dân (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: D. Quần chúng nhân dân\n\nĐối chiếu giáo trình: Giáo trình (tr.212): “Quần chúng nhân dân là chủ thể sáng tạo chân chính, là động lực phát triển của lịch sử.”",
+  "srcAns": "D. Quần chúng nhân dân (P03); Tài liệu học tập ĐHBK – câu 100: A (sách không kèm đáp án, xác định theo giáo trình)",
   "e": "Quần chúng nhân dân là lực lượng sản xuất cơ bản, trực tiếp sáng tạo của cải vật chất và giá trị tinh thần, là lực lượng cơ bản của mọi cuộc cách mạng; vì vậy họ quyết định sự phát triển của lịch sử. Lãnh tụ có vai trò quan trọng nhưng không quyết định.",
   "k": "Quần chúng nhân dân là chủ thể sáng tạo chân chính, quyết định sự phát triển của lịch sử.",
   "law": "Vai trò của quần chúng nhân dân",
@@ -227,7 +248,21 @@
     "GT",
     212
    ]
-  ]
+  ],
+  "o": [
+   "Quần chúng nhân dân",
+   "Vĩ nhân",
+   "Lãnh tụ ưu tú",
+   "Cá nhân kiệt xuất"
+  ],
+  "a": 0,
+  "w": [
+   "Đúng. Quần chúng nhân dân – chủ thể sáng tạo chân chính của lịch sử.",
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân”.",
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân”.",
+   "Sai: không khớp với luận điểm “Quần chúng nhân dân”."
+  ],
+  "nt": "Phương án A–D lấy từ 100 câu cuối Tài liệu học tập ĐHBK; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03."
  },
  {
   "id": "L11",
@@ -1262,5 +1297,1178 @@
   ],
   "lo": 1,
   "nt": "Kiến thức bổ sung, không có trong slide; giáo trình (tr.133) chỉ nêu công cụ lao động ngày nay được tin học hóa, tự động hóa. Trình tự thủ công → cơ giới hóa → điện khí hóa → tự động hóa là trình tự lịch sử các cuộc cách mạng công nghiệp."
+ },
+ {
+  "id": "L46",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Nhận định “Nhân tố kinh tế là nhân tố quyết định duy nhất trong lịch sử” là thể hiện lập trường triết học của:",
+  "o": [
+   "Chủ nghĩa duy vật biện chứng",
+   "Chủ nghĩa duy vật tầm thường",
+   "Chủ nghĩa duy tâm khách quan",
+   "Chủ nghĩa duy vật siêu hình"
+  ],
+  "a": 1,
+  "st": "r",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 53)",
+  "e": "Giáo trình (tr.131) trích Ăngghen: nếu ai đó xuyên tạc luận điểm duy vật lịch sử thành “nhân tố kinh tế là nhân tố quyết định duy nhất” thì biến nó thành câu trống rỗng, vô nghĩa. Đây là quan điểm duy vật tầm thường (duy vật kinh tế), không phải duy vật biện chứng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật tầm thường”.",
+   "Đúng. Duy vật lịch sử: kinh tế quyết định “xét đến cùng”, không phải “duy nhất”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật tầm thường”.",
+   "Sai: không khớp với luận điểm “Chủ nghĩa duy vật tầm thường”."
+  ],
+  "k": "Duy vật lịch sử: kinh tế quyết định “xét đến cùng”, không phải “duy nhất”.",
+  "law": "Vai trò của sản xuất vật chất",
+  "ref": [
+   [
+    "GT",
+    131
+   ]
+  ],
+  "nt": "Sách không có đáp án; giáo trình chỉ nói đây là sự xuyên tạc, không gọi tên trường phái. Đáp án B chọn theo lập luận."
+ },
+ {
+  "id": "L47",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Giữ vai trò quyết định trong tồn tại xã hội là:",
+  "o": [
+   "Phương thức sản xuất",
+   "Môi trường tự nhiên",
+   "Điều kiện dân số",
+   "Lực lượng sản xuất"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 63)",
+  "e": "Giáo trình (tr.188): trong các yếu tố của tồn tại xã hội, phương thức sản xuất vật chất là yếu tố cơ bản nhất, quyết định.",
+  "w": [
+   "Đúng. Phương thức sản xuất – yếu tố quyết định của tồn tại xã hội.",
+   "Sai: không khớp với luận điểm “Phương thức sản xuất”.",
+   "Sai: không khớp với luận điểm “Phương thức sản xuất”.",
+   "Sai: không khớp với luận điểm “Phương thức sản xuất”."
+  ],
+  "k": "Phương thức sản xuất – yếu tố quyết định của tồn tại xã hội.",
+  "law": "Các yếu tố của tồn tại xã hội",
+  "ref": [
+   [
+    "GT",
+    188
+   ]
+  ]
+ },
+ {
+  "id": "L48",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Tư liệu sản xuất bao gồm:",
+  "o": [
+   "Công cụ lao động và tư liệu lao động",
+   "Con người và công cụ lao động",
+   "Con người lao động, công cụ lao động và đối tượng lao động",
+   "Đối tượng lao động và tư liệu lao động"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 64)",
+  "e": "Giáo trình (tr.133): tư liệu sản xuất gồm đối tượng lao động và tư liệu lao động (tư liệu lao động gồm công cụ và phương tiện lao động).",
+  "w": [
+   "Sai: không khớp với luận điểm “Đối tượng lao động và tư liệu lao động”.",
+   "Sai: không khớp với luận điểm “Đối tượng lao động và tư liệu lao động”.",
+   "Sai: không khớp với luận điểm “Đối tượng lao động và tư liệu lao động”.",
+   "Đúng. Tư liệu sản xuất = đối tượng lao động + tư liệu lao động."
+  ],
+  "k": "Tư liệu sản xuất = đối tượng lao động + tư liệu lao động.",
+  "law": "Lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "L49",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Yếu tố phản ánh rõ nhất trình độ phát triển của lực lượng sản xuất là:",
+  "o": [
+   "Tư liệu lao động",
+   "Người lao động",
+   "Phương tiện lao động",
+   "Công cụ lao động"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 65)",
+  "e": "Công cụ lao động là yếu tố động nhất, cách mạng nhất, là “thước đo trình độ tác động, cải biến tự nhiên của con người” (giáo trình tr.133).",
+  "w": [
+   "Sai: không khớp với luận điểm “Công cụ lao động”.",
+   "Sai: không khớp với luận điểm “Công cụ lao động”.",
+   "Sai: không khớp với luận điểm “Công cụ lao động”.",
+   "Đúng. Công cụ lao động – thước đo trình độ LLSX."
+  ],
+  "k": "Công cụ lao động – thước đo trình độ LLSX.",
+  "law": "Lực lượng sản xuất – công cụ lao động",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ]
+ },
+ {
+  "id": "L50",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Giữ vai trò quyết định trong quan hệ sản xuất là:",
+  "o": [
+   "Quan hệ tổ chức, quản lý quá trình sản xuất",
+   "Quan hệ sở hữu tư liệu sản xuất",
+   "Quan hệ phân phối sản phẩm",
+   "Quan hệ sở hữu tư nhân về tư liệu sản xuất"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 66)",
+  "e": "Quan hệ sở hữu về tư liệu sản xuất là quan hệ xuất phát, cơ bản, quyết định các quan hệ khác. D sai vì không chỉ sở hữu tư nhân.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất”.",
+   "Đúng. Sở hữu – quyết định trong QHSX.",
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất”.",
+   "Sai: không khớp với luận điểm “Quan hệ sở hữu tư liệu sản xuất”."
+  ],
+  "k": "Sở hữu – quyết định trong QHSX.",
+  "law": "Quan hệ sản xuất",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "L51",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong quan hệ sản xuất, quan hệ sở hữu về tư liệu sản xuất đóng vai trò:",
+  "o": [
+   "Quyết định các quan hệ còn lại",
+   "Là động lực của sản xuất",
+   "Là phương thức kết hợp các yếu tố sản xuất",
+   "Là tiền đề để nâng cao năng suất lao động"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 67)",
+  "e": "Quan hệ sở hữu quyết định quan hệ tổ chức quản lý và quan hệ phân phối.",
+  "w": [
+   "Đúng. Sở hữu quyết định các quan hệ còn lại.",
+   "Sai: không khớp với luận điểm “Quyết định các quan hệ còn lại”.",
+   "Sai: không khớp với luận điểm “Quyết định các quan hệ còn lại”.",
+   "Sai: không khớp với luận điểm “Quyết định các quan hệ còn lại”."
+  ],
+  "k": "Sở hữu quyết định các quan hệ còn lại.",
+  "law": "Quan hệ sản xuất",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "L52",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong quan hệ sản xuất, quan hệ phân phối đóng vai trò:",
+  "o": [
+   "Là phương thức kết hợp các yếu tố sản xuất",
+   "Quyết định các quan hệ còn lại",
+   "Là động lực của sản xuất",
+   "Quy định mục đích của nền sản xuất"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 68)",
+  "e": "Quan hệ phân phối kích thích trực tiếp lợi ích con người, là “chất xúc tác” kinh tế thúc đẩy tốc độ, nhịp điệu sản xuất – tức là động lực của sản xuất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Là động lực của sản xuất”.",
+   "Sai: không khớp với luận điểm “Là động lực của sản xuất”.",
+   "Đúng. Phân phối – động lực, “chất xúc tác” kinh tế.",
+   "Sai: không khớp với luận điểm “Là động lực của sản xuất”."
+  ],
+  "k": "Phân phối – động lực, “chất xúc tác” kinh tế.",
+  "law": "Quan hệ sản xuất – quan hệ phân phối",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "L53",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Tiêu chuẩn khách quan để phân biệt các chế độ xã hội trong lịch sử:",
+  "o": [
+   "Kiến trúc thượng tầng",
+   "Cơ sở hạ tầng",
+   "Quan hệ sản xuất",
+   "Lực lượng sản xuất"
+  ],
+  "a": 2,
+  "st": "r",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 69)",
+  "e": "Giáo trình (tr.143): quan hệ sản xuất là “tiêu chuẩn quan trọng nhất để phân biệt bản chất các chế độ xã hội khác nhau”; còn lực lượng sản xuất là “tiêu chuẩn khách quan để phân biệt các thời đại kinh tế”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất”.",
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất”.",
+   "Đúng. QHSX – phân biệt chế độ xã hội · LLSX – phân biệt thời đại kinh tế.",
+   "Sai: không khớp với luận điểm “Quan hệ sản xuất”."
+  ],
+  "k": "QHSX – phân biệt chế độ xã hội · LLSX – phân biệt thời đại kinh tế.",
+  "law": "Hình thái kinh tế – xã hội",
+  "ref": [
+   [
+    "GT",
+    143
+   ]
+  ],
+  "nt": "Sách không có đáp án. Đề dùng chữ “tiêu chuẩn khách quan” (giáo trình gắn với LLSX – thời đại kinh tế) nhưng hỏi “chế độ xã hội” (giáo trình gắn với QHSX). Chọn C theo đối tượng được hỏi; nên hỏi lại giảng viên."
+ },
+ {
+  "id": "L54",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Sự biến đổi và phát triển của sản xuất vật chất bắt đầu từ sự biến đổi và phát triển của:",
+  "o": [
+   "Cách thức sản xuất",
+   "Lực lượng sản xuất",
+   "Kỹ thuật sản xuất",
+   "Khoa học công nghệ"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 71)",
+  "e": "Lực lượng sản xuất là yếu tố động, thường xuyên biến đổi, quyết định sự biến đổi của quan hệ sản xuất và của phương thức sản xuất.",
+  "w": [
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”.",
+   "Đúng. Sản xuất biến đổi bắt đầu từ LLSX.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất”."
+  ],
+  "k": "Sản xuất biến đổi bắt đầu từ LLSX.",
+  "law": "Quy luật QHSX phù hợp với trình độ LLSX",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "L55",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Giữ vai trò quyết định đối với sự vận động và phát triển của xã hội là:",
+  "o": [
+   "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+   "Quy luật tồn tại xã hội quyết định ý thức xã hội",
+   "Quy luật sơ sở hạ tầng quyết định kiến trúc thượng tầng",
+   "Quy luật đấu tranh giai cấp trong xã hội có giai cấp đối kháng"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 72)",
+  "e": "Giáo trình (tr.135): đây là quy luật cơ bản nhất của sự vận động và phát triển xã hội.",
+  "w": [
+   "Đúng. Quy luật cơ bản nhất của xã hội: QHSX phù hợp trình độ LLSX.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”."
+  ],
+  "k": "Quy luật cơ bản nhất của xã hội: QHSX phù hợp trình độ LLSX.",
+  "law": "Quy luật QHSX phù hợp với trình độ LLSX",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ]
+ },
+ {
+  "id": "L56",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Dựa vào quy luật nào, Đảng cộng sản Việt Nam đề ra chủ trương phát triển kinh tế nhiều thành phần?",
+  "o": [
+   "Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+   "Quy luật biện chứng giữa tồn tại xã hội và ý thức xã hội",
+   "Quy luật biện chứng giữa vai trò của quần chúng nhân dân và vĩ nhân",
+   "Quy luật quan hệ biện chứng giữa giai cấp, dân tộc và nhân loại"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 73)",
+  "e": "Lực lượng sản xuất ở Việt Nam có nhiều trình độ khác nhau nên cần nhiều hình thức sở hữu, nhiều thành phần kinh tế cho phù hợp – vận dụng quy luật QHSX phù hợp với trình độ LLSX.",
+  "w": [
+   "Đúng. Kinh tế nhiều thành phần ← quy luật QHSX phù hợp trình độ LLSX.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”.",
+   "Sai: không khớp với luận điểm “Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”."
+  ],
+  "k": "Kinh tế nhiều thành phần ← quy luật QHSX phù hợp trình độ LLSX.",
+  "law": "Vận dụng quy luật LLSX – QHSX ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    142
+   ]
+  ]
+ },
+ {
+  "id": "L57",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "C Mác nhận định: “Tôi coi sự phát triển của những hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên”, có nghĩa là chúng phát triển:",
+  "o": [
+   "Tuân theo quy luật của “Ý niệm tuyệt đối”",
+   "Tuân theo quy luật phát triển của giới tự nhiên",
+   "Tuân theo quy luật chủ quan của con người",
+   "Tuân theo quy luật khách quan của xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 74)",
+  "e": "“Lịch sử – tự nhiên” nghĩa là xã hội phát triển theo các quy luật khách quan (của chính xã hội), không phụ thuộc ý muốn chủ quan; không phải theo quy luật của giới tự nhiên.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tuân theo quy luật khách quan của xã hội”.",
+   "Sai: không khớp với luận điểm “Tuân theo quy luật khách quan của xã hội”.",
+   "Sai: không khớp với luận điểm “Tuân theo quy luật khách quan của xã hội”.",
+   "Đúng. Lịch sử – tự nhiên = theo quy luật khách quan của xã hội."
+  ],
+  "k": "Lịch sử – tự nhiên = theo quy luật khách quan của xã hội.",
+  "law": "Tiến trình lịch sử – tự nhiên",
+  "ref": [
+   [
+    "GT",
+    144
+   ]
+  ]
+ },
+ {
+  "id": "L58",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo chủ nghĩa duy vật lịch sử, mâu thuẫn giữa giai cấp vô sản và giai cấp tư sản là biểu hiện của mâu thuẫn chủ yếu giữa:",
+  "o": [
+   "Lợi ích cá nhân và lợi ích xã hội",
+   "Chủ nghĩa Mác - Lênin và hệ tư tưởng phong kiến",
+   "Lực lượng sản xuất và quan hệ sản xuất",
+   "Người theo tôn giáo và người vô thần"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 75)",
+  "e": "Mâu thuẫn giai cấp là biểu hiện về mặt xã hội của mâu thuẫn giữa lực lượng sản xuất phát triển và quan hệ sản xuất lỗi thời (giáo trình tr.156).",
+  "w": [
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất và quan hệ sản xuất”.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất và quan hệ sản xuất”.",
+   "Đúng. Mâu thuẫn vô sản – tư sản = biểu hiện mâu thuẫn LLSX – QHSX.",
+   "Sai: không khớp với luận điểm “Lực lượng sản xuất và quan hệ sản xuất”."
+  ],
+  "k": "Mâu thuẫn vô sản – tư sản = biểu hiện mâu thuẫn LLSX – QHSX.",
+  "law": "Đấu tranh giai cấp",
+  "ref": [
+   [
+    "GT",
+    156
+   ]
+  ]
+ },
+ {
+  "id": "L59",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Cơ sở hạ tầng của xã hội là:",
+  "o": [
+   "Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội",
+   "Đường xá, cầu tàu, bến cảng, bưu điện,…",
+   "Toàn bộ cơ sở vật chất – kỹ thuật của xã hội",
+   "Đời sống vật chất và đời sống tinh thần của xã hội"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 76)",
+  "e": "Cơ sở hạ tầng là toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội. B, C là “hạ tầng kỹ thuật” theo nghĩa thông thường – bẫy thường gặp.",
+  "w": [
+   "Đúng. Cơ sở hạ tầng = toàn bộ QHSX (không phải đường xá, cầu cống).",
+   "Sai: không khớp với luận điểm “Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội”.",
+   "Sai: không khớp với luận điểm “Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội”.",
+   "Sai: không khớp với luận điểm “Toàn bộ các quan hệ sản xuất hợp thành cơ cấu kinh tế của xã hội”."
+  ],
+  "k": "Cơ sở hạ tầng = toàn bộ QHSX (không phải đường xá, cầu cống).",
+  "law": "Khái niệm cơ sở hạ tầng",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ]
+ },
+ {
+  "id": "L60",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chọn câu đúng nhất, theo quan điểm của chủ nghĩa duy vật biện chứng, kiến trúc thượng tầng của một xã hội là:",
+  "o": [
+   "Hệ thống các hình thái ý thức xã hội và các thiết chế chính trị - xã hội tương ứng của chúng",
+   "Toàn bộ các quan hệ giai cấp, dân tộc và nhân loại",
+   "Toàn bộ các cơ quan, tổ chức và các đoàn thể chính trị - xã hội hợp pháp",
+   "Toàn bộ các hình thái ý thức xã hội"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 77)",
+  "e": "Kiến trúc thượng tầng là toàn bộ những quan điểm, tư tưởng xã hội với những thiết chế xã hội tương ứng, được hình thành trên cơ sở hạ tầng nhất định. C, D chỉ nêu một phần.",
+  "w": [
+   "Đúng. KTTT = hình thái ý thức xã hội + thiết chế chính trị – xã hội tương ứng.",
+   "Sai: không khớp với luận điểm “Hệ thống các hình thái ý thức xã hội và các thiết chế chính trị - xã hội tương ứng của chúng”.",
+   "Sai: không khớp với luận điểm “Hệ thống các hình thái ý thức xã hội và các thiết chế chính trị - xã hội tương ứng của chúng”.",
+   "Sai: không khớp với luận điểm “Hệ thống các hình thái ý thức xã hội và các thiết chế chính trị - xã hội tương ứng của chúng”."
+  ],
+  "k": "KTTT = hình thái ý thức xã hội + thiết chế chính trị – xã hội tương ứng.",
+  "law": "Khái niệm kiến trúc thượng tầng",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ]
+ },
+ {
+  "id": "L61",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đoàn Thanh niên Cộng sản Hồ Chí Minh là tổ chức:",
+  "o": [
+   "chính trị",
+   "chính trị - xã hội",
+   "văn hóa - xã hội",
+   "xã hội nghề nghiệp"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 78)",
+  "e": "Đoàn TNCS Hồ Chí Minh là tổ chức chính trị – xã hội – một thiết chế trong kiến trúc thượng tầng xã hội chủ nghĩa ở Việt Nam.",
+  "w": [
+   "Sai: không khớp với luận điểm “chính trị - xã hội”.",
+   "Đúng. Đoàn TNCS HCM – tổ chức chính trị – xã hội.",
+   "Sai: không khớp với luận điểm “chính trị - xã hội”.",
+   "Sai: không khớp với luận điểm “chính trị - xã hội”."
+  ],
+  "k": "Đoàn TNCS HCM – tổ chức chính trị – xã hội.",
+  "law": "Thiết chế trong kiến trúc thượng tầng",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình không nêu tên tổ chức này."
+ },
+ {
+  "id": "L62",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Thực chất của quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng là:",
+  "o": [
+   "Quan hệ giữa tồn tại xã hội và ý thức xã hội của xã hội",
+   "Quan hệ giữa đời sống vật chất và đời sống kinh tế của xã hội",
+   "Quan hệ giữa vật chất và tinh thần của xã hội",
+   "Quan hệ giữa phương diện kinh tế và phương diện chính trị - xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 79)",
+  "e": "Cơ sở hạ tầng là phương diện kinh tế, kiến trúc thượng tầng là phương diện chính trị – xã hội (tư tưởng và thiết chế) của xã hội; quan hệ giữa chúng là quan hệ giữa kinh tế và chính trị – xã hội. A là quan hệ tồn tại xã hội – ý thức xã hội (rộng hơn, khác).",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ giữa phương diện kinh tế và phương diện chính trị - xã hội”.",
+   "Sai: không khớp với luận điểm “Quan hệ giữa phương diện kinh tế và phương diện chính trị - xã hội”.",
+   "Sai: không khớp với luận điểm “Quan hệ giữa phương diện kinh tế và phương diện chính trị - xã hội”.",
+   "Đúng. CSHT – KTTT: kinh tế ↔ chính trị – xã hội."
+  ],
+  "k": "CSHT – KTTT: kinh tế ↔ chính trị – xã hội.",
+  "law": "Quan hệ CSHT – KTTT",
+  "ref": [
+   [
+    "GT",
+    138
+   ],
+   [
+    "GT",
+    139
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình không có câu nguyên văn; đáp án suy từ định nghĩa CSHT, KTTT (tr.138)."
+ },
+ {
+  "id": "L63",
+  "ch": 3,
+  "tp": "Cơ sở hạ tầng và kiến trúc thượng tầng",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Tính chất đối kháng của kiến trúc thượng tầng là do nguyên nhân:",
+  "o": [
+   "Khác nhau về quan điểm tư tưởng",
+   "Từ tính đối kháng của cơ sở hạ tầng",
+   "Tranh giành quyền lực",
+   "Khác nhau về lối sống"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 80)",
+  "e": "Giáo trình (tr.139): “tính đối kháng của kiến trúc thượng tầng phản ánh tính đối kháng của cơ sở hạ tầng”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Từ tính đối kháng của cơ sở hạ tầng”.",
+   "Đúng. KTTT đối kháng vì CSHT đối kháng.",
+   "Sai: không khớp với luận điểm “Từ tính đối kháng của cơ sở hạ tầng”.",
+   "Sai: không khớp với luận điểm “Từ tính đối kháng của cơ sở hạ tầng”."
+  ],
+  "k": "KTTT đối kháng vì CSHT đối kháng.",
+  "law": "Kiến trúc thượng tầng",
+  "ref": [
+   [
+    "GT",
+    139
+   ]
+  ]
+ },
+ {
+  "id": "L64",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong thời kỳ Trung cổ ở Tây Âu, hình thái ý thức xã hội nào quan trọng nhất?",
+  "o": [
+   "Ý thức triết học",
+   "Ý thức tôn giáo",
+   "Ý thức pháp quyền",
+   "Ý thức thẩm mỹ"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 81)",
+  "e": "Thời Trung cổ Tây Âu, quyền lực Giáo hội bao trùm, triết học thành “nữ tì của thần học” (giáo trình tr.14) – ý thức tôn giáo giữ vai trò chi phối.",
+  "w": [
+   "Sai: không khớp với luận điểm “Ý thức tôn giáo”.",
+   "Đúng. Trung cổ Tây Âu: ý thức tôn giáo thống trị.",
+   "Sai: không khớp với luận điểm “Ý thức tôn giáo”.",
+   "Sai: không khớp với luận điểm “Ý thức tôn giáo”."
+  ],
+  "k": "Trung cổ Tây Âu: ý thức tôn giáo thống trị.",
+  "law": "Các hình thái ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    14
+   ],
+   [
+    "GT",
+    195
+   ]
+  ]
+ },
+ {
+  "id": "L65",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo Ph. Ăngghen: “Điểm khác biệt căn bản giữa xã hội loài người với xã hội loài vật là ở chỗ: loài vật may lắm chỉ hái lượm, trong khi con người lại …………………”",
+  "o": [
+   "Giao tiếp",
+   "Học tập",
+   "Sản xuất",
+   "Đấu tranh"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 82)",
+  "e": "Giáo trình (tr.202) trích Ăngghen: loài vượn may mắn lắm chỉ hái lượm “trong khi con người lại sản xuất”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Sản xuất”.",
+   "Sai: không khớp với luận điểm “Sản xuất”.",
+   "Đúng. Con người sản xuất; loài vật chỉ hái lượm.",
+   "Sai: không khớp với luận điểm “Sản xuất”."
+  ],
+  "k": "Con người sản xuất; loài vật chỉ hái lượm.",
+  "law": "Con người khác con vật",
+  "ref": [
+   [
+    "GT",
+    202
+   ]
+  ]
+ },
+ {
+  "id": "L66",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo V. I. Lênin, “lực lượng sản xuất hàng đầu của toàn thể nhân loại là công nhân, là ……………………………………………”",
+  "o": [
+   "nông dân",
+   "con người",
+   "người lao động",
+   "trí thức"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 83)",
+  "e": "Lênin: “Lực lượng sản xuất hàng đầu của toàn thể nhân loại là công nhân, là người lao động”. Người lao động là chủ thể, yếu tố hàng đầu của lực lượng sản xuất.",
+  "w": [
+   "Sai: không khớp với luận điểm “người lao động”.",
+   "Sai: không khớp với luận điểm “người lao động”.",
+   "Đúng. Người lao động – lực lượng sản xuất hàng đầu.",
+   "Sai: không khớp với luận điểm “người lao động”."
+  ],
+  "k": "Người lao động – lực lượng sản xuất hàng đầu.",
+  "law": "Người lao động trong lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    132
+   ],
+   [
+    "GT",
+    133
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình nói người lao động là chủ thể của LLSX nhưng không trích câu này."
+ },
+ {
+  "id": "L67",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Bản chất của cách mạng khoa học kĩ thuật hiện đại là gì?",
+  "o": [
+   "Cải biến về chất các lực lượng sản xuất hiện có trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp",
+   "Tạo ra bước nhảy vọt về chất trong quá trình sản xuất vật chất",
+   "Tạo ra nền kinh tế tri thức",
+   "Tạo ra năng suất lao động cao"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 84)",
+  "e": "Giống câu 35 đề 1494 (L41): bản chất là cải biến về chất LLSX trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp.",
+  "w": [
+   "Đúng. Khoa học trở thành lực lượng sản xuất trực tiếp.",
+   "Sai: không khớp với luận điểm “Cải biến về chất các lực lượng sản xuất hiện có trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp”.",
+   "Sai: không khớp với luận điểm “Cải biến về chất các lực lượng sản xuất hiện có trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp”.",
+   "Sai: không khớp với luận điểm “Cải biến về chất các lực lượng sản xuất hiện có trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp”."
+  ],
+  "k": "Khoa học trở thành lực lượng sản xuất trực tiếp.",
+  "law": "Khoa học trở thành lực lượng sản xuất trực tiếp",
+  "ref": [
+   [
+    "GT",
+    134
+   ]
+  ]
+ },
+ {
+  "id": "L68",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trong 3 đặc trưng của giai cấp thì đặc trưng nào giữ vai trò chi phối các đặc trưng khác?",
+  "o": [
+   "Khác nhau về địa vị trong hệ thống tổ chức xã hội",
+   "Tập đoàn này có thể chiếm đoạt lao động của tập đoàn khác",
+   "Khác nhau về vai trò trong tổ chức lao động xã hội",
+   "Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 85)",
+  "e": "Trong các đặc trưng của giai cấp, quan hệ đối với tư liệu sản xuất (sở hữu) giữ vai trò quyết định, chi phối các đặc trưng còn lại.",
+  "w": [
+   "Sai: không khớp với luận điểm “Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội”.",
+   "Sai: không khớp với luận điểm “Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội”.",
+   "Sai: không khớp với luận điểm “Khác nhau về quan hệ sở hữu tư liệu sản xuất xã hội”.",
+   "Đúng. Giai cấp: quan hệ sở hữu tư liệu sản xuất chi phối."
+  ],
+  "k": "Giai cấp: quan hệ sở hữu tư liệu sản xuất chi phối.",
+  "law": "Định nghĩa giai cấp",
+  "ref": [
+   [
+    "GT",
+    150
+   ]
+  ]
+ },
+ {
+  "id": "L69",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Sự phân chia giai cấp trong xã hội bắt đầu từ hình thái kinh tế - xã hội nào?",
+  "o": [
+   "Tư bản chủ nghĩa",
+   "Công xã nguyên thủy",
+   "Phong kiến",
+   "Chiếm hữu nô lệ"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 86)",
+  "e": "Giáo trình (tr.152): từ phân công xã hội lớn đầu tiên nảy sinh sự phân chia xã hội thành chủ nô và nô lệ.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chiếm hữu nô lệ”.",
+   "Sai: không khớp với luận điểm “Chiếm hữu nô lệ”.",
+   "Sai: không khớp với luận điểm “Chiếm hữu nô lệ”.",
+   "Đúng. Giai cấp đầu tiên: chủ nô – nô lệ (chiếm hữu nô lệ)."
+  ],
+  "k": "Giai cấp đầu tiên: chủ nô – nô lệ (chiếm hữu nô lệ).",
+  "law": "Nguồn gốc giai cấp",
+  "ref": [
+   [
+    "GT",
+    152
+   ]
+  ]
+ },
+ {
+  "id": "L70",
+  "ch": 3,
+  "tp": "Giai cấp và đấu tranh giai cấp",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Luận điểm sau của C. Mác: “Sự tồn tại của các giai cấp chỉ gắn liền với những giai đoạn phát triển lịch sử nhất định của sản xuất” được hiểu theo nghĩa:",
+  "o": [
+   "Sự tồn tại giai cấp đối kháng là hiện tượng có tính lịch sử",
+   "Sự tồn tại của giai cấp gắn liền với lịch sử của mọi nền sản xuất",
+   "Sự tồn tại của giai cấp gắn mọi giai đoạn lịch sử nhân loại",
+   "Sự tồn tại của giai cấp chỉ có trong chủ nghĩa tư bản"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 88)",
+  "e": "Giai cấp không tồn tại vĩnh viễn: xuất hiện khi có tư hữu và sẽ mất đi khi điều kiện kinh tế thay đổi – là hiện tượng lịch sử.",
+  "w": [
+   "Đúng. Giai cấp là phạm trù lịch sử.",
+   "Sai: không khớp với luận điểm “Sự tồn tại giai cấp đối kháng là hiện tượng có tính lịch sử”.",
+   "Sai: không khớp với luận điểm “Sự tồn tại giai cấp đối kháng là hiện tượng có tính lịch sử”.",
+   "Sai: không khớp với luận điểm “Sự tồn tại giai cấp đối kháng là hiện tượng có tính lịch sử”."
+  ],
+  "k": "Giai cấp là phạm trù lịch sử.",
+  "law": "Giai cấp – hiện tượng lịch sử",
+  "ref": [
+   [
+    "GT",
+    151
+   ],
+   [
+    "GT",
+    152
+   ]
+  ]
+ },
+ {
+  "id": "L71",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa duy vật lịch sử, bản chất của Nhà nước là:",
+  "o": [
+   "Cơ quan hòa giải các xung đột xã hội",
+   "Cơ quan phúc lợi chung của toàn xã hội",
+   "Cơ quan quyền lực của một giai cấp đối với toàn xã hội",
+   "Bộ máy quản lý kinh tế, văn hóa và xã hội"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 89)",
+  "e": "Nhà nước là tổ chức chính trị, công cụ quyền lực của giai cấp thống trị (giáo trình tr.174).",
+  "w": [
+   "Sai: không khớp với luận điểm “Cơ quan quyền lực của một giai cấp đối với toàn xã hội”.",
+   "Sai: không khớp với luận điểm “Cơ quan quyền lực của một giai cấp đối với toàn xã hội”.",
+   "Đúng. Nhà nước = công cụ quyền lực của giai cấp thống trị.",
+   "Sai: không khớp với luận điểm “Cơ quan quyền lực của một giai cấp đối với toàn xã hội”."
+  ],
+  "k": "Nhà nước = công cụ quyền lực của giai cấp thống trị.",
+  "law": "Bản chất nhà nước",
+  "ref": [
+   [
+    "GT",
+    174
+   ]
+  ]
+ },
+ {
+  "id": "L72",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhà nước là:",
+  "o": [
+   "Tổ chức quyền lực phi giai cấp",
+   "Tổ chức quyền lực mang bản chất của mọi giai cấp trong xã hội",
+   "Tổ chức quyền lực mang bản chất của giai cấp thống trị",
+   "Tổ chức phi chính phủ"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 90)",
+  "e": "Nhà nước mang bản chất của giai cấp thống trị về kinh tế.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tổ chức quyền lực mang bản chất của giai cấp thống trị”.",
+   "Sai: không khớp với luận điểm “Tổ chức quyền lực mang bản chất của giai cấp thống trị”.",
+   "Đúng. Nhà nước mang bản chất giai cấp thống trị.",
+   "Sai: không khớp với luận điểm “Tổ chức quyền lực mang bản chất của giai cấp thống trị”."
+  ],
+  "k": "Nhà nước mang bản chất giai cấp thống trị.",
+  "law": "Bản chất nhà nước",
+  "ref": [
+   [
+    "GT",
+    174
+   ]
+  ]
+ },
+ {
+  "id": "L73",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chức năng cơ bản nhất của nhà nước là:",
+  "o": [
+   "Chức năng quản lý",
+   "Chức năng xã hội",
+   "Chức năng giai cấp",
+   "Chức năng đối ngoại"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 91)",
+  "e": "Giáo trình (tr.177): do bản chất giai cấp, nhà nước luôn đặt chức năng thống trị chính trị (chức năng giai cấp) lên hàng đầu.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chức năng giai cấp”.",
+   "Sai: không khớp với luận điểm “Chức năng giai cấp”.",
+   "Đúng. Chức năng cơ bản nhất: thống trị chính trị (giai cấp).",
+   "Sai: không khớp với luận điểm “Chức năng giai cấp”."
+  ],
+  "k": "Chức năng cơ bản nhất: thống trị chính trị (giai cấp).",
+  "law": "Chức năng nhà nước",
+  "ref": [
+   [
+    "GT",
+    177
+   ]
+  ]
+ },
+ {
+  "id": "L74",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đỉnh cao của sự phát triển đấu tranh giai cấp sẽ dẫn đến:",
+  "o": [
+   "Cải tổ kinh tế",
+   "Cách mạng xã hội",
+   "Cải cách chính trị",
+   "Đảo chính"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 92)",
+  "e": "Giáo trình (tr.182): theo nghĩa hẹp, cách mạng xã hội là đỉnh cao của đấu tranh giai cấp.",
+  "w": [
+   "Sai: không khớp với luận điểm “Cách mạng xã hội”.",
+   "Đúng. Đỉnh cao đấu tranh giai cấp → cách mạng xã hội.",
+   "Sai: không khớp với luận điểm “Cách mạng xã hội”.",
+   "Sai: không khớp với luận điểm “Cách mạng xã hội”."
+  ],
+  "k": "Đỉnh cao đấu tranh giai cấp → cách mạng xã hội.",
+  "law": "Cách mạng xã hội",
+  "ref": [
+   [
+    "GT",
+    182
+   ]
+  ]
+ },
+ {
+  "id": "L75",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo nghĩa rộng, đặc trưng chủ yếu của cách mạng xã hội là:",
+  "o": [
+   "Sự biến đổi có tính chất bước ngoặt và căn bản về chất trong toàn bộ các lĩnh vực của đời sống xã hội",
+   "Sự thay đổi về hệ tư tưởng nói riêng và toàn bộ đời sống tinh thần xã hội nói chung",
+   "Sự thay đổi chính quyền nhà nước từ tay giai cấp thống trị phản động sang tay giai cấp cách mạng",
+   "Sự thay đổi đời sống vật chất và đời sống tinh thần của xã hội nói chung"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 93)",
+  "e": "Nghĩa rộng: biến đổi bước ngoặt, căn bản về chất toàn bộ các lĩnh vực đời sống xã hội; nghĩa hẹp: giành chính quyền (phương án C).",
+  "w": [
+   "Đúng. CMXH nghĩa rộng: biến đổi căn bản mọi lĩnh vực · nghĩa hẹp: giành chính quyền.",
+   "Sai: không khớp với luận điểm “Sự biến đổi có tính chất bước ngoặt và căn bản về chất trong toàn bộ các lĩnh vực của đời sống xã hội”.",
+   "Sai: không khớp với luận điểm “Sự biến đổi có tính chất bước ngoặt và căn bản về chất trong toàn bộ các lĩnh vực của đời sống xã hội”.",
+   "Sai: không khớp với luận điểm “Sự biến đổi có tính chất bước ngoặt và căn bản về chất trong toàn bộ các lĩnh vực của đời sống xã hội”."
+  ],
+  "k": "CMXH nghĩa rộng: biến đổi căn bản mọi lĩnh vực · nghĩa hẹp: giành chính quyền.",
+  "law": "Bản chất cách mạng xã hội",
+  "ref": [
+   [
+    "GT",
+    182
+   ]
+  ]
+ },
+ {
+  "id": "L76",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đối với sự phát triển của xã hội, cách mạng xã hội:",
+  "o": [
+   "Mở đường cho quá trình phát triển của xã hội lên giai đoạn cao hơn",
+   "Làm gián đoạn quá trình phát triển của xã hội",
+   "Không tham gia vào quá trình phát triển của xã hội",
+   "Phủ định hoàn toàn sự phát triển của xã hội"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 94)",
+  "e": "Cách mạng xã hội thay thế hình thái kinh tế – xã hội cũ bằng hình thái cao hơn – mở đường cho sự phát triển.",
+  "w": [
+   "Đúng. CMXH mở đường cho xã hội phát triển lên trình độ cao hơn.",
+   "Sai: không khớp với luận điểm “Mở đường cho quá trình phát triển của xã hội lên giai đoạn cao hơn”.",
+   "Sai: không khớp với luận điểm “Mở đường cho quá trình phát triển của xã hội lên giai đoạn cao hơn”.",
+   "Sai: không khớp với luận điểm “Mở đường cho quá trình phát triển của xã hội lên giai đoạn cao hơn”."
+  ],
+  "k": "CMXH mở đường cho xã hội phát triển lên trình độ cao hơn.",
+  "law": "Vai trò của cách mạng xã hội",
+  "ref": [
+   [
+    "GT",
+    182
+   ]
+  ]
+ },
+ {
+  "id": "L77",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Hiểu “bỏ qua” chế độ tư bản chủ nghĩa ở Việt Nam hiện nay như thế nào là đúng:",
+  "o": [
+   "Là không kế thừa các cơ sở vật chất của chủ nghĩa tư bản",
+   "Là “bỏ qua” sự phát triển lực lượng sản xuất",
+   "Là sự phát triển tuần tự",
+   "Là sự “phát triển rút ngắn” và “bỏ qua” việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 95)",
+  "e": "Giáo trình (tr.146): bỏ qua là bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu, kế thừa thành tựu của nhân loại dưới chủ nghĩa tư bản – phù hợp quy luật phát triển rút ngắn.",
+  "w": [
+   "Sai: không khớp với luận điểm “Là sự “phát triển rút ngắn” và “bỏ qua” việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa”.",
+   "Sai: không khớp với luận điểm “Là sự “phát triển rút ngắn” và “bỏ qua” việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa”.",
+   "Sai: không khớp với luận điểm “Là sự “phát triển rút ngắn” và “bỏ qua” việc xác lập địa vị thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa”.",
+   "Đúng. “Bỏ qua” = bỏ qua địa vị thống trị của QHSX và KTTT tư bản, vẫn kế thừa thành tựu."
+  ],
+  "k": "“Bỏ qua” = bỏ qua địa vị thống trị của QHSX và KTTT tư bản, vẫn kế thừa thành tựu.",
+  "law": "Quá độ bỏ qua chế độ tư bản chủ nghĩa ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    146
+   ]
+  ]
+ },
+ {
+  "id": "L78",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đặc điểm của ý thức xã hội thông thường là gì?",
+  "o": [
+   "Rất phong phú sinh động và có tính chỉnh thể, hệ thống",
+   "Có tính chỉnh thể, tính hệ thống và rất phong phú sinh động",
+   "Phản ánh trực tiếp đời sống hàng ngày và rất phong phú sinh động",
+   "Phản ánh gián tiếp hiện thực và rất phong phú sinh động"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 96)",
+  "e": "Ý thức xã hội thông thường hình thành trực tiếp trong hoạt động hằng ngày, phản ánh trực tiếp, sinh động nhưng chưa có tính hệ thống (tính hệ thống là đặc điểm của ý thức lý luận).",
+  "w": [
+   "Sai: không khớp với luận điểm “Phản ánh trực tiếp đời sống hàng ngày và rất phong phú sinh động”.",
+   "Sai: không khớp với luận điểm “Phản ánh trực tiếp đời sống hàng ngày và rất phong phú sinh động”.",
+   "Đúng. Ý thức thông thường: trực tiếp, sinh động, chưa hệ thống.",
+   "Sai: không khớp với luận điểm “Phản ánh trực tiếp đời sống hàng ngày và rất phong phú sinh động”."
+  ],
+  "k": "Ý thức thông thường: trực tiếp, sinh động, chưa hệ thống.",
+  "law": "Các cấp độ của ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    190
+   ]
+  ]
+ },
+ {
+  "id": "L79",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm duy tâm về lịch sử, trong mối quan hệ giữa tồn tại xã hội và ý thức xã hội thì:",
+  "o": [
+   "Tồn tại trong mối quan hệ phụ thuộc vào nhau, không cái nào quyết định cái nào",
+   "Tồn tại xã hội quyết định ý thức xã hội",
+   "Ý thức xã hội quyết định tồn tại xã hội",
+   "Tùy từng điều kiện mà xem xét cái nào quyết định cái nào"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 97)",
+  "e": "Quan điểm duy tâm về lịch sử coi ý thức, tư tưởng quyết định sự phát triển xã hội; duy vật lịch sử khẳng định tồn tại xã hội quyết định ý thức xã hội (đáp án B là quan điểm duy vật – bẫy).",
+  "w": [
+   "Sai: không khớp với luận điểm “Ý thức xã hội quyết định tồn tại xã hội”.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội quyết định tồn tại xã hội”.",
+   "Đúng. Duy tâm lịch sử: ý thức xã hội quyết định · Duy vật lịch sử: tồn tại xã hội quyết định.",
+   "Sai: không khớp với luận điểm “Ý thức xã hội quyết định tồn tại xã hội”."
+  ],
+  "k": "Duy tâm lịch sử: ý thức xã hội quyết định · Duy vật lịch sử: tồn tại xã hội quyết định.",
+  "law": "Tồn tại xã hội và ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    197
+   ]
+  ]
+ },
+ {
+  "id": "L80",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hoàn chỉnh câu sau của C. Mác: “Trong tính hiện thực của nó, bản chất con người là ………”",
+  "o": [
+   "Tổng kết những quan hệ xã hội",
+   "Tổng hòa những quan hệ xã hội",
+   "Tổng cộng những quan hệ xã hội",
+   "Tổng hợp những quan hệ xã hội"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 98)",
+  "e": "Giáo trình (tr.204): “trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội”. Chú ý chữ “tổng hòa”, không phải “tổng cộng”, “tổng hợp”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tổng hòa những quan hệ xã hội”.",
+   "Đúng. Bản chất con người = tổng HÒA những quan hệ xã hội.",
+   "Sai: không khớp với luận điểm “Tổng hòa những quan hệ xã hội”.",
+   "Sai: không khớp với luận điểm “Tổng hòa những quan hệ xã hội”."
+  ],
+  "k": "Bản chất con người = tổng HÒA những quan hệ xã hội.",
+  "law": "Bản chất con người",
+  "ref": [
+   [
+    "GT",
+    204
+   ]
+  ]
+ },
+ {
+  "id": "L81",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm duy vật lịch sử, quan hệ cơ bản nhất quyết định mọi quan hệ khác của xã hội là:",
+  "o": [
+   "Quan hệ chính trị",
+   "Quan hệ kinh tế",
+   "Quan hệ văn hóa",
+   "Quan hệ tôn giáo"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 99)",
+  "e": "Giáo trình (tr.138): các quan hệ sản xuất (quan hệ kinh tế – vật chất) là các quan hệ cơ bản, đầu tiên, chủ yếu, quyết định mọi quan hệ xã hội khác.",
+  "w": [
+   "Sai: không khớp với luận điểm “Quan hệ kinh tế”.",
+   "Đúng. Quan hệ kinh tế (QHSX) quyết định mọi quan hệ xã hội khác.",
+   "Sai: không khớp với luận điểm “Quan hệ kinh tế”.",
+   "Sai: không khớp với luận điểm “Quan hệ kinh tế”."
+  ],
+  "k": "Quan hệ kinh tế (QHSX) quyết định mọi quan hệ xã hội khác.",
+  "law": "Quan hệ sản xuất – quan hệ cơ bản",
+  "ref": [
+   [
+    "GT",
+    138
+   ]
+  ]
  }
 ]

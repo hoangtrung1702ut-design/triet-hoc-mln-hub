@@ -335,7 +335,7 @@
   ],
   "a": 1,
   "st": "v",
-  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 7: B (phản hồi LMS)",
+  "srcAns": "B (tô vàng trong file 30 câu Chương 1); Bài tập tổng hợp 40 câu – câu 7: B (phản hồi LMS); Tài liệu học tập ĐHBK – câu 14: sách không kèm đáp án",
   "e": "Chủ nghĩa duy vật phản ánh hiện thực đúng như nó tồn tại và là công cụ giúp những lực lượng tiến bộ trong xã hội cải tạo hiện thực. Ngược lại, chủ nghĩa duy tâm có nguồn gốc xã hội từ sự tách rời lao động trí óc với lao động chân tay và thường được các giai cấp thống trị lợi dụng.",
   "w": [
    "Sai: địa chủ, quý tộc, quan lại là những lực lượng thống trị thường gắn với quan điểm duy tâm, tôn giáo.",
@@ -693,7 +693,7 @@
   ],
   "a": 2,
   "st": "r",
-  "srcAns": "C (tô vàng trong file 30 câu Chương 1)",
+  "srcAns": "C (tô vàng trong file 30 câu Chương 1); Tài liệu học tập ĐHBK – câu 4: sách không kèm đáp án",
   "nt": "Giáo trình (tr.12) viết: “tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới”. Không phương án nào trùng nguyên văn; đáp án C theo file 30 câu Chương 1 (không có trong bài LMS 40 câu để đối chiếu). Nên hỏi lại giảng viên.",
   "e": "Theo file câu hỏi, đặc trưng của tri thức triết học là tính hệ thống, lý luận và chung nhất: triết học là hệ thống quan điểm lý luận chung nhất về thế giới. Giáo trình diễn đạt là “hệ thống, lôgích và trừu tượng”.",
   "w": [
@@ -1525,7 +1525,7 @@
   ],
   "a": 0,
   "st": "v",
-  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình; Tài liệu học tập ĐHBK – câu 15: sách không kèm đáp án",
   "e": "Giáo trình (tr.18): những người cho rằng vật chất, giới tự nhiên là cái có trước và quyết định ý thức được gọi là các nhà duy vật.",
   "w": [
    "Đúng: chủ nghĩa duy vật.",
@@ -1585,5 +1585,909 @@
    "Loại các phương án trái với lý luận.",
    "Rút ra ý nghĩa phương pháp luận."
   ]
+ },
+ {
+  "id": "K45",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học ra đời sớm ở các nước nào?",
+  "o": [
+   "Đức, Trung Quốc, Hy Lạp",
+   "Nga, Trung Quốc, Hy Lạp",
+   "Đức, Nga, Hy Lạp",
+   "Ấn Độ, Trung Quốc, Hy Lạp"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 1)",
+  "e": "Triết học ra đời khoảng thế kỷ VIII–VI TCN ở các trung tâm văn minh lớn thời cổ đại: Ấn Độ, Trung Hoa (phương Đông) và Hy Lạp (phương Tây).",
+  "w": [
+   "Sai: không khớp với luận điểm “Ấn Độ, Trung Quốc, Hy Lạp”.",
+   "Sai: không khớp với luận điểm “Ấn Độ, Trung Quốc, Hy Lạp”.",
+   "Sai: không khớp với luận điểm “Ấn Độ, Trung Quốc, Hy Lạp”.",
+   "Đúng. Ba cái nôi triết học cổ đại: Ấn Độ, Trung Hoa, Hy Lạp."
+  ],
+  "k": "Ba cái nôi triết học cổ đại: Ấn Độ, Trung Hoa, Hy Lạp.",
+  "law": "Nguồn gốc của triết học",
+  "ref": [
+   [
+    "GT",
+    8
+   ],
+   [
+    "SL1",
+    3
+   ]
+  ]
+ },
+ {
+  "id": "K46",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học ra đời dựa trên mấy nguồn gốc cơ bản?",
+  "o": [
+   "2",
+   "3",
+   "4",
+   "5"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 2)",
+  "e": "Giáo trình (tr.8): triết học có nguồn gốc nhận thức và nguồn gốc xã hội – hai nguồn gốc.",
+  "w": [
+   "Đúng. Hai nguồn gốc của triết học: nhận thức và xã hội.",
+   "Sai: không khớp với luận điểm “2”.",
+   "Sai: không khớp với luận điểm “2”.",
+   "Sai: không khớp với luận điểm “2”."
+  ],
+  "k": "Hai nguồn gốc của triết học: nhận thức và xã hội.",
+  "law": "Nguồn gốc của triết học",
+  "ref": [
+   [
+    "GT",
+    8
+   ],
+   [
+    "GT",
+    10
+   ]
+  ],
+  "nt": "Giáo trình trình bày hai mục: nguồn gốc nhận thức (tr.8–9) và nguồn gốc xã hội (tr.10)."
+ },
+ {
+  "id": "K47",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Ăngghen đánh giá nền triết học nào đã có mầm mống và đang nảy nở hầu hết tất cả các loại thế giới quan sau này:",
+  "o": [
+   "Nền triết học tự nhiên của Hy Lạp Cổ đại",
+   "Nền triết học tự nhiên của Trung Hoa Cổ đại",
+   "Nền triết học tự nhiên của Ấn Độ Cổ đại",
+   "Nền triết học tự nhiên của Ai Cập Cổ đại"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 3)",
+  "e": "Giáo trình (tr.13): “các hình thức muôn hình muôn vẻ của triết học Hy Lạp, đã có mầm mống và đang nảy nở hầu hết tất cả các loại thế giới quan sau này” – đánh giá của Ph. Ăngghen.",
+  "w": [
+   "Đúng. Ăngghen: triết học Hy Lạp cổ đại chứa mầm mống hầu hết các thế giới quan sau này.",
+   "Sai: không khớp với luận điểm “Nền triết học tự nhiên của Hy Lạp Cổ đại”.",
+   "Sai: không khớp với luận điểm “Nền triết học tự nhiên của Hy Lạp Cổ đại”.",
+   "Sai: không khớp với luận điểm “Nền triết học tự nhiên của Hy Lạp Cổ đại”."
+  ],
+  "k": "Ăngghen: triết học Hy Lạp cổ đại chứa mầm mống hầu hết các thế giới quan sau này.",
+  "law": "Đối tượng của triết học trong lịch sử",
+  "ref": [
+   [
+    "GT",
+    13
+   ]
+  ]
+ },
+ {
+  "id": "K48",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đối tượng nghiên cứu của triết học Mác là?",
+  "o": [
+   "Mối quan hệ biện chứng giữa vật chất và ý thức",
+   "Những quy luật chung nhất của thế giới",
+   "A và B đều đúng",
+   "A và B đều sai"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 5)",
+  "e": "Giáo trình (tr.46): triết học Mác – Lênin giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường duy vật biện chứng VÀ nghiên cứu những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội, tư duy.",
+  "w": [
+   "Đúng nhưng chưa đủ: đây chỉ là một nội dung trong đối tượng của triết học Mác – Lênin.",
+   "Đúng nhưng chưa đủ: đây chỉ là một nội dung trong đối tượng của triết học Mác – Lênin.",
+   "Đúng. Đối tượng triết học Mác – Lênin: quan hệ vật chất – ý thức + quy luật chung nhất.",
+   "Sai: cả A và B đều thuộc đối tượng của triết học Mác – Lênin."
+  ],
+  "k": "Đối tượng triết học Mác – Lênin: quan hệ vật chất – ý thức + quy luật chung nhất.",
+  "law": "Đối tượng của triết học Mác – Lênin",
+  "ref": [
+   [
+    "GT",
+    46
+   ],
+   [
+    "SL1",
+    40
+   ]
+  ]
+ },
+ {
+  "id": "K49",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quan điểm của triết học Mác – Lênin, thì khái niệm triết học và thế giới quan có mối quan hệ như thế nào?",
+  "o": [
+   "Triết học là hạt nhân lý luận chung nhất của thế giới quan",
+   "Triết học với thế giới quan là trùng nhau vì đều là hệ thống quan điểm chung nhất về thế giới",
+   "Triết học và thế giới quan là hai khái niệm hoàn toàn khác nhau",
+   "Chỉ có triết học Mác – Lênin mới là hạt nhân lý luận của thế giới quan."
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 6)",
+  "e": "Giáo trình: triết học là hạt nhân lý luận của thế giới quan (mọi triết học, không riêng triết học Mác – Lênin). Thế giới quan rộng hơn triết học.",
+  "w": [
+   "Đúng. Triết học là hạt nhân lý luận của thế giới quan.",
+   "Sai: không khớp với luận điểm “Triết học là hạt nhân lý luận chung nhất của thế giới quan”.",
+   "Sai: không khớp với luận điểm “Triết học là hạt nhân lý luận chung nhất của thế giới quan”.",
+   "Sai: không khớp với luận điểm “Triết học là hạt nhân lý luận chung nhất của thế giới quan”."
+  ],
+  "k": "Triết học là hạt nhân lý luận của thế giới quan.",
+  "law": "Triết học – hạt nhân lý luận của thế giới quan",
+  "ref": [
+   [
+    "GT",
+    15
+   ],
+   [
+    "SL1",
+    12
+   ]
+  ]
+ },
+ {
+  "id": "K50",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Trường phái triết học nào thường chiếm địa vị thống trị trong lịch sử triết học?",
+  "o": [
+   "Cổ điển Đức",
+   "Nhị nguyên",
+   "Đa nguyên",
+   "Nhất nguyên"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 7)",
+  "e": "Hai trường phái lớn trong lịch sử là chủ nghĩa duy vật và chủ nghĩa duy tâm – đều là nhất nguyên luận (chỉ thừa nhận một bản nguyên). Nhị nguyên, đa nguyên chỉ là khuynh hướng thiểu số.",
+  "w": [
+   "Sai: không khớp với luận điểm “Nhất nguyên”.",
+   "Sai: không khớp với luận điểm “Nhất nguyên”.",
+   "Sai: không khớp với luận điểm “Nhất nguyên”.",
+   "Đúng. Duy vật, duy tâm đều là nhất nguyên – hai trường phái chính của lịch sử triết học."
+  ],
+  "k": "Duy vật, duy tâm đều là nhất nguyên – hai trường phái chính của lịch sử triết học.",
+  "law": "Nhất nguyên luận",
+  "ref": [
+   [
+    "GT",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K51",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Thế giới quan triết học được xây dựng dựa trên:",
+  "o": [
+   "Khái niệm, quy luật, cảm xúc, biểu tượng, nguyên lý",
+   "Khái niệm, quy luật, niềm tin, nguyên lý",
+   "Khái niệm, quy luật, phạm trù, chân lý",
+   "Khái niệm, quy luật, phạm trù, nguyên lý"
+  ],
+  "a": 3,
+  "st": "r",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 8)",
+  "e": "Thế giới quan triết học là thế giới quan lý luận, được diễn đạt qua hệ thống khái niệm, phạm trù, quy luật, nguyên lý (giáo trình tr.9: triết học khái quát tri thức thành luận thuyết với “những khái niệm, phạm trù và quy luật”). Cảm xúc, niềm tin, biểu tượng là yếu tố của thế giới quan thông thường.",
+  "w": [
+   "Sai: không khớp với luận điểm “Khái niệm, quy luật, phạm trù, nguyên lý”.",
+   "Sai: không khớp với luận điểm “Khái niệm, quy luật, phạm trù, nguyên lý”.",
+   "Sai: không khớp với luận điểm “Khái niệm, quy luật, phạm trù, nguyên lý”.",
+   "Đúng. Thế giới quan triết học: khái niệm – phạm trù – quy luật – nguyên lý."
+  ],
+  "k": "Thế giới quan triết học: khái niệm – phạm trù – quy luật – nguyên lý.",
+  "law": "Thế giới quan triết học",
+  "ref": [
+   [
+    "GT",
+    9
+   ],
+   [
+    "GT",
+    16
+   ]
+  ],
+  "nt": "Sách không có đáp án; giáo trình chỉ nêu “khái niệm, phạm trù và quy luật”. D là phương án phù hợp nhất."
+ },
+ {
+  "id": "K52",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thế giới quan nào được coi là đỉnh cao của các loại thế giới quan đã từng có trong lịch sử tư duy nhân loại?",
+  "o": [
+   "Thế giới quan duy vật siêu hình",
+   "Thế giới quan duy vật biện chứng",
+   "Thế giới quan duy tâm biện chứng",
+   "Thế giới quan duy tâm siêu hình"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 9)",
+  "e": "Giáo trình (tr.19): chủ nghĩa duy vật biện chứng là đỉnh cao trong sự phát triển của chủ nghĩa duy vật; thế giới quan duy vật biện chứng là thế giới quan khoa học.",
+  "w": [
+   "Sai: không khớp với luận điểm “Thế giới quan duy vật biện chứng”.",
+   "Đúng. Thế giới quan duy vật biện chứng – đỉnh cao của thế giới quan.",
+   "Sai: không khớp với luận điểm “Thế giới quan duy vật biện chứng”.",
+   "Sai: không khớp với luận điểm “Thế giới quan duy vật biện chứng”."
+  ],
+  "k": "Thế giới quan duy vật biện chứng – đỉnh cao của thế giới quan.",
+  "law": "Chủ nghĩa duy vật biện chứng",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "GT",
+    47
+   ]
+  ]
+ },
+ {
+  "id": "K53",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Có bao nhiêu mặt trong vấn đề cơ bản của triết học?",
+  "o": [
+   "1",
+   "2",
+   "3",
+   "4"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 10)",
+  "e": "Vấn đề cơ bản có hai mặt: mặt thứ nhất (vật chất hay ý thức có trước) và mặt thứ hai (con người có nhận thức được thế giới không).",
+  "w": [
+   "Sai: không khớp với luận điểm “2”.",
+   "Đúng. Vấn đề cơ bản của triết học có 2 mặt.",
+   "Sai: không khớp với luận điểm “2”.",
+   "Sai: không khớp với luận điểm “2”."
+  ],
+  "k": "Vấn đề cơ bản của triết học có 2 mặt.",
+  "law": "Vấn đề cơ bản của triết học",
+  "ref": [
+   [
+    "GT",
+    18
+   ],
+   [
+    "SL1",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "K54",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết gia nào đã xác định: “Vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề quan hệ giữa tư duy với tồn tại”?",
+  "o": [
+   "Lênin",
+   "Mác",
+   "Ăngghen",
+   "Stalin"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 11)",
+  "e": "Đây là nguyên văn của Ph. Ăngghen (giáo trình tr.18).",
+  "w": [
+   "Sai: không khớp với luận điểm “Ăngghen”.",
+   "Sai: không khớp với luận điểm “Ăngghen”.",
+   "Đúng. Ăngghen nêu vấn đề cơ bản của triết học.",
+   "Sai: không khớp với luận điểm “Ăngghen”."
+  ],
+  "k": "Ăngghen nêu vấn đề cơ bản của triết học.",
+  "law": "Vấn đề cơ bản của triết học",
+  "ref": [
+   [
+    "GT",
+    18
+   ]
+  ]
+ },
+ {
+  "id": "K55",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Mặt thứ hai trong vấn đề cơ bản của triết học trả lời cho câu hỏi:",
+  "o": [
+   "Tư duy và tồn tại có mối quan hệ như thế nào?",
+   "Vật chất và ý thức có mối quan hệ ngôi thứ như thế nào?",
+   "Con người có khả năng nhận thức được thế giới hay không?",
+   "Thế giới sản sinh ra con người hay ngược lại?"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 12)",
+  "e": "Mặt thứ hai (nhận thức luận): con người có khả năng nhận thức được thế giới hay không – chia ra thuyết khả tri và bất khả tri.",
+  "w": [
+   "Sai: không khớp với luận điểm “Con người có khả năng nhận thức được thế giới hay không?”.",
+   "Sai: không khớp với luận điểm “Con người có khả năng nhận thức được thế giới hay không?”.",
+   "Đúng. Mặt 1: cái nào có trước · Mặt 2: có nhận thức được thế giới không.",
+   "Sai: không khớp với luận điểm “Con người có khả năng nhận thức được thế giới hay không?”."
+  ],
+  "k": "Mặt 1: cái nào có trước · Mặt 2: có nhận thức được thế giới không.",
+  "law": "Vấn đề cơ bản của triết học",
+  "ref": [
+   [
+    "GT",
+    18
+   ],
+   [
+    "SL1",
+    15
+   ]
+  ]
+ },
+ {
+  "id": "K56",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chủ nghĩa duy vật có mấy hình thức cơ bản trong lịch sử?",
+  "o": [
+   "6",
+   "5",
+   "4",
+   "3"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 13)",
+  "e": "Ba hình thức: duy vật chất phác, duy vật siêu hình, duy vật biện chứng.",
+  "w": [
+   "Sai: không khớp với luận điểm “3”.",
+   "Sai: không khớp với luận điểm “3”.",
+   "Sai: không khớp với luận điểm “3”.",
+   "Đúng. Ba hình thức của chủ nghĩa duy vật."
+  ],
+  "k": "Ba hình thức của chủ nghĩa duy vật.",
+  "law": "Các hình thức của chủ nghĩa duy vật",
+  "ref": [
+   [
+    "GT",
+    19
+   ],
+   [
+    "SL1",
+    17
+   ]
+  ]
+ },
+ {
+  "id": "K57",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Chủ nghĩa duy tâm thuộc về:",
+  "o": [
+   "Đa nguyên luận",
+   "Nhị nguyên luận",
+   "Nhất nguyên luận",
+   "Bất khả tri luận"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 17)",
+  "e": "Chủ nghĩa duy tâm chỉ thừa nhận tinh thần là bản nguyên → nhất nguyên luận (duy tâm).",
+  "w": [
+   "Sai: không khớp với luận điểm “Nhất nguyên luận”.",
+   "Sai: không khớp với luận điểm “Nhất nguyên luận”.",
+   "Đúng. Duy tâm và duy vật đều là nhất nguyên luận.",
+   "Sai: không khớp với luận điểm “Nhất nguyên luận”."
+  ],
+  "k": "Duy tâm và duy vật đều là nhất nguyên luận.",
+  "law": "Nhất nguyên luận",
+  "ref": [
+   [
+    "GT",
+    20
+   ]
+  ]
+ },
+ {
+  "id": "K58",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhà triết học nào đã đưa ra khái niệm: “Ý niệm”?",
+  "o": [
+   "Hêghen",
+   "Platôn",
+   "Arítxtốt",
+   "Cantơ"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 18)",
+  "e": "Platôn (Plato) xây dựng học thuyết về “thế giới ý niệm”; Hêghen phát triển thành “ý niệm tuyệt đối” (giáo trình tr.69).",
+  "w": [
+   "Sai: không khớp với luận điểm “Platôn”.",
+   "Đúng. Platôn – “ý niệm”; Hêghen – “ý niệm tuyệt đối”.",
+   "Sai: không khớp với luận điểm “Platôn”.",
+   "Sai: không khớp với luận điểm “Platôn”."
+  ],
+  "k": "Platôn – “ý niệm”; Hêghen – “ý niệm tuyệt đối”.",
+  "law": "Chủ nghĩa duy tâm khách quan",
+  "ref": [
+   [
+    "GT",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "K59",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhà triết học nào đã đưa ra khái niệm: “Ý niệm tuyệt đối”?",
+  "o": [
+   "Hêghen",
+   "Platôn",
+   "Arítxtốt",
+   "Cantơ"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 19)",
+  "e": "Hêghen coi “ý niệm tuyệt đối” là bản thể sinh ra toàn bộ thế giới (giáo trình tr.36, 69).",
+  "w": [
+   "Đúng. Hêghen – ý niệm tuyệt đối.",
+   "Sai: không khớp với luận điểm “Hêghen”.",
+   "Sai: không khớp với luận điểm “Hêghen”.",
+   "Sai: không khớp với luận điểm “Hêghen”."
+  ],
+  "k": "Hêghen – ý niệm tuyệt đối.",
+  "law": "Chủ nghĩa duy tâm khách quan",
+  "ref": [
+   [
+    "GT",
+    36
+   ],
+   [
+    "GT",
+    69
+   ]
+  ]
+ },
+ {
+  "id": "K60",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Đêmôcrít đã đưa ra khái niệm nào?",
+  "o": [
+   "Átman",
+   "Anu",
+   "Atom",
+   "Brahman"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 20)",
+  "e": "Đêmôcrít (Democritus) đưa ra thuyết nguyên tử (Atom). Átman, Brahman là khái niệm của triết học Ấn Độ; Anu là “hạt” trong triết học Ấn Độ.",
+  "w": [
+   "Sai: không khớp với luận điểm “Atom”.",
+   "Sai: không khớp với luận điểm “Atom”.",
+   "Đúng. Đêmôcrít – Atom (nguyên tử).",
+   "Sai: không khớp với luận điểm “Atom”."
+  ],
+  "k": "Đêmôcrít – Atom (nguyên tử).",
+  "law": "Chủ nghĩa duy vật cổ đại",
+  "ref": [
+   [
+    "GT",
+    56
+   ],
+   [
+    "SL2",
+    6
+   ]
+  ]
+ },
+ {
+  "id": "K61",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhà triết học nào được coi là ông tổ của phép biện chứng thời cổ đại?",
+  "o": [
+   "Anaxago",
+   "Anaximen",
+   "Hêraclít",
+   "Prôtago"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 21)",
+  "e": "Hêraclít (Heraclitus) với tư tưởng “mọi vật đều trôi chảy”, “không ai tắm hai lần trên một dòng sông” được coi là ông tổ của phép biện chứng cổ đại.",
+  "w": [
+   "Sai: không khớp với luận điểm “Hêraclít”.",
+   "Sai: không khớp với luận điểm “Hêraclít”.",
+   "Đúng. Hêraclít – ông tổ phép biện chứng cổ đại.",
+   "Sai: không khớp với luận điểm “Hêraclít”."
+  ],
+  "k": "Hêraclít – ông tổ phép biện chứng cổ đại.",
+  "law": "Phép biện chứng chất phác thời cổ đại",
+  "ref": [
+   [
+    "SL2",
+    6
+   ],
+   [
+    "SL1",
+    25
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình chỉ nói chung về phép biện chứng chất phác cổ đại; slide Chương 2 nhắc Hêraclít trong nhóm nhà duy vật cổ đại."
+ },
+ {
+  "id": "K62",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nguồn gốc lý luận trực tiếp của triết học Mác là:",
+  "o": [
+   "Triết học Hêghen",
+   "Triết học của V. I. Lênin",
+   "Triết học khai sáng Pháp",
+   "Triết học cổ điển Đức"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 22)",
+  "e": "Giáo trình (tr.26): triết học cổ điển Đức, đặc biệt hạt nhân hợp lý của Hegel và Feuerbach, là nguồn gốc lý luận trực tiếp. Chọn “Triết học Hêghen” là thiếu (bỏ Feuerbach).",
+  "w": [
+   "Sai: không khớp với luận điểm “Triết học cổ điển Đức”.",
+   "Sai: không khớp với luận điểm “Triết học cổ điển Đức”.",
+   "Sai: không khớp với luận điểm “Triết học cổ điển Đức”.",
+   "Đúng. Nguồn gốc lý luận trực tiếp: triết học cổ điển Đức."
+  ],
+  "k": "Nguồn gốc lý luận trực tiếp: triết học cổ điển Đức.",
+  "law": "Nguồn gốc lý luận của triết học Mác",
+  "ref": [
+   [
+    "GT",
+    26
+   ],
+   [
+    "SL1",
+    30
+   ]
+  ]
+ },
+ {
+  "id": "K63",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong tác phẩm nào, C. Mác và Ph. Ăngghen đưa ra khẩu hiệu: “Vô sản tất cả các nước, đoàn kết lại”?",
+  "o": [
+   "Hệ tư tưởng Đức",
+   "Gia đình thần thánh",
+   "Luận cương về Phoiơbắc",
+   "Tuyên ngôn của Đảng Cộng sản"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 23)",
+  "e": "Tuyên ngôn của Đảng Cộng sản (1848) – văn kiện có tính cương lĩnh đầu tiên của chủ nghĩa Mác (giáo trình tr.33), kết thúc bằng khẩu hiệu này.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tuyên ngôn của Đảng Cộng sản”.",
+   "Sai: không khớp với luận điểm “Tuyên ngôn của Đảng Cộng sản”.",
+   "Sai: không khớp với luận điểm “Tuyên ngôn của Đảng Cộng sản”.",
+   "Đúng. Tuyên ngôn của Đảng Cộng sản (1848)."
+  ],
+  "k": "Tuyên ngôn của Đảng Cộng sản (1848).",
+  "law": "Các thời kỳ hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "K64",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong khoảng thời gian nào Mác - Ăngghen đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử trong tư tưởng triết học của họ?",
+  "o": [
+   "1844 - 1848",
+   "1848 - 1865",
+   "1865 - 1883",
+   "1883 - 1895"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 24)",
+  "e": "Thời kỳ 1844–1848: đề xuất những nguyên lý triết học duy vật biện chứng và duy vật lịch sử.",
+  "w": [
+   "Đúng. 1841–1844 quá độ · 1844–1848 đề xuất nguyên lý · 1848–1895 phát triển toàn diện.",
+   "Sai: không khớp với luận điểm “1844 - 1848”.",
+   "Sai: không khớp với luận điểm “1844 - 1848”.",
+   "Sai: không khớp với luận điểm “1844 - 1848”."
+  ],
+  "k": "1841–1844 quá độ · 1844–1848 đề xuất nguyên lý · 1848–1895 phát triển toàn diện.",
+  "law": "Các thời kỳ hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    29
+   ],
+   [
+    "SL1",
+    33
+   ]
+  ]
+ },
+ {
+  "id": "K65",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học Lênin ra đời khi có:",
+  "o": [
+   "Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa đế quốc",
+   "Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa phát xít",
+   "Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa cộng sản",
+   "Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa quốc gia"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 25)",
+  "e": "Giáo trình (tr.38): hoàn cảnh Lênin phát triển triết học Mác là chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa.",
+  "w": [
+   "Đúng. Lênin: thời kỳ chủ nghĩa đế quốc.",
+   "Sai: không khớp với luận điểm “Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa đế quốc”.",
+   "Sai: không khớp với luận điểm “Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa đế quốc”.",
+   "Sai: không khớp với luận điểm “Sự chuyển biến của chủ nghĩa tư bản thành chủ nghĩa đế quốc”."
+  ],
+  "k": "Lênin: thời kỳ chủ nghĩa đế quốc.",
+  "law": "Giai đoạn Lênin",
+  "ref": [
+   [
+    "GT",
+    38
+   ],
+   [
+    "SL1",
+    35
+   ]
+  ]
+ },
+ {
+  "id": "K66",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Vai trò của triết học Mác – Lênin là:",
+  "o": [
+   "Giúp con người nhận thức thế giới",
+   "Giúp con người cải tạo thế giới",
+   "Giúp con người chinh phục và sáng tạo ra thế giới",
+   "Giúp con người nhận thức và cải tạo thế giới"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 26)",
+  "e": "Triết học Mác – Lênin là thế giới quan, phương pháp luận cho cả nhận thức lẫn hoạt động thực tiễn cải tạo thế giới.",
+  "w": [
+   "Sai: không khớp với luận điểm “Giúp con người nhận thức và cải tạo thế giới”.",
+   "Sai: không khớp với luận điểm “Giúp con người nhận thức và cải tạo thế giới”.",
+   "Sai: không khớp với luận điểm “Giúp con người nhận thức và cải tạo thế giới”.",
+   "Đúng. Nhận thức VÀ cải tạo thế giới."
+  ],
+  "k": "Nhận thức VÀ cải tạo thế giới.",
+  "law": "Vai trò của triết học Mác – Lênin",
+  "ref": [
+   [
+    "GT",
+    48
+   ]
+  ]
+ },
+ {
+  "id": "K67",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Thời điểm Ăngghen gặp C. Mác ở Paris là:",
+  "o": [
+   "tháng 8 năm 1846",
+   "tháng 8 năm 1845",
+   "tháng 8 năm 1844",
+   "tháng 8 năm 1847"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 27)",
+  "e": "Giáo trình (tr.32): “tháng 8/1844, Ph. Ăngghen rời Manchester về Đức, rồi qua Pari và gặp C. Mác ở đó”.",
+  "w": [
+   "Sai: không khớp với luận điểm “tháng 8 năm 1844”.",
+   "Sai: không khớp với luận điểm “tháng 8 năm 1844”.",
+   "Đúng. Tháng 8/1844 – Mác và Ăngghen gặp nhau ở Pari.",
+   "Sai: không khớp với luận điểm “tháng 8 năm 1844”."
+  ],
+  "k": "Tháng 8/1844 – Mác và Ăngghen gặp nhau ở Pari.",
+  "law": "Các thời kỳ hình thành triết học Mác",
+  "ref": [
+   [
+    "GT",
+    32
+   ]
+  ]
+ },
+ {
+  "id": "K68",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nhà triết học nào khẳng định: “Triết học không treo lơ lửng bên ngoài thế giới, cũng như bộ óc không tồn tại bên ngoài con người”?",
+  "o": [
+   "Ăngghen",
+   "Mác",
+   "Hêghen",
+   "Lênin"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 28)",
+  "e": "Giáo trình (tr.10): “như C. Mác nói: ‘triết học không treo lơ lửng ở ngoài thế giới, cũng như bộ óc không tồn tại bên ngoài con người’”.",
+  "w": [
+   "Sai: không khớp với luận điểm “Mác”.",
+   "Đúng. C. Mác – “triết học không treo lơ lửng ngoài thế giới”.",
+   "Sai: không khớp với luận điểm “Mác”.",
+   "Sai: không khớp với luận điểm “Mác”."
+  ],
+  "k": "C. Mác – “triết học không treo lơ lửng ngoài thế giới”.",
+  "law": "Nguồn gốc xã hội của triết học",
+  "ref": [
+   [
+    "GT",
+    10
+   ]
+  ]
+ },
+ {
+  "id": "K69",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Triết học Mác – Lênin giúp định hướng và đưa ra các giải pháp tổng thể cho hoạt động của con người là nhờ vào:",
+  "o": [
+   "Chức năng nhận thức và chức năng thực tiễn",
+   "Chức năng giáo dục và chức năng thẩm mỹ",
+   "Chức năng nhận thức và chức năng thế giới quan",
+   "Chức năng thế giới quan và chức năng phương pháp luận"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 29)",
+  "e": "Giáo trình (tr.47): chức năng thế giới quan và chức năng phương pháp luận là hai chức năng cơ bản của triết học Mác – Lênin.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan và chức năng phương pháp luận”.",
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan và chức năng phương pháp luận”.",
+   "Sai: không khớp với luận điểm “Chức năng thế giới quan và chức năng phương pháp luận”.",
+   "Đúng. Hai chức năng cơ bản: thế giới quan và phương pháp luận."
+  ],
+  "k": "Hai chức năng cơ bản: thế giới quan và phương pháp luận.",
+  "law": "Chức năng của triết học Mác – Lênin",
+  "ref": [
+   [
+    "GT",
+    47
+   ],
+   [
+    "SL1",
+    41
+   ]
+  ]
+ },
+ {
+  "id": "K70",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Năm 1986, Đảng Cộng sản Việt Nam đã dựa trên cơ sở lý luận của triết học Mác – Lênin để:",
+  "o": [
+   "Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới kinh tế là trọng tâm",
+   "Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới văn hóa là trọng tâm",
+   "Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới chính trị là trọng tâm",
+   "Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới giáo dục là trọng tâm"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "Sách không kèm đáp án – đáp án xác định theo giáo trình 2021 (câu 30)",
+  "e": "Đại hội VI (1986) đề ra đường lối đổi mới toàn diện, lấy đổi mới kinh tế làm trọng tâm; giáo trình (tr.53–54) nêu đổi mới được mở đường bằng đổi mới tư duy lý luận và giải quyết quan hệ đổi mới kinh tế – đổi mới chính trị.",
+  "w": [
+   "Đúng. Đổi mới 1986: toàn diện, trọng tâm là đổi mới kinh tế.",
+   "Sai: không khớp với luận điểm “Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới kinh tế là trọng tâm”.",
+   "Sai: không khớp với luận điểm “Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới kinh tế là trọng tâm”.",
+   "Sai: không khớp với luận điểm “Hoạch định đường lối đổi mới toàn diện đất nước, trong đó đổi mới kinh tế là trọng tâm”."
+  ],
+  "k": "Đổi mới 1986: toàn diện, trọng tâm là đổi mới kinh tế.",
+  "law": "Vai trò của triết học Mác – Lênin trong đổi mới",
+  "ref": [
+   [
+    "GT",
+    53
+   ],
+   [
+    "GT",
+    54
+   ]
+  ],
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.53–54 có nói về đổi mới nhưng không nêu cụm “đổi mới kinh tế là trọng tâm”."
  }
 ]

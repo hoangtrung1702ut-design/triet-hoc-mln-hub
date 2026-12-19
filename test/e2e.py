@@ -324,6 +324,21 @@ def main():
         check('Không có lỗi console', not page.errors, '; '.join(page.errors))
         ctx.close()
 
+        print('Test 9d – 100 câu Tài liệu học tập ĐHBK (đã trộn vào ngân hàng theo chương)')
+        ctx, page = new_page(browser, 'guest', local=None, clock=True)
+        ready(page, BASE + '#exams')
+        tl = next(e for e in BANK['exams'] if e['id'] == 'tlht')
+        QB = {q['id']: q for q in BANK['questions']}
+        check('Bộ tlht có 100 câu, câu nào cũng thuộc chương 1–3 và là trắc nghiệm', len(tl['items']) == 100 and all(QB[i['id']]['ty'] == 'mcq' and QB[i['id']]['ch'] in (1, 2, 3) for i in tl['items']))
+        page.click('[data-exam="tlht"]'); page.wait_for_selector('.qtext')
+        check('Thi bộ tlht: 100 câu, câu 1 đúng nguyên văn', quiz_head(page) == 'Câu 1/100' and 'Triết học ra đời sớm ở các nước nào' in page.locator('.qtext').inner_text())
+        page.click('.pal button[data-go="3"]')
+        check('Câu 4 (trùng K20) hiện lời dẫn và chữ phương án của sách', page.locator('.qtext').inner_text().startswith('Đặc trưng của tri thức triết học có tính') and page.locator('button.op').last.inner_text().endswith('Hệ thống, toàn diện, sâu sắc'))
+        page.click('.pal button[data-go="69"]')
+        check('Câu 70 (L09 – trước chỉ có hỏi–đáp) nay có 4 phương án', page.locator('button.op').count() == 4 and 'Năng suất lao động xã hội' in page.locator('.opts').inner_text())
+        check('Không có lỗi console', not page.errors, '; '.join(page.errors))
+        ctx.close()
+
         print('Test 9c – Đề thi thật 1494 (50 phút) và Đề thi thử theo cấu trúc đề thật')
         ctx, page = new_page(browser, 'guest', local=None, clock=True)
         ready(page, BASE + '#exams')

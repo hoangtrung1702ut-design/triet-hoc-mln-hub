@@ -2,7 +2,7 @@
 
 Môn Triết học Mác – Lênin (SP1031) – ĐH Bách khoa, ĐHQG-HCM. Cập nhật: 19/12/2026.
 
-## 1. Tài liệu đã đọc (9)
+## 1. Tài liệu đã đọc (10)
 
 | Tài liệu | Cách đọc | Dùng để |
 |---|---|---|
@@ -14,6 +14,7 @@ Môn Triết học Mác – Lênin (SP1031) – ĐH Bách khoa, ĐHQG-HCM. Cập
 | Bài tập tổng hợp 40 câu (docx) | pandoc | đáp án LMS |
 | Bài LMS lớp CC06 (bản xem lại) | văn bản | đáp án LMS |
 | Quiz Chương 3 (P03, docx) | pandoc | 28 câu – chỉ có đáp án đúng |
+| Tài liệu học tập môn Triết học Mác – Lênin (ĐHBK, Nxb. ĐHQG TP.HCM 2021) – phần “Câu hỏi trắc nghiệm” tr.201–221 (21 ảnh chụp) | đọc ảnh, chép tay từng câu | 100 câu – không có đáp án |
 
 Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 
@@ -21,16 +22,16 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 
 | Chỉ số | Số lượng |
 |---|---|
-| Lượt câu hỏi trích xuất | 226 |
-| Câu trùng đã gộp | 87 |
-| **Câu hỏi duy nhất** | **139** |
-| Đã kiểm chứng | 132 |
-| Cần kiểm tra lại | 7 |
+| Lượt câu hỏi trích xuất | 326 |
+| Câu trùng đã gộp | 95 |
+| **Câu hỏi duy nhất** | **231** |
+| Đã kiểm chứng | 219 |
+| Cần kiểm tra lại | 12 |
 | Theo giáo trình cũ | 0 |
 
-**Theo loại:** Trắc nghiệm 4 phương án: 96 · Tự luận (dàn ý): 18 · Hỏi – đáp tự chấm: 25
+**Theo loại:** Trắc nghiệm 4 phương án: 191 · Tự luận (dàn ý): 18 · Hỏi – đáp tự chấm: 22
 
-**Theo mức độ:** Nhớ 65 · Hiểu 42 · Vận dụng 32
+**Theo mức độ:** Nhớ 126 · Hiểu 65 · Vận dụng 40
 
 ## 3. Cấu trúc đề thi thật (mã đề 1494)
 
@@ -52,56 +53,73 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 | Bài trắc nghiệm cá nhân LMS – lớp CC06 (HK261) | 40 | Bản xem lại có phản hồi “The correct answer is” cho cả 40 câu. Cùng bộ 40 câu với bài “Bài tập tổng hợp – 40 câu” nhưng khác thứ tự câu và phương án. 40/40 đáp án trùng khớp với ngân hàng. |
 | 28 câu hỏi – đáp Chương 3 (P03) | 28 | Nguồn chỉ có câu hỏi và đáp án đúng, KHÔNG có các phương án nhiễu A–D. Website không tự bịa phương án: các câu này được ôn theo dạng hỏi – đáp, người học nhớ lại đáp án rồi tự chấm. Riêng 3 câu (L08, L18, L24) trùng với đề thi 1494 nên đã có phương án trắc nghiệm. Đáp án đã đối chiếu giáo trình 2021 (Chương 3 không có slide). |
 | Câu hỏi ôn tập cuối chương (Giáo trình 2021) | 18 | 18 câu tự luận ở cuối 3 chương của giáo trình. Đáp án mẫu là dàn ý tóm tắt từ giáo trình, kèm số trang; người học tự chấm đạt/chưa đạt. |
+| 100 câu trắc nghiệm – Tài liệu học tập ĐHBK | 100 | Sách không kèm đáp án: đáp án được xác định theo giáo trình 2021, các câu chưa chắc chắn được gắn nhãn “Cần kiểm tra lại”. Các câu đã được trộn vào ngân hàng Chương 1 (26 câu mới), Chương 2 (30 câu mới), Chương 3 (36 câu mới); 5 câu trùng với các bộ khác, 3 câu trùng bộ P03 Chương 3. |
 
 ## 5. Theo chương và chủ đề
 
-### Chương 1. Khái luận về triết học và triết học Mác – Lênin – 44 câu (39 trắc nghiệm)
+### Chương 1. Khái luận về triết học và triết học Mác – Lênin – 70 câu (65 trắc nghiệm)
 
-- Sự ra đời và phát triển của triết học Mác – Lênin: 16
-- Vấn đề cơ bản của triết học: 10
-- Khái niệm, nguồn gốc và đối tượng của triết học: 9
-- Đối tượng, chức năng và vai trò của triết học Mác – Lênin: 5
-- Biện chứng và siêu hình: 4
+- Sự ra đời và phát triển của triết học Mác – Lênin: 21
+- Vấn đề cơ bản của triết học: 20
+- Khái niệm, nguồn gốc và đối tượng của triết học: 15
+- Đối tượng, chức năng và vai trò của triết học Mác – Lênin: 9
+- Biện chứng và siêu hình: 5
 
-### Chương 2. Chủ nghĩa duy vật biện chứng (vật chất và ý thức; phép biện chứng duy vật; lý luận nhận thức) – 50 câu (44 trắc nghiệm)
+### Chương 2. Chủ nghĩa duy vật biện chứng (vật chất và ý thức; phép biện chứng duy vật; lý luận nhận thức) – 80 câu (74 trắc nghiệm)
 
-- Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định): 8
-- Phạm trù và các cặp phạm trù cơ bản: 7
-- Ý thức: nguồn gốc, bản chất, kết cấu: 7
-- Vật chất và phương thức tồn tại của vật chất: 7
-- Hai nguyên lý của phép biện chứng duy vật: 6
-- Lý luận nhận thức: 5
-- Quy luật thống nhất và đấu tranh của các mặt đối lập: 4
-- Mối quan hệ giữa vật chất và ý thức: 3
-- Phép biện chứng duy vật – khái quát: 3
+- Lý luận nhận thức: 13
+- Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định): 11
+- Vật chất và phương thức tồn tại của vật chất: 11
+- Ý thức: nguồn gốc, bản chất, kết cấu: 10
+- Phạm trù và các cặp phạm trù cơ bản: 9
+- Hai nguyên lý của phép biện chứng duy vật: 9
+- Quy luật thống nhất và đấu tranh của các mặt đối lập: 7
+- Mối quan hệ giữa vật chất và ý thức: 5
+- Phép biện chứng duy vật – khái quát: 4
+- Biện chứng và siêu hình: 1
 
-### Chương 3. Chủ nghĩa duy vật lịch sử (hình thái KT–XH; giai cấp, dân tộc; nhà nước, cách mạng; ý thức xã hội; con người) – 45 câu (13 trắc nghiệm)
+### Chương 3. Chủ nghĩa duy vật lịch sử (hình thái KT–XH; giai cấp, dân tộc; nhà nước, cách mạng; ý thức xã hội; con người) – 81 câu (52 trắc nghiệm)
 
-- Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất: 13
-- Tồn tại xã hội và ý thức xã hội: 7
-- Hình thái kinh tế – xã hội: 5
-- Nhà nước: 5
-- Con người và vai trò của quần chúng nhân dân: 4
+- Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất: 25
+- Tồn tại xã hội và ý thức xã hội: 11
+- Hình thái kinh tế – xã hội: 8
+- Cơ sở hạ tầng và kiến trúc thượng tầng: 8
+- Nhà nước: 8
+- Giai cấp và đấu tranh giai cấp: 7
+- Con người và vai trò của quần chúng nhân dân: 6
+- Cách mạng xã hội: 5
 - Dân tộc: 3
-- Cơ sở hạ tầng và kiến trúc thượng tầng: 3
-- Giai cấp và đấu tranh giai cấp: 3
-- Cách mạng xã hội: 2
 
 ## 6. Danh sách cần kiểm tra thủ công
 
 | Mã | Nguồn | Lý do |
 |---|---|---|
-| K20 (Cần kiểm tra lại) | 30 câu trắc nghiệm Chương 1 câu 20 | Giáo trình (tr.12) viết: “tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới”. Không phương án nào trùng nguyên văn; đáp án C theo file 30 câu Chương 1 (không có trong bài LMS 40 câu để đối chiếu). Nên hỏi lại giảng viên. |
-| K28 (đáp án đúng – lưu ý) | 30 câu trắc nghiệm Chương 1 câu 28; Bài tập tổng hợp – 40 câu (LMS) câu 1; Bài trắc nghiệm cá nhân LMS – lớp CC06 (HK261) câu 4 | Đề ghi “cuối thế kỷ XIX đầu thế kỷ XX”; giáo trình (tr.27) nêu nhận định này khi nói về các phát minh khoa học tự nhiên làm tiền đề cho triết học Mác (nửa đầu thế kỷ XIX). Đáp án không thay đổi (trùng phản hồi LMS). |
-| B18 (đáp án đúng – lưu ý) | 30 câu trắc nghiệm Chương 2 câu 18 | Đề ghi “năm 1987” – đây là lỗi đánh máy của tài liệu; giáo trình (tr.57) và slide ghi năm 1897. Giữ nguyên văn đề, đáp án không đổi. |
+| K20 (Cần kiểm tra lại) | 30 câu trắc nghiệm Chương 1 câu 20; 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 4 | Giáo trình (tr.12) viết: “tri thức triết học mang tính hệ thống, lôgích và trừu tượng về thế giới”. Không phương án nào trùng nguyên văn; đáp án C theo file 30 câu Chương 1 (không có trong bài LMS 40 câu để đối chiếu). Nên hỏi lại giảng viên. |
+| K51 (Cần kiểm tra lại) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 8 | Sách không có đáp án; giáo trình chỉ nêu “khái niệm, phạm trù và quy luật”. D là phương án phù hợp nhất. |
 | B38 (Cần kiểm tra lại) | Đề thi cuối kỳ HK3/2023–2024 – Mã đề 1494 câu 2 | Giáo trình 2021 và slide không nêu trình tự “các giai đoạn” của mâu thuẫn. Đáp án C chọn theo lập luận từ giáo trình (đồng nhất bao hàm khác nhau, đối lập → đấu tranh → chuyển hóa). Đề không kèm đáp án – nên hỏi lại giảng viên. |
 | B44 (Cần kiểm tra lại) | Đề thi cuối kỳ HK3/2023–2024 – Mã đề 1494 câu 12 | Đề không kèm đáp án. Giáo trình (tr.112) giải thích sự thống nhất gồm “sự tương đồng, đồng nhất” (trong mặt đối lập này có yếu tố của mặt kia) – nên chọn D. Tuy nhiên câu “trong rủi có may” cũng có thể hiểu là chuyển hóa (A). Nên hỏi lại giảng viên. |
 | B49 (Cần kiểm tra lại) | Đề thi cuối kỳ HK3/2023–2024 – Mã đề 1494 câu 19 | Giáo trình 2021 không có câu nguyên văn “quan điểm phát triển phải kết hợp với quan điểm lịch sử – cụ thể”. Đáp án D chọn theo lập luận: giáo trình rút ra cùng lúc các nguyên tắc toàn diện, lịch sử – cụ thể, phát triển. Đề không kèm đáp án – nên hỏi lại giảng viên. |
+| B51 (Cần kiểm tra lại) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 16 | Sách không có đáp án; giáo trình không có câu nguyên văn. A là phương án bao quát nhất. |
+| B72 (Cần kiểm tra lại) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 54 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Câu trích dẫn không có trong giáo trình 2021; đáp án C (Lênin) theo cách dẫn phổ biến – nên kiểm tra lại với giảng viên. |
 | L07 (Cần kiểm tra lại) | 28 câu hỏi – đáp Chương 3 (P03) câu 7 | Mâu thuẫn giữa đáp án P03 (“Tư tưởng đạo đức”) và giáo trình tr.189 (câu này mô tả tâm lý xã hội: tình cảm, tâm trạng, truyền thống). Nguồn không có các phương án để đối chiếu – cần hỏi lại giảng viên. |
 | L15 (Cần kiểm tra lại) | 28 câu hỏi – đáp Chương 3 (P03) câu 15 | Đáp án P03 là “Bản chất của nhà nước”, nhưng giáo trình (tr.173–174) trình bày câu nói của Lênin trong mục “Nguồn gốc của nhà nước”. Nguồn không có các phương án – cần hỏi lại giảng viên. |
 | L23 (Cần kiểm tra lại) | 28 câu hỏi – đáp Chương 3 (P03) câu 23 | Đáp án P03 “Kinh nghiệm, tâm lý xã hội” khác với giáo trình tr.190 (định nghĩa này là của “ý thức xã hội thông thường”). Nguồn không có các phương án – cần hỏi lại giảng viên. |
+| L46 (Cần kiểm tra lại) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 53 | Sách không có đáp án; giáo trình chỉ nói đây là sự xuyên tạc, không gọi tên trường phái. Đáp án B chọn theo lập luận. |
+| L53 (Cần kiểm tra lại) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 69 | Sách không có đáp án. Đề dùng chữ “tiêu chuẩn khách quan” (giáo trình gắn với LLSX – thời đại kinh tế) nhưng hỏi “chế độ xã hội” (giáo trình gắn với QHSX). Chọn C theo đối tượng được hỏi; nên hỏi lại giảng viên. |
+| K28 (đáp án đúng – lưu ý) | 30 câu trắc nghiệm Chương 1 câu 28; Bài tập tổng hợp – 40 câu (LMS) câu 1; Bài trắc nghiệm cá nhân LMS – lớp CC06 (HK261) câu 4 | Đề ghi “cuối thế kỷ XIX đầu thế kỷ XX”; giáo trình (tr.27) nêu nhận định này khi nói về các phát minh khoa học tự nhiên làm tiền đề cho triết học Mác (nửa đầu thế kỷ XIX). Đáp án không thay đổi (trùng phản hồi LMS). |
+| B18 (đáp án đúng – lưu ý) | 30 câu trắc nghiệm Chương 2 câu 18 | Đề ghi “năm 1987” – đây là lỗi đánh máy của tài liệu; giáo trình (tr.57) và slide ghi năm 1897. Giữ nguyên văn đề, đáp án không đổi. |
+| K61 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 21 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình chỉ nói chung về phép biện chứng chất phác cổ đại; slide Chương 2 nhắc Hêraclít trong nhóm nhà duy vật cổ đại. |
+| K70 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 30 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.53–54 có nói về đổi mới nhưng không nêu cụm “đổi mới kinh tế là trọng tâm”. |
+| B71 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 52 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.23 trình bày các hình thức phép biện chứng nhưng không có câu nguyên văn này. |
+| B74 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 56 | Kiến thức bổ sung, không có trong slide: giáo trình 2021 không dùng thuật ngữ “kinh nghiệm chủ nghĩa”; slide Chương 2 (slide 104) nói về quán triệt quan điểm thực tiễn, khắc phục bệnh giáo điều. |
+| B78 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 60 | Kiến thức bổ sung, không có trong slide: giáo trình 2021 không nêu trực tiếp hậu quả của việc tuyệt đối hóa thực tiễn. |
+| B79 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 61 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình tr.116 nói phủ định biện chứng không phải phủ định sạch trơn nhưng không trích câu này của Lênin. |
 | L44 (đáp án đúng – lưu ý) | Đề thi cuối kỳ HK3/2023–2024 – Mã đề 1494 câu 40 | Kiến thức bổ sung, không có trong slide; giáo trình (tr.133) chỉ nêu công cụ lao động ngày nay được tin học hóa, tự động hóa. Trình tự thủ công → cơ giới hóa → điện khí hóa → tự động hóa là trình tự lịch sử các cuộc cách mạng công nghiệp. |
-| 25 câu Chương 3 (P03) còn lại | 28 câu hỏi – đáp Chương 3 | Nguồn không có phương án A–D nên ôn dạng hỏi – đáp tự chấm (không bịa phương án). |
+| L61 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 78 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình không nêu tên tổ chức này. |
+| L62 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 79 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình không có câu nguyên văn; đáp án suy từ định nghĩa CSHT, KTTT (tr.138). |
+| L66 (đáp án đúng – lưu ý) | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 83 | Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Giáo trình nói người lao động là chủ thể của LLSX nhưng không trích câu này. |
+| 22 câu Chương 3 (P03) còn lại | 28 câu hỏi – đáp Chương 3 | Nguồn không có phương án A–D nên ôn dạng hỏi – đáp tự chấm (không bịa phương án). |
+| Câu 99–100 Tài liệu học tập | ảnh tr.220–221 | Phương án C, D câu 99 và câu 100 nằm ở trang 221 – đã chép đủ từ ảnh bổ sung. |
 
 ## 7. Quy ước kiểm chứng
 

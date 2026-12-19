@@ -1,27 +1,27 @@
 {
  "files_read": 9,
- "sources": 7,
- "extracted": 226,
- "unique": 139,
- "dupes": 87,
+ "sources": 8,
+ "extracted": 326,
+ "unique": 231,
+ "dupes": 95,
  "per_ch": {
-  "1": 44,
-  "2": 50,
-  "3": 45
+  "1": 70,
+  "2": 80,
+  "3": 81
  },
  "per_ty": {
-  "mcq": 96,
+  "mcq": 191,
   "essay": 18,
-  "recall": 25
+  "recall": 22
  },
  "per_st": {
-  "v": 132,
-  "r": 7
+  "v": 219,
+  "r": 12
  },
  "per_d": {
-  "1": 65,
-  "2": 42,
-  "3": 32
+  "1": 126,
+  "2": 65,
+  "3": 40
  },
  "per_source": {
   "hk233": 40,
@@ -30,7 +30,8 @@
   "bt40": 40,
   "cc06": 40,
   "c3q28": 28,
-  "gtoq": 18
+  "gtoq": 18,
+  "tlht": 100
  },
- "multi_source": 44
+ "multi_source": 50
 }
