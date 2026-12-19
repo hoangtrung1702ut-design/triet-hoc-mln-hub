@@ -531,7 +531,8 @@
     "SL1",
     14
    ]
-  ]
+  ],
+  "lo": 1
  },
  {
   "id": "K16",
@@ -1249,5 +1250,340 @@
   "law": "Giáo trình Chương 1, mục II.3",
   "st": "v",
   "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "K36",
+  "ch": 1,
+  "tp": "Biện chứng và siêu hình",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Những nhà triết học xem xét sự vận động, phát triển của các sự vật, hiện tượng trong thế giới theo mối liên hệ tăng, giảm thuần túy về lượng là họ đang sử dụng phương pháp",
+  "o": [
+   "khách quan trong nhận thức tự nhiên",
+   "duy tâm trong nhận thức xã hội",
+   "biện chứng trong nhận thức sự vật",
+   "siêu hình trong nhận thức thế giới"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.22): phương pháp siêu hình nhận thức đối tượng ở trạng thái cô lập, tách rời, tĩnh tại; “thừa nhận sự biến đổi chỉ là sự biến đổi về số lượng, về các hiện tượng bề ngoài”. Xem xét sự vận động chỉ như tăng, giảm thuần túy về lượng là đặc trưng của phương pháp siêu hình.",
+  "w": [
+   "Sai: “khách quan” không phải tên một phương pháp tư duy đối lập với biện chứng.",
+   "Sai: duy tâm là lập trường giải quyết vấn đề cơ bản, không phải phương pháp xem xét tăng giảm về lượng.",
+   "Sai: phương pháp biện chứng thấy cả sự biến đổi về chất, sự phát triển.",
+   "Đúng: siêu hình – chỉ thấy biến đổi về lượng, bề ngoài."
+  ],
+  "k": "Siêu hình: cô lập, tĩnh tại, biến đổi chỉ về lượng · Biện chứng: liên hệ, vận động, phát triển.",
+  "law": "Phương pháp siêu hình",
+  "ref": [
+   [
+    "GT",
+    22
+   ],
+   [
+    "SL1",
+    24
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K37",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khoảng từ thế kỷ thứ VIII đến thế kỷ thứ VI trước công nguyên, con người với kỳ vọng đáp ứng nhu cầu hoạt động nhận thức và thực tiễn đã sáng tạo ra những luận thuyết chung nhất, có tính hệ thống nhằm phản ánh",
+  "o": [
+   "thế giới tự nhiên vô sinh, xã hội và tư duy của loài người",
+   "thế giới quan duy vật và phương pháp luận biện chứng",
+   "thế giới xung quanh và thế giới của chính con người",
+   "thế giới quan duy tâm và phương pháp luận siêu hình"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.8): con người “đã sáng tạo ra những luận thuyết chung nhất, có tính hệ thống, phản ánh thế giới xung quanh và thế giới của chính con người”. Triết học là dạng tri thức lý luận xuất hiện sớm nhất.",
+  "w": [
+   "Sai: không phải nguyên văn; “tự nhiên vô sinh” thu hẹp đối tượng.",
+   "Sai: thế giới quan duy vật – phương pháp biện chứng chỉ là một trường phái, không phải nội dung chung của triết học thời kỳ ra đời.",
+   "Đúng: thế giới xung quanh và thế giới của chính con người.",
+   "Sai: tương tự B – chỉ là một khuynh hướng."
+  ],
+  "k": "Triết học ra đời (thế kỷ VIII–VI TCN): luận thuyết chung nhất, có hệ thống về thế giới xung quanh và chính con người.",
+  "law": "Nguồn gốc của triết học",
+  "ref": [
+   [
+    "GT",
+    8
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K38",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Hegel - nhà triết học duy tâm cuối cùng trong triết học cổ điển Đức đã xây dựng phép biện chứng duy tâm với mong muốn nội dung triết học là",
+  "o": [
+   "khoa học của các khoa học",
+   "tư duy lý tính của nhân loại",
+   "hạt nhân của thế giới quan",
+   "quy luật chung về thế giới"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.14): “Triết học Hegel là học thuyết triết học cuối cùng thể hiện tham vọng” muốn triết học đóng vai trò là “khoa học của các khoa học”; slide Chương 1 ghi: Hêghen – “TH là khoa học của mọi khoa học”.",
+  "w": [
+   "Đúng: khoa học của các khoa học.",
+   "Sai: không phải cách giáo trình mô tả tham vọng của Hegel.",
+   "Sai: “hạt nhân của thế giới quan” là vai trò của triết học nói chung.",
+   "Sai: “quy luật chung” là đối tượng của triết học Mác."
+  ],
+  "k": "Hegel – tham vọng cuối cùng biến triết học thành “khoa học của các khoa học”.",
+  "law": "Đối tượng của triết học trong lịch sử (Hegel)",
+  "ref": [
+   [
+    "GT",
+    9
+   ],
+   [
+    "GT",
+    14
+   ],
+   [
+    "SL1",
+    9
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K39",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Do thiếu cơ sở lý luận khoa học về các vấn đề xã hội, cho nên tính chất chung trong quan điểm triết học xã hội của các nhà duy vật trước Mác là",
+  "o": [
+   "tầm thường hóa",
+   "triệt để tuyệt đối",
+   "không triệt để",
+   "duy kinh tế"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.36): chủ nghĩa duy vật trước Mác “thiếu tính triệt để, chỉ duy vật về tự nhiên”, còn duy tâm khi giải thích xã hội. Mác và Ăngghen “cải tạo triệt để chủ nghĩa duy vật” bằng chủ nghĩa duy vật lịch sử.",
+  "w": [
+   "Sai: “tầm thường hóa” chỉ khuynh hướng duy vật tầm thường, không phải tính chất chung.",
+   "Sai: ngược lại – họ không triệt để.",
+   "Đúng: không triệt để (duy vật về tự nhiên, duy tâm về xã hội).",
+   "Sai: “duy kinh tế” là sự xuyên tạc chủ nghĩa duy vật lịch sử."
+  ],
+  "k": "Duy vật trước Mác: duy vật về tự nhiên nhưng duy tâm về xã hội → không triệt để.",
+  "law": "Hạn chế của chủ nghĩa duy vật trước Mác",
+  "ref": [
+   [
+    "GT",
+    36
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K40",
+  "ch": 1,
+  "tp": "Khái niệm, nguồn gốc và đối tượng của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Triết học là dạng tri thức lý luận xuất hiện sớm nhất trong lịch sử các loại hình lý luận của tư duy nhân loại được xây dựng dựa trên hai nguồn gốc cơ bản là",
+  "o": [
+   "nguồn gốc tư duy và nguồn gốc tồn tại",
+   "nguồn gốc kinh tế và nguồn gốc văn hóa",
+   "nguồn gốc vật chất và nguồn gốc ý thức",
+   "nguồn gốc nhận thức và nguồn gốc xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.8): “Với tư cách là một hình thái ý thức xã hội, triết học có nguồn gốc nhận thức và nguồn gốc xã hội.”",
+  "w": [
+   "Sai: không phải cách phân loại nguồn gốc.",
+   "Sai: kinh tế, văn hóa chỉ là các yếu tố thuộc nguồn gốc xã hội.",
+   "Sai: vật chất – ý thức là cặp phạm trù của vấn đề cơ bản.",
+   "Đúng: nguồn gốc nhận thức và nguồn gốc xã hội."
+  ],
+  "k": "Hai nguồn gốc của triết học: nhận thức (tư duy trừu tượng phát triển) và xã hội (phân công lao động, giai cấp).",
+  "law": "Nguồn gốc của triết học",
+  "ref": [
+   [
+    "GT",
+    8
+   ],
+   [
+    "SL1",
+    4
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K41",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Đảng Cộng sản Việt Nam đã vận dụng triết học Mác – Lênin làm cơ sở lý luận và kim chỉ nam để xác định",
+  "o": [
+   "tính trừu tượng của con đường đi lên chủ nghĩa xã hội",
+   "tính không tưởng của con đường đi lên chủ nghĩa xã hội",
+   "tính chiết trung của con đường đi lên chủ nghĩa xã hội",
+   "tính đúng đắn của con đường đi lên chủ nghĩa xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.54): “Thế giới quan triết học Mác – Lênin đã giúp xác định tính đúng đắn của con đường đi lên chủ nghĩa xã hội.”",
+  "w": [
+   "Sai: con đường đi lên CNXH không “trừu tượng”.",
+   "Sai: chủ nghĩa Mác khẳng định CNXH là khoa học, không phải không tưởng.",
+   "Sai: chiết trung là lối tư duy bị phê phán.",
+   "Đúng: tính đúng đắn của con đường đi lên chủ nghĩa xã hội."
+  ],
+  "k": "Thế giới quan Mác – Lênin giúp xác định tính đúng đắn của con đường đi lên CNXH; phương pháp luận giúp giải quyết các mối quan hệ lớn.",
+  "law": "Vai trò của triết học Mác – Lênin ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    54
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "K42",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Phương pháp luận của triết học Mác - Lênin là cơ sở lý luận để có thể giải quyết một cách biện chứng mối quan hệ giữa",
+  "o": [
+   "thống nhất và đồng nhất của giai cấp vô sản với giai cấp tư sản",
+   "ưu tiên lợi ích cá nhân trước, sau đó mới bảo đảm lợi ích dân tộc",
+   "xây dựng lực lượng sản xuất tư nhân với quan hệ sản xuất hiện đại",
+   "phát triển kinh tế thị trường với xây dựng chủ nghĩa xã hội"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.54): dựa trên phương pháp luận của triết học Mác – Lênin, “chúng ta đã giải quyết tốt các mối quan hệ cơ bản của quá trình đổi mới như: mối quan hệ giữa kinh tế thị trường với chủ nghĩa xã hội; mối quan hệ giữa đổi mới kinh tế và đổi mới chính trị…”.",
+  "w": [
+   "Sai: “thống nhất và đồng nhất” vô sản với tư sản trái lập trường giai cấp.",
+   "Sai: đặt lợi ích cá nhân trên lợi ích dân tộc không phải là quan hệ được giải quyết biện chứng.",
+   "Sai: không phải mối quan hệ được giáo trình nêu.",
+   "Đúng: phát triển kinh tế thị trường với xây dựng chủ nghĩa xã hội."
+  ],
+  "k": "Các mối quan hệ lớn trong đổi mới: kinh tế thị trường – CNXH; đổi mới kinh tế – đổi mới chính trị…",
+  "law": "Vai trò phương pháp luận của triết học Mác – Lênin trong đổi mới",
+  "ref": [
+   [
+    "GT",
+    54
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "K43",
+  "ch": 1,
+  "tp": "Vấn đề cơ bản của triết học",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Giải quyết vấn đề cơ bản của triết học theo quan điểm: Vật chất có trước, ý thức có sau, vật chất quyết định ý thức. Quan điểm trên biểu hiện lập trường của",
+  "o": [
+   "chủ nghĩa duy vật",
+   "nhị nguyên luận",
+   "chủ nghĩa duy tâm",
+   "đa nguyên luận"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.18): những người cho rằng vật chất, giới tự nhiên là cái có trước và quyết định ý thức được gọi là các nhà duy vật.",
+  "w": [
+   "Đúng: chủ nghĩa duy vật.",
+   "Sai: nhị nguyên luận coi vật chất và ý thức là hai bản nguyên song song.",
+   "Sai: duy tâm coi ý thức có trước.",
+   "Sai: đa nguyên luận coi thế giới có nhiều bản nguyên."
+  ],
+  "k": "Vật chất có trước, quyết định ý thức → chủ nghĩa duy vật.",
+  "law": "Chủ nghĩa duy vật",
+  "ref": [
+   [
+    "GT",
+    18
+   ],
+   [
+    "SL1",
+    16
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "K44",
+  "ch": 1,
+  "tp": "Đối tượng, chức năng và vai trò của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Trong mọi hoạt động nhận thức và thực tiễn của con người rất cần những quan điểm triết học định hướng, nhưng nếu tuyệt đối hóa vai trò của chúng sẽ dẫn đến sai lầm là rơi vào",
+  "o": [
+   "chủ nghĩa duy vật",
+   "chủ nghĩa giáo điều",
+   "chủ nghĩa duy tâm",
+   "chủ nghĩa kinh nghiệm"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.51): “sẽ là sai lầm nếu… tuyệt đối hóa vai trò của triết học”, coi triết học là “chìa khóa vạn năng”; thiên hướng đó “không tránh khỏi dẫn đến những sai lầm giáo điều do áp dụng một cách máy móc những nguyên lý, những quy luật chung”.",
+  "w": [
+   "Sai: chủ nghĩa duy vật không phải là sai lầm.",
+   "Đúng: chủ nghĩa giáo điều.",
+   "Sai: duy tâm là lập trường bản thể luận, không phải hệ quả của việc tuyệt đối hóa lý luận.",
+   "Sai: chủ nghĩa kinh nghiệm là tuyệt đối hóa kinh nghiệm, coi nhẹ lý luận – ngược lại."
+  ],
+  "k": "Tuyệt đối hóa lý luận → giáo điều; tuyệt đối hóa kinh nghiệm → chủ nghĩa kinh nghiệm.",
+  "law": "Không tuyệt đối hóa vai trò của triết học",
+  "ref": [
+   [
+    "GT",
+    51
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
  }
 ]

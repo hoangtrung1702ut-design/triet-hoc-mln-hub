@@ -4,7 +4,7 @@ Website ôn tập môn Triết học Mác – Lênin – Trường ĐH Bách kho
 
 **Website:** https://hoangtrung1702ut-design.github.io/triet-hoc-mln-hub/
 
-- **Ngân hàng câu hỏi:** 106 câu duy nhất (146 lượt trích từ 5 nguồn) – 60 trắc nghiệm, 28 hỏi – đáp tự chấm (Chương 3, nguồn không có phương án nhiễu), 18 tự luận từ “Câu hỏi ôn tập” của giáo trình 2021. Chi tiết: `INVENTORY.md`.
+- **Ngân hàng câu hỏi:** 139 câu duy nhất (226 lượt trích từ 7 nguồn, gồm đề thi cuối kỳ HK3/2023–2024 mã đề 1494) – 96 trắc nghiệm, 25 hỏi – đáp tự chấm, 18 tự luận; có chức năng “Đề thi thử” sinh đề theo đúng cấu trúc đề thật (40 câu · 50 phút · 10/17/13 câu theo chương). Chi tiết: `INVENTORY.md`.
 - **Hosting:** GitHub Pages; workflow `.github/workflows/pages.yml` đưa thư mục `site/` lên mỗi khi có thay đổi trên nhánh `main`. Nếu một lần chạy báo lỗi tạm thời (ví dụ “No artifacts named github-pages”), vào tab **Actions** → chọn lần chạy → **Re-run all jobs**.
 - **Tài khoản & tiến độ:** dùng chung dự án Supabase `pldc-learning-hub` (bạn bè dùng một tài khoản cho cả hai website). Tiến độ Triết lưu ở bảng riêng `public.progress_mln` (RLS: mỗi người chỉ đọc/ghi dòng của mình), trên trình duyệt lưu ở khóa `mln.v1` – không đụng bảng `public.progress` và khóa `pldc.v1` của PLDC.
 - `site/config.js` chỉ chứa URL và khóa **anon** (công khai). Không có khóa service_role trong kho.
@@ -46,7 +46,7 @@ INVENTORY.md         báo cáo kiểm kê
 
 ```bash
 pip install playwright && playwright install chromium
-python3 test/e2e.py        # 63 kiểm tra; sửa executable_path nếu không dùng /usr/bin/google-chrome
+python3 test/e2e.py        # 70 kiểm tra; sửa executable_path nếu không dùng /usr/bin/google-chrome
 ```
 
 Bao gồm: tiếp tục lượt dở ở câu tự luận, tải lại trang, chuyển chương (hộp xác nhận), sổ tay câu sai (đúng 2 lần liên tiếp thì rời sổ tay), luyện đề (thứ tự gốc, bảng câu, đồng hồ đếm ngược, nộp bài, khóa sau nộp, hết giờ tự nộp), đồng bộ số liệu các trang, làm toàn bộ 106 câu trong một lượt, phiên hỏng/ID lạ, mất kết nối máy chủ, lỗi tải ngân hàng, bộ hỏi – đáp Chương 3, tìm kiếm không dấu, màn hình 390px.

@@ -152,13 +152,11 @@
   "id": "L08",
   "ch": 3,
   "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 1,
-  "q": "Chủ nghĩa duy vật lịch sử khẳng định: cơ sở tồn tại và phát triển của xã hội loài người là:",
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử về sự sản xuất xã hội: Cơ sở tồn tại và phát triển của xã hội loài người là",
   "st": "v",
-  "srcAns": "B. Sản xuất và tái sản xuất ra đời sống hiện thực (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: B. Sản xuất và tái sản xuất ra đời sống hiện thực\n\nĐối chiếu giáo trình: Giáo trình (tr.131): quá trình sản xuất trong xã hội loài người “chính là sự sản xuất xã hội – sản xuất và tái sản xuất ra đời sống hiện thực”.",
+  "srcAns": "A (đề 1494 – theo giáo trình); P03: B. Sản xuất và tái sản xuất ra đời sống hiện thực",
   "e": "Để tồn tại, con người phải sản xuất. Sản xuất xã hội (sản xuất và tái sản xuất đời sống hiện thực) là cơ sở của sự tồn tại và phát triển xã hội; trong đó sản xuất vật chất giữ vai trò nền tảng.",
   "k": "Cơ sở tồn tại và phát triển của xã hội: sản xuất và tái sản xuất ra đời sống hiện thực (trước hết là sản xuất vật chất).",
   "law": "Sản xuất vật chất là cơ sở tồn tại và phát triển xã hội",
@@ -167,7 +165,22 @@
     "GT",
     131
    ]
-  ]
+  ],
+  "o": [
+   "sản xuất và tái sản xuất ra đời sống hiện thực",
+   "sản xuất ra tư liệu tiêu dùng cho xã hội",
+   "chế tạo ra tư liệu sinh hoạt cho xã hội",
+   "sáng tạo ra các giá trị tư tưởng, tinh thần"
+  ],
+  "a": 0,
+  "w": [
+   "Đúng: sản xuất và tái sản xuất ra đời sống hiện thực.",
+   "Sai: tư liệu tiêu dùng chỉ là một bộ phận của sản xuất vật chất.",
+   "Sai: tư liệu sinh hoạt chỉ là một bộ phận.",
+   "Sai: sản xuất tinh thần chỉ là một phương diện."
+  ],
+  "lo": 1,
+  "nt": "Phương án A–D lấy từ đề thi 1494; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03."
  },
  {
   "id": "L09",
@@ -380,13 +393,11 @@
   "id": "L18",
   "ch": 3,
   "tp": "Tồn tại xã hội và ý thức xã hội",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 2,
-  "q": "Trong các yếu tố cơ bản của tồn tại xã hội: yếu tố tạo thành toàn bộ sinh hoạt vật chất của xã hội là:",
+  "q": "Theo chủ nghĩa duy vật lịch sử yếu tố tạo thành toàn bộ sinh hoạt vật chất của xã hội là",
   "st": "v",
-  "srcAns": "A. Phương thức sản xuất vật chất (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: A. Phương thức sản xuất vật chất\n\nĐối chiếu giáo trình: Giáo trình (tr.188): tồn tại xã hội là toàn bộ sinh hoạt vật chất và điều kiện sinh hoạt vật chất của xã hội, gồm phương thức sản xuất vật chất, điều kiện tự nhiên – hoàn cảnh địa lý, dân số và mật độ dân số…; trong đó phương thức sản xuất vật chất là yếu tố cơ bản nhất.",
+  "srcAns": "B (đề 1494 – theo giáo trình); P03: A. Phương thức sản xuất vật chất",
   "e": "Phương thức sản xuất vật chất (thống nhất LLSX và QHSX) là yếu tố cơ bản nhất của tồn tại xã hội, quyết định toàn bộ sinh hoạt vật chất của xã hội.",
   "k": "Tồn tại xã hội: phương thức sản xuất (cơ bản nhất) + điều kiện tự nhiên + dân số.",
   "law": "Tồn tại xã hội và các yếu tố của nó",
@@ -395,7 +406,22 @@
     "GT",
     188
    ]
-  ]
+  ],
+  "o": [
+   "điều kiện tự nhiên xã hội",
+   "phương thức sản xuất vật chất",
+   "nguồn tài nguyên thiên nhiên",
+   "dân số và kết cấu dân số"
+  ],
+  "a": 1,
+  "w": [
+   "Sai: điều kiện tự nhiên là một yếu tố của tồn tại xã hội nhưng không phải yếu tố cơ bản nhất.",
+   "Đúng: phương thức sản xuất vật chất.",
+   "Sai: tài nguyên thiên nhiên thuộc điều kiện tự nhiên.",
+   "Sai: dân số là một yếu tố, không quyết định."
+  ],
+  "lo": 1,
+  "nt": "Phương án A–D lấy từ đề thi 1494; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03."
  },
  {
   "id": "L19",
@@ -507,13 +533,11 @@
   "id": "L24",
   "ch": 3,
   "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
-  "ty": "essay",
-  "fmt": "recall",
+  "ty": "mcq",
   "d": 2,
-  "q": "Khi nghiên cứu về lực lượng sản xuất hiện đại, các nhà triết học duy vật cho rằng: yếu tố có khả năng vượt trước và thâm nhập vào tất cả các yếu tố của sản xuất chính là:",
+  "q": "Khi nghiên cứu về lực lượng sản xuất hiện đại, các nhà triết học duy vật cho rằng yếu tố có khả năng vượt trước và thâm nhập vào tất cả các yếu tố của sản xuất chính là",
   "st": "v",
-  "srcAns": "D. Khoa học (tài liệu P03 – không kèm các phương án khác)",
-  "model": "Đáp án theo tài liệu: D. Khoa học\n\nĐối chiếu giáo trình: Giáo trình (tr.134): khoa học có khả năng phát triển “vượt trước” và thâm nhập vào tất cả các yếu tố của sản xuất, trở thành mắt khâu bên trong của quá trình sản xuất; tri thức khoa học trở thành lực lượng sản xuất trực tiếp.",
+  "srcAns": "C (đề 1494 – theo giáo trình); P03: D. Khoa học",
   "e": "Trong lực lượng sản xuất hiện đại, khoa học không chỉ là tri thức mà kết tinh vào người lao động, công cụ, công nghệ, quản lý – trở thành lực lượng sản xuất trực tiếp.",
   "k": "Khoa học có khả năng “vượt trước”, thâm nhập mọi yếu tố sản xuất, trở thành lực lượng sản xuất trực tiếp.",
   "law": "Khoa học trong lực lượng sản xuất hiện đại",
@@ -522,7 +546,22 @@
     "GT",
     134
    ]
-  ]
+  ],
+  "o": [
+   "kỹ nghệ",
+   "kỹ thuật",
+   "khoa học",
+   "công nghệ"
+  ],
+  "a": 2,
+  "w": [
+   "Sai: kỹ nghệ không phải thuật ngữ của giáo trình.",
+   "Sai: kỹ thuật là ứng dụng của khoa học.",
+   "Đúng: khoa học (“vượt trước” và thâm nhập vào mọi yếu tố sản xuất).",
+   "Sai: công nghệ là hình thức vật chất hóa của khoa học."
+  ],
+  "lo": 1,
+  "nt": "Phương án A–D lấy từ đề thi 1494; nguồn P03 chỉ có đáp án nên ở bộ P03 câu này hiển thị theo lời dẫn của P03."
  },
  {
   "id": "L25",
@@ -876,5 +915,352 @@
   "law": "Giáo trình Chương 3, mục IV",
   "st": "v",
   "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "L36",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử về vai trò của sản xuất vật chất: ________ làm cho con người vừa tách khỏi tự nhiên, vừa cải tạo tự nhiên, đồng thời sáng tạo ra các giá trị vật chất và tinh thần. Hãy điền vào chỗ trống",
+  "o": [
+   "Ngôn ngữ",
+   "Đạo đức",
+   "Lao động",
+   "Khoa học"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.132): “nhờ lao động sản xuất mà con người vừa tách khỏi tự nhiên, vừa hòa nhập với tự nhiên, cải tạo tự nhiên, sáng tạo ra mọi giá trị vật chất và tinh thần”.",
+  "w": [
+   "Sai: ngôn ngữ ra đời từ lao động, là phương tiện giao tiếp.",
+   "Sai: đạo đức là hình thái ý thức xã hội.",
+   "Đúng: lao động.",
+   "Sai: khoa học là sản phẩm của lao động trí óc."
+  ],
+  "k": "Lao động sản xuất: con người tách khỏi tự nhiên, cải tạo tự nhiên, sáng tạo giá trị vật chất và tinh thần.",
+  "law": "Vai trò của lao động sản xuất",
+  "ref": [
+   [
+    "GT",
+    132
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L37",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khi xem xét tiến trình phát triển của xã hội, các nhà triết học duy vật lịch sử cho rằng: Một trong những quy luật cơ bản nhất quyết định sự vận động và phát triển xã hội là",
+  "o": [
+   "quy luật quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng",
+   "quy luật thống nhất và đấu tranh giữa các mặt đối lập trong một sự vật",
+   "quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất",
+   "quy luật từ sự thay đổi về lượng dẫn đến sự thay đổi về chất và ngược lại"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.135): quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất “là quy luật cơ bản nhất của sự vận động và phát triển xã hội”.",
+  "w": [
+   "Sai: quy luật CSHT – KTTT cũng là quy luật của xã hội nhưng giáo trình không gọi là cơ bản nhất.",
+   "Sai: quy luật mâu thuẫn là quy luật chung của phép biện chứng, không riêng của xã hội.",
+   "Đúng: QHSX phù hợp với trình độ phát triển của LLSX.",
+   "Sai: quy luật lượng – chất là quy luật chung của phép biện chứng."
+  ],
+  "k": "Quy luật cơ bản nhất của xã hội: QHSX phù hợp với trình độ phát triển của LLSX.",
+  "law": "Quy luật QHSX phù hợp với trình độ LLSX",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L38",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử về mối quan hệ biện chứng giữa lực lượng sản xuất và quan hệ sản xuất: Quan hệ sản xuất phải phù hợp với",
+  "o": [
+   "tiến độ phát triển của kiến trúc thượng tầng",
+   "tốc độ, nhịp điệu phát triển của cơ sở hạ tầng",
+   "trình độ phát triển của lực lượng sản xuất",
+   "mức độ phát triển của lực lượng sản xuất"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Tên đầy đủ của quy luật là “quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất”. Chú ý chữ “trình độ”, không phải “mức độ”.",
+  "w": [
+   "Sai: kiến trúc thượng tầng thuộc quan hệ CSHT – KTTT.",
+   "Sai: cơ sở hạ tầng chính là tổng thể các QHSX.",
+   "Đúng: trình độ phát triển của LLSX.",
+   "Sai: “mức độ” không phải thuật ngữ của quy luật (bẫy chữ)."
+  ],
+  "k": "Nhớ chính xác: “phù hợp với TRÌNH ĐỘ phát triển của lực lượng sản xuất”.",
+  "law": "Quy luật QHSX phù hợp với trình độ LLSX",
+  "ref": [
+   [
+    "GT",
+    135
+   ],
+   [
+    "GT",
+    136
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L39",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khi bàn về hình thái ý thức xã hội tồn tại sớm nhất trong lịch sử nhân loại, Ăngghen cho rằng: “Xét cho đến cùng, mọi học thuyết về ________ đã có từ trước đến nay đều là sản phẩm của tình hình kinh tế của xã hội lúc bấy giờ”. Điền cụm từ thích hợp vào chỗ trống",
+  "o": [
+   "khoa học",
+   "chính trị",
+   "đạo đức",
+   "xã hội"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.193) trích Ph. Ăngghen: “xét cho đến cùng, mọi học thuyết về đạo đức đã có từ trước đến nay đều là sản phẩm của tình hình kinh tế của xã hội lúc bấy giờ”.",
+  "w": [
+   "Sai: khoa học không phải cụm từ trong câu trích.",
+   "Sai: chính trị không phải cụm từ trong câu trích.",
+   "Đúng: đạo đức.",
+   "Sai: “xã hội” không phải cụm từ trong câu trích."
+  ],
+  "k": "Ăngghen: mọi học thuyết về đạo đức là sản phẩm của tình hình kinh tế của xã hội lúc bấy giờ.",
+  "law": "Ý thức đạo đức",
+  "ref": [
+   [
+    "GT",
+    193
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L45",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật lịch sử, trong kết cấu của lực lượng sản xuất, yếu tố vật chất đóng vai trò “trung gian” giữa người lao động và đối tượng lao động trong quá trình sản xuất là",
+  "o": [
+   "phương thức lao động",
+   "lực lượng lao động",
+   "công cụ lao động",
+   "tư liệu lao động"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.133): “Công cụ lao động là yếu tố vật chất ‘trung gian’, ‘truyền dẫn’ giữa người lao động và đối tượng lao động trong tiến hành sản xuất.” Công cụ lao động là yếu tố động nhất, cách mạng nhất của LLSX.",
+  "w": [
+   "Sai: “phương thức lao động” không phải yếu tố của LLSX.",
+   "Sai: lực lượng lao động là con người.",
+   "Đúng: công cụ lao động.",
+   "Bẫy: tư liệu lao động rộng hơn (gồm công cụ và phương tiện lao động); giáo trình gọi CÔNG CỤ lao động là yếu tố “trung gian”."
+  ],
+  "k": "Công cụ lao động: yếu tố “trung gian, truyền dẫn”, động nhất, cách mạng nhất của LLSX.",
+  "law": "Kết cấu lực lượng sản xuất – công cụ lao động",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L40",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Khi nghiên cứu về sự vận động, phát triển của hai mặt trong một phương thức sản xuất, các nhà triết học duy vật lịch sử cho rằng: quan hệ sản xuất là hình thức xã hội của quá trình sản xuất vật chất, có tính",
+  "o": [
+   "ổn định tương đối",
+   "biến đổi phong phú",
+   "ổn định tuyệt đối",
+   "biến đổi đa dạng"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.136): quan hệ sản xuất là hình thức xã hội của quá trình sản xuất, “có tính ổn định tương đối”, trong khi lực lượng sản xuất là nội dung vật chất, thường xuyên biến đổi.",
+  "w": [
+   "Đúng: ổn định tương đối.",
+   "Sai: biến đổi thường xuyên là đặc điểm của LLSX.",
+   "Sai: không có gì ổn định tuyệt đối.",
+   "Sai: tương tự B."
+  ],
+  "k": "LLSX: nội dung, biến đổi nhanh · QHSX: hình thức xã hội, ổn định tương đối.",
+  "law": "Quan hệ sản xuất",
+  "ref": [
+   [
+    "GT",
+    136
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L41",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Kế thừa những quan điểm của triết học Mác - Lênin về phương thức sản xuất, các nhà mácxít cho rằng: Bản chất của cách mạng khoa học kĩ thuật hiện đại là",
+  "o": [
+   "cải biến về chất các lực lượng sản xuất trên cơ sở biến khoa học thành lực lượng sản xuất trực tiếp",
+   "xây dựng nền kinh tế tri thức gắn với lực lượng sản xuất phát triển ở trình độ công nghiệp hóa",
+   "tạo ra bước nhảy vọt về chất trong quá trình sản xuất vật chất, trao đổi sản phẩm và tiêu dùng",
+   "làm tăng năng suất lao động trong lĩnh vực công nghiệp, nông nghiệp, dịch vụ và xuất nhập khẩu"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.134): trong cách mạng khoa học và công nghệ hiện đại, “khoa học đã trở thành lực lượng sản xuất trực tiếp”, là nguyên nhân của mọi biến đổi trong lực lượng sản xuất. Vì vậy bản chất của cuộc cách mạng là cải biến về chất LLSX trên cơ sở biến khoa học thành LLSX trực tiếp.",
+  "w": [
+   "Đúng: cải biến về chất LLSX trên cơ sở biến khoa học thành LLSX trực tiếp.",
+   "Sai: kinh tế tri thức là hệ quả, không phải bản chất.",
+   "Sai: không nói tới vai trò của khoa học – điểm cốt lõi.",
+   "Sai: tăng năng suất là kết quả."
+  ],
+  "k": "Bản chất cách mạng khoa học – công nghệ: khoa học trở thành lực lượng sản xuất trực tiếp.",
+  "law": "Khoa học trở thành lực lượng sản xuất trực tiếp",
+  "ref": [
+   [
+    "GT",
+    134
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "L42",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Ý nghĩa phương pháp luận rút ra từ quy luật biện chứng giữa lực lượng sản xuất và quan hệ sản xuất là: Trong thực tiễn, muốn phát triển kinh tế phải bắt đầu từ phát triển",
+  "o": [
+   "lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động",
+   "tồn tại xã hội, trước hết là phát triển phương thức sản xuất và công cụ lao động",
+   "quan hệ sản xuất, trước hết là quan hệ sở hữu tư nhân về tư liệu sản xuất cơ bản",
+   "cơ sở hạ tầng, trước hết là phát triển quan hệ sản xuất thống trị và khoa học"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.137): “Trong thực tiễn, muốn phát triển kinh tế phải bắt đầu từ phát triển lực lượng sản xuất, trước hết là phát triển lực lượng lao động và công cụ lao động.”",
+  "w": [
+   "Đúng: nguyên văn giáo trình.",
+   "Sai: “tồn tại xã hội” là khái niệm rộng, không phải điểm bắt đầu.",
+   "Sai: không bắt đầu từ QHSX, càng không phải sở hữu tư nhân.",
+   "Sai: cơ sở hạ tầng là tổng thể QHSX."
+  ],
+  "k": "Phát triển kinh tế bắt đầu từ LLSX, trước hết là người lao động và công cụ lao động.",
+  "law": "Ý nghĩa phương pháp luận của quy luật LLSX – QHSX",
+  "ref": [
+   [
+    "GT",
+    137
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "L43",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Trong các mặt của quan hệ sản xuất, quan hệ nào là “chất xúc tác” kinh tế, thúc đẩy tốc độ, nhịp điệu sản xuất của toàn bộ đời sống kinh tế xã hội?",
+  "o": [
+   "Quan hệ về sở hữu tư liệu sản xuất",
+   "Quan hệ về tổ chức quản lý sản xuất",
+   "Quan hệ về hoạt động sản xuất vật chất",
+   "Quan hệ về phân phối sản phẩm lao động"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.135): quan hệ về phân phối sản phẩm lao động “là ‘chất xúc tác’ kinh tế thúc đẩy tốc độ, nhịp điệu sản xuất, làm năng động hóa toàn bộ đời sống kinh tế – xã hội”.",
+  "w": [
+   "Sai: quan hệ sở hữu là quan hệ xuất phát, cơ bản, quyết định.",
+   "Sai: quan hệ tổ chức quản lý quyết định quy mô, tốc độ, hiệu quả sản xuất.",
+   "Sai: không phải một mặt của QHSX.",
+   "Đúng: quan hệ phân phối."
+  ],
+  "k": "QHSX gồm: sở hữu (quyết định) – tổ chức quản lý – phân phối (“chất xúc tác”).",
+  "law": "Quan hệ phân phối",
+  "ref": [
+   [
+    "GT",
+    135
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "L44",
+  "ch": 3,
+  "tp": "Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Sắp xếp theo thứ tự trình độ phát triển của lực lượng sản xuất từ thấp đến cao.",
+  "o": [
+   "Thủ công - điện khí hóa - cơ giới hóa - công nghệ thông tin và tự động hóa",
+   "Thủ công - cơ giới hóa - điện khí hóa - tự động hóa và công nghệ thông tin",
+   "Tự động hóa - công nghệ thông tin - thủ công - cơ giới hóa và điện khí hóa",
+   "Cơ giới hóa - điện khí hóa - thủ công - tự động hóa và công nghệ thông tin"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Lực lượng sản xuất phát triển từ lao động thủ công → cơ giới hóa (máy hơi nước) → điện khí hóa (điện năng) → tự động hóa và công nghệ thông tin.",
+  "w": [
+   "Sai: điện khí hóa không đi trước cơ giới hóa.",
+   "Đúng: thủ công – cơ giới hóa – điện khí hóa – tự động hóa và CNTT.",
+   "Sai: đảo ngược trình tự.",
+   "Sai: thủ công không thể đứng sau cơ giới hóa."
+  ],
+  "k": "Thủ công → cơ giới hóa → điện khí hóa → tự động hóa, CNTT.",
+  "law": "Trình độ phát triển của lực lượng sản xuất",
+  "ref": [
+   [
+    "GT",
+    133
+   ]
+  ],
+  "lo": 1,
+  "nt": "Kiến thức bổ sung, không có trong slide; giáo trình (tr.133) chỉ nêu công cụ lao động ngày nay được tin học hóa, tự động hóa. Trình tự thủ công → cơ giới hóa → điện khí hóa → tự động hóa là trình tự lịch sử các cuộc cách mạng công nghiệp."
  }
 ]

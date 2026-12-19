@@ -41,7 +41,8 @@
     "SL2",
     66
    ]
-  ]
+  ],
+  "lo": 1
  },
  {
   "id": "B02",
@@ -225,7 +226,8 @@
     "SL2",
     78
    ]
-  ]
+  ],
+  "lo": 1
  },
  {
   "id": "B07",
@@ -712,7 +714,8 @@
     "SL2",
     50
    ]
-  ]
+  ],
+  "lo": 1
  },
  {
   "id": "B20",
@@ -1419,5 +1422,598 @@
   "law": "Giáo trình Chương 2, mục III",
   "st": "v",
   "e": "Câu hỏi ôn tập cuối chương của giáo trình. Đáp án mẫu dưới đây là dàn ý các luận điểm chính, tóm tắt từ giáo trình (số trang ghi kèm). Khi làm bài cần trình bày khái niệm → nội dung → ý nghĩa phương pháp luận → liên hệ thực tiễn."
+ },
+ {
+  "id": "B37",
+  "ch": 2,
+  "tp": "Vật chất và phương thức tồn tại của vật chất",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Các nhà triết học theo phương pháp biện chứng duy vật khẳng định : Mọi sự vật, hiện tượng đều",
+  "o": [
+   "phát triển đi lên theo đường thẳng tắp",
+   "tồn tại trong trạng thái vận động, biến đổi",
+   "vận động đi lên, không bao giờ bị thụt lùi",
+   "nằm ngoài khuynh hướng chung là phát triển"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Phép biện chứng duy vật khẳng định vận động là phương thức tồn tại của vật chất: mọi sự vật, hiện tượng đều tồn tại trong trạng thái vận động, biến đổi. Phát triển là khuynh hướng chung nhưng diễn ra quanh co, có thể có bước thụt lùi tạm thời.",
+  "w": [
+   "Sai: phát triển không theo đường thẳng mà theo đường xoáy ốc, quanh co.",
+   "Đúng: mọi sự vật tồn tại trong vận động, biến đổi.",
+   "Sai: phát triển có thể có bước thụt lùi tạm thời.",
+   "Sai: phát triển là khuynh hướng chung của thế giới."
+  ],
+  "k": "Vận động là phương thức tồn tại của vật chất; phát triển là khuynh hướng chung, quanh co, xoáy ốc.",
+  "law": "Vận động là phương thức tồn tại của vật chất",
+  "ref": [
+   [
+    "GT",
+    62
+   ],
+   [
+    "SL2",
+    13
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "B38",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo quy luật thống nhất và đấu tranh giữa các mặt đối lập, trong một mâu thuẫn biện chứng, hai mặt đối lập vận động và phát triển qua những giai đoạn nào để sự vật cũ mất đi, sự vật mới ra đời?",
+  "o": [
+   "Khác biệt – đấu tranh – chuyển hóa – thống nhất",
+   "Khác biệt – xung đột – đấu tranh – chuyển hóa",
+   "Thống nhất – khác biệt – đấu tranh – chuyển hóa",
+   "Xung đột – đấu tranh – thống nhất – chuyển hóa"
+  ],
+  "a": 2,
+  "st": "r",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình (cần kiểm tra lại)",
+  "e": "Giáo trình (tr.111–112): giữa các mặt đối lập có sự thống nhất, đồng nhất; “trong đồng nhất đã bao hàm sự khác nhau, đối lập”; đấu tranh giữa các mặt đối lập dẫn tới chuyển hóa, sự vật cũ mất đi, sự vật mới ra đời. Trình tự phù hợp nhất: thống nhất (đồng nhất) → khác biệt → đấu tranh → chuyển hóa.",
+  "w": [
+   "Sai: “thống nhất” không thể là giai đoạn cuối, sau chuyển hóa.",
+   "Sai theo lập luận: bỏ qua giai đoạn thống nhất ban đầu; “xung đột” và “đấu tranh” trùng ý.",
+   "Đúng (theo lập luận từ giáo trình): thống nhất – khác biệt – đấu tranh – chuyển hóa.",
+   "Sai: xung đột không thể đứng trước thống nhất."
+  ],
+  "k": "Thống nhất (đồng nhất) bao hàm khác nhau → đối lập, đấu tranh → chuyển hóa: cái cũ mất đi, cái mới ra đời.",
+  "law": "Quá trình phát triển của mâu thuẫn",
+  "ref": [
+   [
+    "GT",
+    111
+   ],
+   [
+    "GT",
+    112
+   ],
+   [
+    "SL2",
+    76
+   ],
+   [
+    "SL2",
+    79
+   ]
+  ],
+  "lo": 1,
+  "nt": "Giáo trình 2021 và slide không nêu trình tự “các giai đoạn” của mâu thuẫn. Đáp án C chọn theo lập luận từ giáo trình (đồng nhất bao hàm khác nhau, đối lập → đấu tranh → chuyển hóa). Đề không kèm đáp án – nên hỏi lại giảng viên."
+ },
+ {
+  "id": "B39",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Trong hoạt động nhận thức và thực tiễn của mình, khi con người phủ nhận tính khách quan, cường điệu vai trò nhân tố chủ quan là họ đang bảo vệ",
+  "o": [
+   "chủ nghĩa duy ý chí và hành động bất chấp khách quan",
+   "chủ nghĩa duy vật và hành động theo quy luật vật chất",
+   "chủ nghĩa duy cảm, hành động theo nhận thức cảm tính",
+   "chủ nghĩa duy tâm và hành động theo quy luật tâm linh"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.83): nếu phủ nhận tính khách quan, tuyệt đối hóa nhân tố chủ quan thì sẽ rơi vào chủ nghĩa chủ quan, duy tâm, “bệnh chủ quan duy ý chí”. Nguyên tắc đúng: tôn trọng khách quan, phát huy năng động chủ quan.",
+  "w": [
+   "Đúng: chủ nghĩa duy ý chí, hành động bất chấp khách quan.",
+   "Sai: chủ nghĩa duy vật biện chứng tôn trọng tính khách quan.",
+   "Sai: “duy cảm” không phải sai lầm được nói tới.",
+   "Sai: không phải “quy luật tâm linh”."
+  ],
+  "k": "Phủ nhận khách quan, cường điệu chủ quan → bệnh chủ quan duy ý chí.",
+  "law": "Ý nghĩa phương pháp luận của quan hệ vật chất – ý thức",
+  "ref": [
+   [
+    "GT",
+    83
+   ],
+   [
+    "SL2",
+    42
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B40",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Trong mọi hoạt động của con người, khi thực hành nguyên lý về mối liên hệ phổ biến cần phải chống lại quan điểm",
+  "o": [
+   "lịch sử - cụ thể",
+   "gắn lý luận với thực tiễn",
+   "phiến diện, siêu hình",
+   "biện chứng, khách quan"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Nguyên lý về mối liên hệ phổ biến là cơ sở của quan điểm toàn diện; giáo trình (tr.90) yêu cầu đối lập với quan điểm phiến diện, một chiều, chỉ thấy mặt này mà không thấy mặt khác (siêu hình), cũng như chủ nghĩa chiết trung, ngụy biện.",
+  "w": [
+   "Sai: lịch sử – cụ thể là quan điểm đúng, cũng rút ra từ nguyên lý liên hệ phổ biến.",
+   "Sai: gắn lý luận với thực tiễn là nguyên tắc đúng.",
+   "Đúng: phải chống quan điểm phiến diện, siêu hình.",
+   "Sai: biện chứng, khách quan là quan điểm cần giữ."
+  ],
+  "k": "Liên hệ phổ biến → quan điểm toàn diện, lịch sử – cụ thể; chống phiến diện, chiết trung, ngụy biện.",
+  "law": "Quan điểm toàn diện",
+  "ref": [
+   [
+    "GT",
+    89
+   ],
+   [
+    "GT",
+    90
+   ],
+   [
+    "SL2",
+    51
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B41",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Đặc tính căn bản để phân biệt trình độ phản ánh ý thức của con người với trình độ phản ánh tâm lý của động vật là",
+  "o": [
+   "tính sao chép, lặp lại thông tin từ thế hệ này sang thế hệ khác",
+   "tính bản năng, di truyền do bộ gen của con người quyết định",
+   "tính tích cực, sáng tạo gắn bó chặt chẽ với thực tiễn xã hội",
+   "tính kết nối, kế thừa từ gia đình, nhà trường và xã hội"
+  ],
+  "a": 2,
+  "st": "v",
+  "srcAns": "C – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.74): “Ý thức có đặc tính tích cực, sáng tạo, gắn bó chặt chẽ với thực tiễn xã hội.” Đây là đặc tính căn bản phân biệt trình độ phản ánh ý thức người với trình độ phản ánh tâm lý của động vật.",
+  "w": [
+   "Sai: sao chép thông tin là phản ánh thụ động, không phải ý thức.",
+   "Sai: bản năng, di truyền là đặc điểm của phản ánh tâm lý động vật.",
+   "Đúng: tính tích cực, sáng tạo gắn bó với thực tiễn xã hội.",
+   "Sai: kế thừa xã hội là điều kiện, không phải đặc tính căn bản phân biệt."
+  ],
+  "k": "Ý thức người: phản ánh tích cực, sáng tạo, gắn với thực tiễn xã hội – khác tâm lý động vật (bản năng).",
+  "law": "Bản chất của ý thức",
+  "ref": [
+   [
+    "GT",
+    74
+   ],
+   [
+    "SL2",
+    35
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "B42",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo quan điểm của chủ nghĩa duy vật biện chứng: Yếu tố nào quan trọng nhất xác định nội dung và phương thức tồn tại của ý thức của con người?",
+  "o": [
+   "Tri thức",
+   "Niềm tin",
+   "Tình cảm",
+   "Ý chí"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.75): tri thức là nhân tố cơ bản, cốt lõi của ý thức; C. Mác: “phương thức tồn tại của ý thức và của một cái gì đó đối với ý thức là tri thức”.",
+  "w": [
+   "Đúng: tri thức.",
+   "Sai: niềm tin chỉ là một thành tố.",
+   "Sai: tình cảm là thành tố, không quyết định nội dung, phương thức tồn tại.",
+   "Sai: ý chí là thành tố, không phải cốt lõi."
+  ],
+  "k": "Tri thức – nhân tố cơ bản, cốt lõi; là phương thức tồn tại của ý thức.",
+  "law": "Kết cấu của ý thức – tri thức",
+  "ref": [
+   [
+    "GT",
+    75
+   ],
+   [
+    "SL2",
+    36
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "B43",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Quan điểm nào trong triết học Mác – Lênin đã trở thành cơ sở lý luận của nguyên lý mối liên hệ phổ biến?",
+  "o": [
+   "Tính tồn tại chủ quan của các sự vật",
+   "Tính thống nhất vật chất của thế giới",
+   "Tính biệt lập tách rời của các sự vật",
+   "Tính tồn tại khách quan của thế giới"
+  ],
+  "a": 1,
+  "st": "v",
+  "srcAns": "B – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.88): “chính tính thống nhất vật chất của thế giới là cơ sở cho mọi liên hệ”; “cơ sở của sự tồn tại đa dạng các mối liên hệ là tính thống nhất vật chất của thế giới”.",
+  "w": [
+   "Sai: “tồn tại chủ quan” trái quan điểm duy vật.",
+   "Đúng: tính thống nhất vật chất của thế giới.",
+   "Sai: biệt lập, tách rời là quan điểm siêu hình.",
+   "Sai: tính khách quan là thuộc tính của liên hệ, chưa phải cơ sở lý luận của nguyên lý."
+  ],
+  "k": "Cơ sở của mối liên hệ phổ biến: tính thống nhất vật chất của thế giới.",
+  "law": "Cơ sở của mối liên hệ phổ biến",
+  "ref": [
+   [
+    "GT",
+    88
+   ]
+  ],
+  "lo": 1
+ },
+ {
+  "id": "B44",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Các câu tục ngữ: Trong âm có dương; Trong họa có phúc; Trong rủi có may. Theo phép biện chứng duy vật các câu tục ngữ trên phản ánh nội dung nào trong quy luật mâu thuẫn?",
+  "o": [
+   "Trong sự thống nhất có sự chuyển hóa của các mặt đối lập",
+   "Trong sự đấu tranh có sự chuyển hóa của các mặt đối lập",
+   "Trong sự đấu tranh có sự đồng nhất của các mặt đối lập",
+   "Trong sự thống nhất có sự đồng nhất của các mặt đối lập"
+  ],
+  "a": 3,
+  "st": "r",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình (cần kiểm tra lại)",
+  "e": "Giáo trình (tr.112): thống nhất giữa các mặt đối lập thể hiện: nương tựa vào nhau; tác động ngang nhau; và “giữa các mặt đối lập có sự tương đồng, đồng nhất do trong các mặt đối lập còn tồn tại những yếu tố giống nhau”. Các câu “trong âm có dương, trong họa có phúc” diễn tả trong mặt này chứa yếu tố của mặt kia – tức là sự đồng nhất nằm trong sự thống nhất.",
+  "w": [
+   "Có thể bị nhầm: chuyển hóa là kết quả của đấu tranh, không phải nội dung chính của các câu “trong… có…”.",
+   "Sai: các câu tục ngữ không nói về đấu tranh.",
+   "Sai: đồng nhất thuộc về sự thống nhất, không thuộc đấu tranh.",
+   "Đúng (theo giáo trình): trong sự thống nhất có sự đồng nhất của các mặt đối lập."
+  ],
+  "k": "Thống nhất của các mặt đối lập: nương tựa nhau, cân bằng nhau, có yếu tố đồng nhất.",
+  "law": "Thống nhất và đồng nhất của các mặt đối lập",
+  "ref": [
+   [
+    "GT",
+    112
+   ],
+   [
+    "SL2",
+    76
+   ]
+  ],
+  "lo": 2,
+  "nt": "Đề không kèm đáp án. Giáo trình (tr.112) giải thích sự thống nhất gồm “sự tương đồng, đồng nhất” (trong mặt đối lập này có yếu tố của mặt kia) – nên chọn D. Tuy nhiên câu “trong rủi có may” cũng có thể hiểu là chuyển hóa (A). Nên hỏi lại giảng viên.",
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B45",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Lịch sử phát triển của loài người từ chế độ xã hội công xã nguyên thủy lên chế độ xã hội chiếm hữu nô lệ. Theo phép biện chứng duy vật nội dung trên phản ánh khái niệm nào?",
+  "o": [
+   "Phủ định biện chứng",
+   "Phủ định của phủ định",
+   "Phủ định siêu hình",
+   "Tích lũy lượng trong độ"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.114): phủ định biện chứng là phủ định làm tiền đề, tạo điều kiện cho sự phát triển, có tính khách quan và kế thừa. Chuyển từ công xã nguyên thủy lên chiếm hữu nô lệ là một lần phủ định biện chứng (chưa phải chu kỳ phủ định của phủ định).",
+  "w": [
+   "Đúng: phủ định biện chứng.",
+   "Sai: phủ định của phủ định cần ít nhất hai lần phủ định tạo thành chu kỳ.",
+   "Sai: phủ định siêu hình là phủ định sạch trơn, do bên ngoài.",
+   "Sai: tích lũy lượng trong độ chưa làm thay đổi chất."
+  ],
+  "k": "Một lần thay thế cái cũ bằng cái mới tiến bộ, có kế thừa = phủ định biện chứng.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    114
+   ],
+   [
+    "SL2",
+    84
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B46",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Câu tục ngữ: “Có công mài sắt, có ngày nên kim”. Theo phép biện chứng duy vật câu tục ngữ trên phản ánh nội dung của",
+  "o": [
+   "quy luật lượng – chất",
+   "quy luật mâu thuẫn",
+   "quy luật đồng nhất",
+   "quy luật phủ định"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "“Có công mài sắt” là tích lũy dần về lượng; “có ngày nên kim” là bước nhảy làm thay đổi về chất. Giáo trình (tr.110): phải biết tích lũy về lượng để có biến đổi về chất.",
+  "w": [
+   "Đúng: quy luật lượng – chất.",
+   "Sai: không nói về các mặt đối lập.",
+   "Sai: “quy luật đồng nhất” thuộc logic hình thức.",
+   "Sai: không nói về sự thay thế cái cũ bằng cái mới có kế thừa."
+  ],
+  "k": "Tích lũy đủ lượng → bước nhảy → chất mới.",
+  "law": "Quy luật lượng – chất",
+  "ref": [
+   [
+    "GT",
+    108
+   ],
+   [
+    "GT",
+    110
+   ],
+   [
+    "SL2",
+    73
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B47",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Làm sạch hạt lúa trước khi ngâm ủ bằng cách ngâm hạt trong nước muối 15% trong thời gian 5-10 phút, loại bỏ hạt lép lửng và lẫn tạp. Sau đó, cho vào bao ngâm trong nước sạch 30 giờ. Rửa bằng nước sạch, để ráo nước, ủ trong 24 giờ đảm bảo hạt vừa nhú mầm. Theo quy luật phủ định của phủ định: Khi chuẩn bị hạt lúa theo các điều kiện trình bày trên và đạt được kết quả hạt lúa nhú mầm là phản ánh nội dung của khái niệm nào?",
+  "o": [
+   "Khái niệm phủ định biện chứng",
+   "Khái niệm phủ định nói chung",
+   "Khái niệm phủ định siêu hình",
+   "Khái niệm phủ định của phủ định"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Hạt lúa nảy mầm là sự phủ định tự thân, khách quan (do mâu thuẫn bên trong hạt, trong điều kiện thích hợp), có kế thừa và tạo tiền đề cho phát triển → phủ định biện chứng. Phủ định của phủ định đòi hỏi chu kỳ nhiều lần phủ định (hạt → cây → hạt mới).",
+  "w": [
+   "Đúng: khái niệm phủ định biện chứng.",
+   "Sai: “phủ định nói chung” chưa nói lên tính kế thừa, tạo tiền đề phát triển.",
+   "Sai: phủ định siêu hình là phủ định sạch trơn, chấm dứt phát triển.",
+   "Sai: hạt nhú mầm mới là một lần phủ định, chưa hoàn thành chu kỳ."
+  ],
+  "k": "Hạt nảy mầm = một lần phủ định biện chứng; hạt → cây → nhiều hạt = phủ định của phủ định.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    114
+   ],
+   [
+    "GT",
+    115
+   ],
+   [
+    "SL2",
+    84
+   ],
+   [
+    "SL2",
+    86
+   ]
+  ],
+  "lo": 1,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B48",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Đảng Cộng sản Việt Nam đã vận dụng nội dung nào trong phép biện chứng duy vật để đưa ra chủ trương xóa bỏ nền kinh tế kế hoạch hóa, tập trung, bao cấp bằng nền kinh tế thị trường theo định hướng xã hội chủ nghĩa ?",
+  "o": [
+   "Phủ định siêu hình",
+   "Phủ định của phủ định",
+   "Phủ định khách quan",
+   "Phủ định biện chứng"
+  ],
+  "a": 3,
+  "st": "v",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Xóa bỏ cơ chế kế hoạch hóa tập trung, bao cấp để xây dựng kinh tế thị trường định hướng XHCN là sự phủ định có kế thừa (giữ vai trò quản lý của Nhà nước, định hướng XHCN), tạo tiền đề phát triển → phủ định biện chứng.",
+  "w": [
+   "Sai: phủ định siêu hình là phủ định sạch trơn, không kế thừa.",
+   "Sai: phủ định của phủ định là cả một chu kỳ phát triển.",
+   "Sai: “phủ định khách quan” chỉ là một tính chất, không phải khái niệm được hỏi.",
+   "Đúng: phủ định biện chứng."
+  ],
+  "k": "Đổi mới cơ chế kinh tế: phủ định có kế thừa, không phủ định sạch trơn.",
+  "law": "Phủ định biện chứng – vận dụng ở Việt Nam",
+  "ref": [
+   [
+    "GT",
+    114
+   ],
+   [
+    "GT",
+    116
+   ]
+  ],
+  "lo": 2,
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B49",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Từ ý nghĩa phương pháp luận của nguyên lý về sự phát triển, bài học rút ra cho con người trong quá trình giải quyết các vấn đề của đời sống xã hội là vận dụng quan điểm phát triển phải kết hợp với quan điểm",
+  "o": [
+   "khách quan - đa dạng",
+   "vận động – đa dạng",
+   "toàn diện - cụ thể",
+   "lịch sử - cụ thể"
+  ],
+  "a": 3,
+  "st": "r",
+  "srcAns": "D – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình (cần kiểm tra lại)",
+  "e": "Quan điểm phát triển yêu cầu nhận thức đối tượng trong sự vận động, thấy được các giai đoạn khác nhau của sự phát triển; mỗi giai đoạn trong điều kiện, hoàn cảnh cụ thể đòi hỏi cách giải quyết khác nhau – vì vậy cần kết hợp với quan điểm lịch sử – cụ thể.",
+  "w": [
+   "Sai: “khách quan – đa dạng” không phải tên một quan điểm phương pháp luận.",
+   "Sai: “vận động – đa dạng” không phải quan điểm phương pháp luận.",
+   "Sai: “toàn diện – cụ thể” ghép sai tên hai quan điểm.",
+   "Đúng (theo lập luận): lịch sử – cụ thể."
+  ],
+  "k": "Ba nguyên tắc phương pháp luận cơ bản: toàn diện, lịch sử – cụ thể, phát triển – luôn vận dụng kết hợp.",
+  "law": "Quan điểm phát triển",
+  "ref": [
+   [
+    "GT",
+    89
+   ],
+   [
+    "GT",
+    93
+   ],
+   [
+    "SL2",
+    55
+   ]
+  ],
+  "lo": 2,
+  "nt": "Giáo trình 2021 không có câu nguyên văn “quan điểm phát triển phải kết hợp với quan điểm lịch sử – cụ thể”. Đáp án D chọn theo lập luận: giáo trình rút ra cùng lúc các nguyên tắc toàn diện, lịch sử – cụ thể, phát triển. Đề không kèm đáp án – nên hỏi lại giảng viên.",
+  "s": [
+   "Xác định nguyên lý/quy luật/phạm trù liên quan.",
+   "Đối chiếu tình huống với nội dung lý luận.",
+   "Loại các phương án trái với lý luận.",
+   "Rút ra ý nghĩa phương pháp luận."
+  ]
+ },
+ {
+  "id": "B50",
+  "ch": 2,
+  "tp": "Ý thức: nguồn gốc, bản chất, kết cấu",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Nghiên cứu về nguồn gốc tự nhiên của ý thức, chủ nghĩa duy vật biện chứng khẳng định ý thức chỉ là thuộc tính của",
+  "o": [
+   "một dạng vật chất sống, có tổ chức cao nhất là bộ óc người",
+   "mọi dạng vật chất trong lĩnh vực tự nhiên, xã hội và tư duy",
+   "nhiều dạng vật chất thuộc thế giới thực vật và động vật",
+   "các loại động vật có hệ thần kinh trung ương và con người"
+  ],
+  "a": 0,
+  "st": "v",
+  "srcAns": "A – đề 1494 không kèm đáp án; đáp án xác định theo giáo trình",
+  "e": "Giáo trình (tr.70): ý thức chỉ là thuộc tính của vật chất, “nhưng không phải của mọi dạng vật chất, mà là thuộc tính của một dạng vật chất sống có tổ chức cao nhất là bộ óc người”.",
+  "w": [
+   "Đúng: một dạng vật chất sống có tổ chức cao nhất là bộ óc người.",
+   "Sai: phản ánh là thuộc tính của mọi dạng vật chất, còn ý thức thì không.",
+   "Sai: thực vật, động vật chỉ có các hình thức phản ánh thấp hơn.",
+   "Sai: động vật bậc cao chỉ có phản ánh tâm lý, không có ý thức."
+  ],
+  "k": "Ý thức là thuộc tính của bộ óc người – dạng vật chất có tổ chức cao nhất.",
+  "law": "Nguồn gốc tự nhiên của ý thức",
+  "ref": [
+   [
+    "GT",
+    70
+   ],
+   [
+    "SL2",
+    22
+   ]
+  ],
+  "lo": 1
  }
 ]
