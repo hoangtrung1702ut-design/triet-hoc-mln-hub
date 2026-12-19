@@ -330,6 +330,7 @@ def main():
         tl = next(e for e in BANK['exams'] if e['id'] == 'tlht')
         QB = {q['id']: q for q in BANK['questions']}
         check('Bộ tlht có 100 câu, câu nào cũng thuộc chương 1–3 và là trắc nghiệm', len(tl['items']) == 100 and all(QB[i['id']]['ty'] == 'mcq' and QB[i['id']]['ch'] in (1, 2, 3) for i in tl['items']))
+        page.click('#shufx')
         page.click('[data-exam="tlht"]'); page.wait_for_selector('.qtext')
         check('Thi bộ tlht: 100 câu, câu 1 đúng nguyên văn', quiz_head(page) == 'Câu 1/100' and 'Triết học ra đời sớm ở các nước nào' in page.locator('.qtext').inner_text())
         page.click('.pal button[data-go="3"]')
@@ -344,7 +345,7 @@ def main():
         GEN = BANK.get('gen', [])
         nsrc1 = sum(1 for q in BANK['questions'] if q['ch'] == 1)
         ngen1 = sum(1 for q in GEN if q['ch'] == 1)
-        check('Có câu tự tạo, mã riêng TK/TB/TL, không lẫn vào ngân hàng có nguồn', len(GEN) >= 90 and all(q['id'][:2] in ('TK', 'TB', 'TL') and q.get('gen') for q in GEN) and not any(q.get('gen') for q in BANK['questions']))
+        check('Có câu tự tạo, mã riêng TK/TB/TL, không lẫn vào ngân hàng có nguồn', len(GEN) >= 100 and all(q['id'][:2] in ('TK', 'TB', 'TL') and q.get('gen') for q in GEN) and not any(q.get('gen') for q in BANK['questions']))
         ready(page, BASE + '#chapter-1')
         check('Mặc định (không tick): Chương 1 chỉ gồm câu có nguồn', page.locator('#cnt').get_attribute('max') == str(nsrc1) and not page.locator('#mix').is_checked())
         page.click('#mix'); page.wait_for_timeout(300)
@@ -368,9 +369,36 @@ def main():
         check('Không có lỗi console', not page.errors, '; '.join(page.errors))
         ctx.close()
 
+        print('Test 9f – Đảo phương án ở mỗi lượt làm mới, xem lại lượt cũ giữ nguyên')
+        ctx, page = new_page(browser, 'guest', local=None, clock=True)
+        ready(page, BASE + '#exams')
+        check('Mặc định bật đảo phương án', page.locator('#shufx').is_checked())
+        def opts():
+            return [page.locator('.qtext').inner_text()] + [b.get_attribute('data-o') for b in page.locator('button.op').all()]
+        def run_all():
+            seq = []
+            for k in range(40):
+                page.click(f'.pal button[data-go="{k}"]'); seq.append(opts())
+            return seq
+        page.click('[data-exam="hk233"]'); page.wait_for_selector('.qtext')
+        a1 = run_all()
+        page.reload(); page.wait_for_selector('.qtext')
+        check('Tải lại giữa lượt: thứ tự phương án giữ nguyên', run_all() == a1)
+        page.click('button.op >> nth=0'); page.click('#submit2'); page.click('.dlg [data-yes]'); page.wait_for_selector('text=Kết quả:')
+        page.click('#review'); page.wait_for_selector('.qtext')
+        check('Xem lại sau khi nộp: thứ tự phương án như lúc làm', run_all() == a1)
+        ready(page, BASE + '#exams'); page.click('[data-exam="hk233"]'); page.wait_for_selector('.qtext')
+        a2 = run_all()
+        ex = next(e for e in BANK['exams'] if e['id'] == 'hk233')
+        orig = [[str(i) for i in (it['perm'] or range(len(QM[it['id']]['o'])))] for it in ex['items']]
+        check('Lượt làm mới: thứ tự phương án khác lượt trước và khác thứ tự gốc của đề', a2 != a1 and sum(x[1:] != o for x, o in zip(a2, orig)) >= 20)
+        check('Không có lỗi console', not page.errors, '; '.join(page.errors))
+        ctx.close()
+
         print('Test 9c – Đề thi thật 1494 (50 phút) và Đề thi thử theo cấu trúc đề thật')
         ctx, page = new_page(browser, 'guest', local=None, clock=True)
         ready(page, BASE + '#exams')
+        page.click('#shufx')  # tắt đảo phương án để kiểm tra đúng thứ tự gốc của đề
         page.click('[data-exam="hk233"]'); page.wait_for_selector('.qtext')
         ex = next(e for e in BANK['exams'] if e['id'] == 'hk233')
         check('Đề 1494: 40 câu, đồng hồ 50:00, câu 1 đúng nguyên văn', quiz_head(page) == 'Câu 1/40' and page.locator('#timer').inner_text() in ('50:00', '49:59') and 'Mọi sự vật, hiện tượng' in page.locator('.qtext').inner_text())

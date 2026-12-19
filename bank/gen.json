@@ -3291,5 +3291,471 @@
     190
    ]
   ]
+ },
+ {
+  "id": "TB42",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Cách mạng Tháng Tám năm 1945 làm thay đổi căn bản toàn bộ chế độ chính trị – xã hội ở nước ta. Xét theo quy mô, đây là:",
+  "o": [
+   "Bước nhảy cục bộ",
+   "Sự tích lũy về lượng",
+   "Sự thay đổi trong giới hạn độ",
+   "Bước nhảy toàn bộ"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.110): căn cứ quy mô và nhịp độ có bước nhảy toàn bộ và cục bộ; bước nhảy toàn bộ làm cho tất cả các mặt, bộ phận, yếu tố của sự vật thay đổi. Ví dụ Cách mạng Tháng Tám là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bước nhảy toàn bộ”.",
+   "Sai: không khớp với luận điểm “Bước nhảy toàn bộ”.",
+   "Sai: không khớp với luận điểm “Bước nhảy toàn bộ”.",
+   "Đúng. Thay đổi tất cả các mặt → bước nhảy toàn bộ."
+  ],
+  "k": "Thay đổi tất cả các mặt → bước nhảy toàn bộ.",
+  "law": "Các hình thức bước nhảy",
+  "ref": [
+   [
+    "GT",
+    110
+   ]
+  ]
+ },
+ {
+  "id": "TB43",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Bước nhảy chỉ làm thay đổi một số mặt, một số yếu tố, một số bộ phận của sự vật được gọi là:",
+  "o": [
+   "Bước nhảy toàn bộ",
+   "Điểm nút",
+   "Bước nhảy đột biến",
+   "Bước nhảy cục bộ"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.110): bước nhảy cục bộ chỉ làm thay đổi một số mặt, một số yếu tố của sự vật, hiện tượng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Bước nhảy cục bộ”.",
+   "Sai: không khớp với luận điểm “Bước nhảy cục bộ”.",
+   "Sai: không khớp với luận điểm “Bước nhảy cục bộ”.",
+   "Đúng. Một số mặt thay đổi → bước nhảy cục bộ."
+  ],
+  "k": "Một số mặt thay đổi → bước nhảy cục bộ.",
+  "law": "Các hình thức bước nhảy",
+  "ref": [
+   [
+    "GT",
+    110
+   ]
+  ]
+ },
+ {
+  "id": "TB44",
+  "ch": 2,
+  "tp": "Lý luận nhận thức",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Theo lý luận nhận thức Mác – Lênin, con người nhận thức chân lý tuyệt đối bằng cách:",
+  "o": [
+   "Thông qua một loạt các chân lý tương đối",
+   "Phủ nhận hoàn toàn các chân lý tương đối",
+   "Dựa vào trực giác thần bí",
+   "Đạt ngay chân lý tuyệt đối một cách trọn vẹn"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.127): con người không thể đạt chân lý tuyệt đối một cách trọn vẹn; nhận thức chân lý tuyệt đối phải thông qua một loạt các chân lý tương đối.",
+  "w": [
+   "Đúng. Chân lý tuyệt đối = tổng các chân lý tương đối.",
+   "Sai: không khớp với luận điểm “Thông qua một loạt các chân lý tương đối”.",
+   "Sai: không khớp với luận điểm “Thông qua một loạt các chân lý tương đối”.",
+   "Sai: không khớp với luận điểm “Thông qua một loạt các chân lý tương đối”."
+  ],
+  "k": "Chân lý tuyệt đối = tổng các chân lý tương đối.",
+  "law": "Chân lý tương đối và tuyệt đối",
+  "ref": [
+   [
+    "GT",
+    127
+   ]
+  ]
+ },
+ {
+  "id": "TL36",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Ph. Ăngghen khẳng định: trên một ý nghĩa cao nhất, “…… đã sáng tạo ra bản thân con người”.",
+  "o": [
+   "tự nhiên",
+   "lao động",
+   "tư duy",
+   "ngôn ngữ"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.132): Ăngghen khẳng định “lao động đã sáng tạo ra bản thân con người”; nhờ lao động sản xuất con người vừa tách khỏi tự nhiên vừa cải tạo tự nhiên.",
+  "w": [
+   "Sai: không khớp với luận điểm “lao động”.",
+   "Đúng. “Lao động đã sáng tạo ra bản thân con người.”",
+   "Sai: không khớp với luận điểm “lao động”.",
+   "Sai: không khớp với luận điểm “lao động”."
+  ],
+  "k": "“Lao động đã sáng tạo ra bản thân con người.”",
+  "law": "Vai trò của lao động",
+  "ref": [
+   [
+    "GT",
+    132
+   ]
+  ]
+ },
+ {
+  "id": "TL37",
+  "ch": 3,
+  "tp": "Con người và vai trò của quần chúng nhân dân",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo chủ nghĩa Mác – Lênin, con người vừa là sản phẩm của lịch sử, vừa là:",
+  "o": [
+   "Công cụ của số phận",
+   "Sản phẩm của ý niệm tuyệt đối",
+   "Khách thể thụ động của lịch sử",
+   "Chủ thể của lịch sử"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.201–203): con người là sản phẩm của giới tự nhiên và lịch sử xã hội, đồng thời là chủ thể của lịch sử, sáng tạo nên mọi thành tựu văn minh, văn hóa.",
+  "w": [
+   "Sai: không khớp với luận điểm “Chủ thể của lịch sử”.",
+   "Sai: không khớp với luận điểm “Chủ thể của lịch sử”.",
+   "Sai: không khớp với luận điểm “Chủ thể của lịch sử”.",
+   "Đúng. Con người: sản phẩm và chủ thể của lịch sử."
+  ],
+  "k": "Con người: sản phẩm và chủ thể của lịch sử.",
+  "law": "Con người là sản phẩm và chủ thể của lịch sử",
+  "ref": [
+   [
+    "GT",
+    201
+   ],
+   [
+    "GT",
+    203
+   ]
+  ]
+ },
+ {
+  "id": "TL38",
+  "ch": 3,
+  "tp": "Hình thái kinh tế – xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Do tác động của quy luật phát triển không đều và các nhân tố khách quan, chủ quan, trong lịch sử:",
+  "o": [
+   "Có những quốc gia phát triển bỏ qua một hay vài hình thái kinh tế – xã hội",
+   "Không quốc gia nào có thể bỏ qua hình thái kinh tế – xã hội",
+   "Các hình thái kinh tế – xã hội xuất hiện ngẫu nhiên",
+   "Mọi quốc gia đều phải trải qua đủ năm hình thái kinh tế – xã hội"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.145): có những quốc gia phát triển tuần tự, nhưng có những quốc gia phát triển bỏ qua một hay vài hình thái kinh tế – xã hội nào đó.",
+  "w": [
+   "Đúng. Có thể bỏ qua một hay vài hình thái kinh tế – xã hội.",
+   "Sai: không khớp với luận điểm “Có những quốc gia phát triển bỏ qua một hay vài hình thái kinh tế – xã hội”.",
+   "Sai: không khớp với luận điểm “Có những quốc gia phát triển bỏ qua một hay vài hình thái kinh tế – xã hội”.",
+   "Sai: không khớp với luận điểm “Có những quốc gia phát triển bỏ qua một hay vài hình thái kinh tế – xã hội”."
+  ],
+  "k": "Có thể bỏ qua một hay vài hình thái kinh tế – xã hội.",
+  "law": "Tiến trình lịch sử – tự nhiên",
+  "ref": [
+   [
+    "GT",
+    145
+   ]
+  ]
+ },
+ {
+  "id": "TL39",
+  "ch": 3,
+  "tp": "Nhà nước",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Bên cạnh chức năng đối nội, nhà nước còn thực hiện chức năng:",
+  "o": [
+   "Tự quản thị tộc",
+   "Phi giai cấp",
+   "Thần quyền",
+   "Đối ngoại"
+  ],
+  "a": 3,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.177): để thực hiện vai trò đối với giai cấp thống trị và toàn xã hội, nhà nước thực hiện chức năng đối nội và chức năng đối ngoại.",
+  "w": [
+   "Sai: không khớp với luận điểm “Đối ngoại”.",
+   "Sai: không khớp với luận điểm “Đối ngoại”.",
+   "Sai: không khớp với luận điểm “Đối ngoại”.",
+   "Đúng. Chức năng nhà nước: đối nội – đối ngoại."
+  ],
+  "k": "Chức năng nhà nước: đối nội – đối ngoại.",
+  "law": "Chức năng của nhà nước",
+  "ref": [
+   [
+    "GT",
+    177
+   ]
+  ]
+ },
+ {
+  "id": "TL40",
+  "ch": 3,
+  "tp": "Tồn tại xã hội và ý thức xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Yếu tố nào sau đây KHÔNG phải là một hình thái ý thức xã hội?",
+  "o": [
+   "Ý thức thẩm mỹ",
+   "Tâm lý xã hội",
+   "Ý thức tôn giáo",
+   "Ý thức pháp quyền"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.192): các hình thái chủ yếu của ý thức xã hội là chính trị, pháp quyền, đạo đức, thẩm mỹ, tôn giáo, khoa học (lý luận), triết học. Tâm lý xã hội là một cấp độ của ý thức xã hội, không phải một hình thái.",
+  "w": [
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Đúng. Tâm lý xã hội = cấp độ, không phải hình thái ý thức xã hội.",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng).",
+   "Phương án này đúng theo giáo trình nên không phải đáp án (đề hỏi phương án KHÔNG đúng)."
+  ],
+  "k": "Tâm lý xã hội = cấp độ, không phải hình thái ý thức xã hội.",
+  "law": "Các hình thái ý thức xã hội",
+  "ref": [
+   [
+    "GT",
+    192
+   ]
+  ]
+ },
+ {
+  "id": "TL41",
+  "ch": 3,
+  "tp": "Cách mạng xã hội",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Cách mạng xã hội khác tiến hóa xã hội ở chỗ:",
+  "o": [
+   "Cách mạng chỉ thay đổi từng bộ phận, tiến hóa thay đổi toàn bộ",
+   "Cách mạng là bước nhảy đột biến thay đổi toàn bộ đời sống xã hội; tiến hóa là sự thay đổi dần dần từng bộ phận",
+   "Tiến hóa luôn phải dùng bạo lực",
+   "Cách mạng không làm thay đổi về chất"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.182): cách mạng xã hội là bước nhảy đột biến, thay đổi về chất toàn bộ đời sống xã hội; tiến hóa xã hội là sự thay đổi dần dần, từng bộ phận, từng yếu tố.",
+  "w": [
+   "Sai: không khớp với luận điểm “Cách mạng là bước nhảy đột biến thay đổi toàn bộ đời sống xã hội; tiến hóa là sự thay đổi dần dần từng bộ phận”.",
+   "Đúng. Cách mạng: đột biến, toàn bộ · Tiến hóa: dần dần, từng bộ phận.",
+   "Sai: không khớp với luận điểm “Cách mạng là bước nhảy đột biến thay đổi toàn bộ đời sống xã hội; tiến hóa là sự thay đổi dần dần từng bộ phận”.",
+   "Sai: không khớp với luận điểm “Cách mạng là bước nhảy đột biến thay đổi toàn bộ đời sống xã hội; tiến hóa là sự thay đổi dần dần từng bộ phận”."
+  ],
+  "k": "Cách mạng: đột biến, toàn bộ · Tiến hóa: dần dần, từng bộ phận.",
+  "law": "Cách mạng xã hội và tiến hóa xã hội",
+  "ref": [
+   [
+    "GT",
+    182
+   ]
+  ]
+ },
+ {
+  "id": "TK22",
+  "ch": 1,
+  "tp": "Sự ra đời và phát triển của triết học Mác – Lênin",
+  "ty": "mcq",
+  "d": 1,
+  "q": "Theo giáo trình, điều tạo nên động lực sáng tạo của C. Mác và Ph. Ăngghen là:",
+  "o": [
+   "Gắn chặt hoạt động lý luận với hoạt động thực tiễn",
+   "Tách rời khoa học khỏi đời sống chính trị",
+   "Kế thừa nguyên vẹn triết học Hêghen",
+   "Chỉ tập trung nghiên cứu lý luận thuần túy"
+  ],
+  "a": 0,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.29): C. Mác và Ph. Ăngghen hướng tới nhận thức và cải tạo thế giới; gắn chặt hoạt động lý luận với hoạt động thực tiễn đã tạo nên động lực sáng tạo của hai ông.",
+  "w": [
+   "Đúng. Mác – Ăngghen: gắn lý luận với thực tiễn để cải tạo thế giới.",
+   "Sai: không khớp với luận điểm “Gắn chặt hoạt động lý luận với hoạt động thực tiễn”.",
+   "Sai: không khớp với luận điểm “Gắn chặt hoạt động lý luận với hoạt động thực tiễn”.",
+   "Sai: không khớp với luận điểm “Gắn chặt hoạt động lý luận với hoạt động thực tiễn”."
+  ],
+  "k": "Mác – Ăngghen: gắn lý luận với thực tiễn để cải tạo thế giới.",
+  "law": "Thời kỳ hình thành tư tưởng triết học Mác",
+  "ref": [
+   [
+    "GT",
+    29
+   ]
+  ]
+ },
+ {
+  "id": "TB45",
+  "ch": 2,
+  "tp": "Quy luật thống nhất và đấu tranh của các mặt đối lập",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Bất đồng giữa hai nhóm sinh viên trong cùng một lớp về cách chia việc làm bài tập lớn (cả hai nhóm đều muốn bài đạt điểm cao) thuộc loại mâu thuẫn:",
+  "o": [
+   "Đối kháng",
+   "Không đối kháng",
+   "Cơ bản giữa các giai cấp",
+   "Bên ngoài giữa hai sự vật đối địch"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.113): mâu thuẫn không đối kháng là mâu thuẫn giữa các lực lượng có lợi ích cơ bản không đối lập nhau nên là mâu thuẫn cục bộ, tạm thời. Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Không đối kháng”.",
+   "Đúng. Lợi ích cơ bản không đối lập → mâu thuẫn không đối kháng.",
+   "Sai: không khớp với luận điểm “Không đối kháng”.",
+   "Sai: không khớp với luận điểm “Không đối kháng”."
+  ],
+  "k": "Lợi ích cơ bản không đối lập → mâu thuẫn không đối kháng.",
+  "law": "Phân loại mâu thuẫn",
+  "ref": [
+   [
+    "GT",
+    113
+   ]
+  ]
+ },
+ {
+  "id": "TB46",
+  "ch": 2,
+  "tp": "Mối quan hệ giữa vật chất và ý thức",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một nhóm sinh viên khởi nghiệp khảo sát kỹ nhu cầu thị trường rồi mới mạnh dạn đưa ra sản phẩm mới. Cách làm này thể hiện nguyên tắc:",
+  "o": [
+   "Thụ động, trông chờ hoàn cảnh",
+   "Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan",
+   "Tuyệt đối hóa vai trò của ý thức",
+   "Chủ quan duy ý chí"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Khảo sát thị trường là xuất phát từ thực tế khách quan; mạnh dạn sáng tạo sản phẩm là phát huy tính năng động chủ quan (giáo trình tr.83). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”.",
+   "Đúng. Khảo sát thực tế + dám sáng tạo → khách quan + năng động chủ quan.",
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”.",
+   "Sai: không khớp với luận điểm “Tôn trọng tính khách quan kết hợp với phát huy tính năng động chủ quan”."
+  ],
+  "k": "Khảo sát thực tế + dám sáng tạo → khách quan + năng động chủ quan.",
+  "law": "Ý nghĩa phương pháp luận quan hệ vật chất – ý thức",
+  "ref": [
+   [
+    "GT",
+    83
+   ]
+  ]
+ },
+ {
+  "id": "TB47",
+  "ch": 2,
+  "tp": "Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định)",
+  "ty": "mcq",
+  "d": 3,
+  "q": "Một cửa hàng giữ lại thương hiệu và kinh nghiệm phục vụ khách hàng lâu năm, nhưng chuyển sang bán hàng trực tuyến. Sự thay đổi này thể hiện:",
+  "o": [
+   "Phủ định sạch trơn cái cũ",
+   "Tính kế thừa của phủ định biện chứng",
+   "Sự lặp lại nguyên vẹn cái cũ",
+   "Phủ định siêu hình do bên ngoài áp đặt"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ đề trắc nghiệm mã CA3 đăng trên thuvienphapluat.vn (5/2025); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Cái mới loại bỏ yếu tố lỗi thời nhưng giữ lại, cải tạo yếu tố tích cực của cái cũ – tính kế thừa của phủ định biện chứng (giáo trình tr.116). Ví dụ là kiến thức bổ sung, không có trong slide.",
+  "w": [
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”.",
+   "Đúng. Giữ cái tích cực, bỏ cái lỗi thời → phủ định biện chứng có kế thừa.",
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”.",
+   "Sai: không khớp với luận điểm “Tính kế thừa của phủ định biện chứng”."
+  ],
+  "k": "Giữ cái tích cực, bỏ cái lỗi thời → phủ định biện chứng có kế thừa.",
+  "law": "Phủ định biện chứng",
+  "ref": [
+   [
+    "GT",
+    116
+   ]
+  ]
+ },
+ {
+  "id": "TB48",
+  "ch": 2,
+  "tp": "Hai nguyên lý của phép biện chứng duy vật",
+  "ty": "mcq",
+  "d": 2,
+  "q": "Tính kế thừa của sự phát triển được hiểu là:",
+  "o": [
+   "Sự vật mới xóa bỏ hoàn toàn sự vật cũ",
+   "Sự vật mới ra đời không phủ định tuyệt đối sự vật cũ mà giữ lại, cải tạo những yếu tố còn phù hợp",
+   "Sự vật cũ quay trở lại y nguyên",
+   "Sự vật mới giữ nguyên toàn bộ sự vật cũ"
+  ],
+  "a": 1,
+  "st": "v",
+  "gen": 1,
+  "nt": "Câu tự tạo (Claude soạn). Dạng câu tham khảo từ Đề thi minh họa Triết học Mác – Lênin của Trung tâm Khảo thí ĐHQG Hà Nội (cet.vnu.edu.vn); câu chữ viết lại, căn cứ giáo trình.",
+  "e": "Giáo trình (tr.93): phát triển có tính khách quan, phổ biến, kế thừa, đa dạng phong phú; tính kế thừa là sự vật mới không phủ định tuyệt đối, sạch trơn cái cũ mà chọn lọc, giữ lại, cải tạo các yếu tố còn tác dụng.",
+  "w": [
+   "Sai: không khớp với luận điểm “Sự vật mới ra đời không phủ định tuyệt đối sự vật cũ mà giữ lại, cải tạo những yếu tố còn phù hợp”.",
+   "Đúng. Kế thừa: chọn lọc, giữ lại, cải tạo cái còn phù hợp.",
+   "Sai: không khớp với luận điểm “Sự vật mới ra đời không phủ định tuyệt đối sự vật cũ mà giữ lại, cải tạo những yếu tố còn phù hợp”.",
+   "Sai: không khớp với luận điểm “Sự vật mới ra đời không phủ định tuyệt đối sự vật cũ mà giữ lại, cải tạo những yếu tố còn phù hợp”."
+  ],
+  "k": "Kế thừa: chọn lọc, giữ lại, cải tạo cái còn phù hợp.",
+  "law": "Tính chất của sự phát triển",
+  "ref": [
+   [
+    "GT",
+    93
+   ]
+  ]
  }
 ]

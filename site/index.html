@@ -175,7 +175,7 @@ function toast(m){const t=document.createElement('div');t.className='toast';t.te
 
 /* ---------- state & storage ---------- */
 const KEY='mln.v1';
-const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,rt:0,prefs:{hideExp:false,shuffle:false},exams:{}});
+const blank=()=>({v:1,q:{},hist:[],days:{},resume:null,rt:0,prefs:{hideExp:false,shuffle:false,shuffleAll:true},exams:{}});
 let S=blank();
 function loadLocal(){try{const x=JSON.parse(localStorage.getItem(KEY)||'null');if(x&&x.v===1)return Object.assign(blank(),x)}catch(e){}return null}
 function saveLocal(){try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}}
@@ -271,6 +271,7 @@ function cleanSession(x){
   if((x.exam==='mock'||x.exam==='mockg')&&Array.isArray(x.mockIds))EX[x.exam]=mockExam(x.mockIds.filter(id=>QM[id]),x.exam);
   if(x.exam&&!EX[x.exam])return null;if(x.src&&!EX[x.src])x.src=null;
   for(const k of ['ans','done','self','notes','order'])if(!x[k]||typeof x[k]!=='object')x[k]={};
+  for(const id of Object.keys(x.order)){const o=x.order[id],q=QM[id];if(!q||!Array.isArray(o)||!q.o||o.length!==q.o.length||[...o].sort().join()!==q.o.map((_,i)=>i).join())delete x.order[id]}
   const cur=x.ids[x.i];x.ids=ids;let i=ids.indexOf(cur);if(i<0)i=Math.min(Math.max(0,+x.i||0),ids.length-1);x.i=i;
   if(!x.start)x.start=Date.now();if(!x.back)x.back='#home';if(!x.label)x.label='Lượt ôn tập';if(!x.mode)x.mode='practice';
   return x}
@@ -291,9 +292,9 @@ function newSession(o,ok){
   SS={mode:o.mode,label:o.label,ids,i:0,ans:{},done:{},self:{},notes:{},start:Date.now(),exam:o.exam||null,time:o.time||0,submitted:false,
       order:{},back:o.back||'#home'};
   SS.src=o.src||null;if(o.mockIds)SS.mockIds=o.mockIds;
-  if(S.prefs.shuffle&&!SS.exam&&!SS.src)for(const id of ids){const q=QM[id];if(q.ty==='mcq'&&!q.o.some(x=>/(^|\s)[A-E](,| và)/.test(x)))SS.order[id]=shuf(q.o.map((_,i)=>i))}
+  if(S.prefs.shuffleAll!==false)for(const id of ids){const q=QM[id];if(q.ty==='mcq'&&!q.o.some(x=>/(^|\s)[A-E](,| và)/.test(x))){const X=SS.exam||SS.src,it=X&&EX[X]?.items.find(x=>x.id===id);SS.order[id]=shuf(it?.perm||q.o.map((_,i)=>i))}}
   setResume(SS);save();if(location.hash.startsWith('#exam-'))location.replace('#quiz');nav('#quiz')}
-function orderOf(q){const base=(q.o||[]).map((_,i)=>i);if(!base.length)return base;const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);return it?.perm||base}return SS.order?.[q.id]||base}
+function orderOf(q){const base=(q.o||[]).map((_,i)=>i);if(!base.length)return base;const so=SS.order?.[q.id];if(Array.isArray(so)&&so.length===base.length&&[...so].sort().join()===base.join())return so;const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);return it?.perm||base}return SS.order?.[q.id]||base}
 function optText(q,i){const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);if(it?.ot&&it.ot[i]!=null)return it.ot[i]}return (q.o||[])[i]}
 function stemOf(q){const X=SS.exam||SS.src;if(X){const it=EX[X]?.items.find(x=>x.id===q.id);if(it?.q)return it.q}return q.q}
 
@@ -356,7 +357,8 @@ V.learn=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n);const t
   return `<section class="card sec"><h2>${esc(t)}</h2><ul>${keys.map(k=>`<li>${esc(k)}</li>`).join('')}</ul><p class="small mute">Tài liệu: ${Object.entries(refs).map(([d,s])=>esc(D.docs[d].name)+' '+D.docs[d].unit+' '+[...s].sort((a,b)=>a-b).join(', ')).join('; ')||'–'}</p>
   <button class="btn soft sm" data-topic="${esc(t)}" data-ch="${n}">Luyện ${tq.length} câu chủ đề này</button></section>`}).join('')}`};
 
-V.exams=()=>`<h1 class="pg">Luyện đề</h1><p class="mute">Thứ tự câu và phương án giữ nguyên như tài liệu gốc. Trong chế độ thi, đáp án và giải thích chỉ hiện sau khi nộp bài. Các nguồn không ghi thời gian làm bài: bạn có thể tự đặt giới hạn để luyện với đồng hồ đếm ngược (hết giờ tự nộp).</p>
+V.exams=()=>`<h1 class="pg">Luyện đề</h1><p class="mute">Thứ tự câu giữ nguyên như tài liệu gốc. Phương án A–D được đảo ngẫu nhiên ở mỗi lượt làm mới để tránh học thuộc vị trí; khi xem lại một lượt đã làm, thứ tự vẫn giữ như lúc làm. Trong chế độ thi, đáp án và giải thích chỉ hiện sau khi nộp bài. Các nguồn không ghi thời gian làm bài: bạn có thể tự đặt giới hạn để luyện với đồng hồ đếm ngược (hết giờ tự nộp).</p>
+ <label class="chk small mixbox" style="margin:4px 0 14px"><input type="checkbox" id="shufx" ${S.prefs.shuffleAll!==false?'checked':''} style="width:20px;height:20px"> <span><b>Đảo thứ tự phương án</b> ở mỗi lượt làm mới (áp dụng cho cả đề thi, bộ câu hỏi, ôn theo chương). Bỏ chọn = giữ đúng thứ tự A–D của tài liệu gốc.</span></label>
  <div class="card sec" style="border:2px solid var(--navy)"><div class="row between"><span class="chip">Đề thi thử</span><span class="small mute">Mỗi lần bấm là một đề mới</span></div>
  <h2 style="margin-top:10px">Đề thi thử theo cấu trúc đề thật</h2>
  ${mixBox('style="margin:6px 0 10px"')}<p class="small">Sinh ngẫu nhiên từ ${poolQ().filter(q=>q.ty==='mcq').length} câu trắc nghiệm${MIX()?' (ngân hàng có nguồn + câu tự tạo)':' của ngân hàng có nguồn'}, đúng khung đề cuối kỳ (mã đề 1494): <b>40 câu · 50 phút</b> · Chương 1: 10 câu · Chương 2: 17 câu · Chương 3: 13 câu · khoảng 12 câu vận dụng (tình huống, tục ngữ, liên hệ Việt Nam). Hết giờ tự nộp.</p>
@@ -428,13 +430,13 @@ function explain(q,ord){const letter=oi=>L[ord.indexOf(oi)];
  ${q.s?`<h4>Các bước suy luận</h4><ol>${q.s.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>`:''}
  ${q.w?`<h4>Phân tích từng phương án</h4><ul class="why">${ord.map(oi=>`<li><span class="lt" style="color:${oi===q.a?'var(--ok)':'var(--bad)'}">${letter(oi)}</span><span>${esc(q.w[oi])}</span></li>`).join('')}</ul>`:''}
  <h4>Kiến thức trọng tâm cần nhớ</h4><div class="key">${esc(q.k)}</div>
- ${q.nt?`<div class="note"><b>Ghi chú kiểm chứng:</b> ${esc(q.nt)}</div>`:''}
+ ${q.nt?`<div class="note"><b>${q.gen?"Ghi chú nguồn soạn":"Ghi chú kiểm chứng"}:</b> ${esc(q.nt)}</div>`:''}
  <h4>Thông tin kiến thức</h4><dl class="info"><dt>Chương</dt><dd>Chương ${q.ch}. ${esc(chName(q.ch).full)}</dd><dt>Mục kiến thức</dt><dd>${esc(q.tp)}</dd><dt>Luận điểm, khái niệm</dt><dd>${esc(q.law)}</dd><dt>Căn cứ trong tài liệu</dt><dd>${esc(refText(q))}</dd><dt>Nguồn câu hỏi</dt><dd>${q.gen?'Câu tự tạo (Claude soạn dựa trên giáo trình) – '+esc(srcText(q))+' '+genChip(q):esc(srcText(q))+' <span class="chip">Câu hỏi gốc</span>'}</dd><dt>Trạng thái</dt><dd>${q.gen?'Câu tự tạo – căn cứ ghi ở trên; không phải câu của tài liệu gốc':ST[q.st][1]}</dd></dl></div>`}
 function palette(fn){return `<div class="pal">${SS.ids.map((id,k)=>`<button data-go="${k}" class="${fn(id,k)}" aria-label="Câu ${k+1}">${k+1}</button>`).join('')}</div>`}
 function practiceSide(){const c=SS.ids.filter(id=>SS.done[id]&&(QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a)).length,d=SS.ids.filter(id=>SS.done[id]).length;
  return `<aside class="card side"><h3>Tiến độ lượt này</h3><p class="small mute">${d}/${SS.ids.length} câu · đúng ${c}</p>${palette((id,k)=>{let s=k===SS.i?'cur ':'';if(SS.done[id]){const ok=QM[id].ty==='essay'?SS.self[id]===1:SS.ans[id]===QM[id].a;s+=ok?'ok':'bad'}if(qp(id).f)s+=' flag';return s})}
  <p style="margin-top:14px"><label class="chk small"><input type="checkbox" id="hideExp" ${S.prefs.hideExp?'checked':''} style="width:20px;height:20px"> Ẩn giải thích (tự kiểm tra trước)</label></p>
- <p><label class="chk small"><input type="checkbox" id="shuf" ${S.prefs.shuffle?'checked':''} style="width:20px;height:20px"> Đảo thứ tự phương án (lượt sau)</label></p>
+ <p><label class="chk small"><input type="checkbox" id="shuf" ${S.prefs.shuffleAll!==false?'checked':''} style="width:20px;height:20px"> Đảo thứ tự phương án ở mỗi lượt làm mới (xem lại lượt này vẫn giữ nguyên)</label></p>
  ${SS.submitted?`<a class="btn sm" href="#result">← Kết quả</a>`:`<a class="btn sm" href="${esc(SS.back)}">Thoát (tiến độ đã lưu)</a>`}</aside>`}
 function examSide(){const e=EX[SS.exam];const el=(Date.now()-SS.start)/1000;const left=SS.time?SS.time*60-el:null;const ans=SS.ids.filter(id=>SS.ans[id]!=null).length;
  if(SS.review)return `<aside class="card side"><h3>Xem lại bài thi</h3>${palette((id,k)=>(k===SS.i?'cur ':'')+(SS.ans[id]==null?'':SS.ans[id]===QM[id].a?'ok':'bad'))}<p style="margin-top:12px"><a class="btn sm" href="#result">← Kết quả</a></p></aside>`;
@@ -584,7 +586,7 @@ app.addEventListener('click',e=>{const t=e.target.closest('button,[data-go]');if
 app.addEventListener('change',e=>{const t=e.target;
  if(t.id==='mix'){S.prefs.mix=t.checked;save();const y=scrollY;route();scrollTo(0,y);toast(t.checked?'Đã bật trộn câu tự tạo vào ôn theo chương và đề thi thử':'Chỉ dùng ngân hàng câu hỏi có nguồn');return}
  if(t.id==='hideExp'){S.prefs.hideExp=t.checked;if(SS)SS.showExp={};save();render()}
- if(t.id==='shuf'){S.prefs.shuffle=t.checked;save();toast(t.checked?'Lượt ôn sau sẽ đảo thứ tự phương án':'Đã tắt đảo phương án')}
+ if(t.id==='shuf'||t.id==='shufx'){S.prefs.shuffleAll=t.checked;save();if(t.id==='shufx'){const y=scrollY;route();scrollTo(0,y)}toast(t.checked?'Từ lượt làm mới sau, thứ tự phương án sẽ được đảo':'Đã tắt đảo phương án: lượt mới giữ thứ tự gốc của tài liệu')}
  if(t.id==='mf'){sessionStorage.setItem('mf',t.value);route()}});
 app.addEventListener('input',e=>{if(e.target.id==='note'&&SS){SS.notes[SS.ids[SS.i]]=e.target.value}});
 app.addEventListener('submit',e=>{e.preventDefault();const f=e.target;if(f.id==='chf'){startChapter(+location.hash.split('-')[1],f)}if(f.id==='sf'){readSearch();route()}});
