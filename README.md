@@ -4,7 +4,7 @@ Website ôn tập môn Triết học Mác – Lênin – Trường ĐH Bách kho
 
 **Website:** https://hoangtrung1702ut-design.github.io/triet-hoc-mln-hub/
 
-- **Ngân hàng câu hỏi:** 231 câu duy nhất (326 lượt trích từ 8 nguồn, gồm đề thi cuối kỳ HK3/2023–2024 mã đề 1494 và 100 câu trắc nghiệm cuối Tài liệu học tập ĐHBK) – 191 trắc nghiệm, 22 hỏi – đáp tự chấm, 18 tự luận; có chức năng “Đề thi thử” sinh đề theo đúng cấu trúc đề thật (40 câu · 50 phút · 10/17/13 câu theo chương). Chi tiết: `INVENTORY.md`.
+- **Ngân hàng câu hỏi:** 213 câu duy nhất (308 lượt trích, gồm đề thi cuối kỳ HK3/2023–2024 mã đề 1494 và 100 câu trắc nghiệm cuối Tài liệu học tập ĐHBK) – 191 trắc nghiệm, 22 hỏi – đáp tự chấm (đã bỏ câu tự luận vì môn chỉ thi trắc nghiệm); có chức năng “Đề thi thử” sinh đề theo đúng cấu trúc đề thật (40 câu · 50 phút · 10/17/13 câu theo chương). Chi tiết: `INVENTORY.md`.
 - **Câu hỏi tự tạo:** 111 câu trắc nghiệm do Claude soạn từ giáo trình (lưu riêng `bank/gen.json`, nhãn “Câu tự tạo”); có đề kiểm tra riêng và ô “Trộn câu tự tạo” để trộn vào ôn theo chương / đề thi thử khi muốn.
 - **Hosting:** GitHub Pages; workflow `.github/workflows/pages.yml` đưa thư mục `site/` lên mỗi khi có thay đổi trên nhánh `main`. Nếu một lần chạy báo lỗi tạm thời (ví dụ “No artifacts named github-pages”), vào tab **Actions** → chọn lần chạy → **Re-run all jobs**.
 - **Tài khoản & tiến độ:** dùng chung dự án Supabase `pldc-learning-hub` (bạn bè dùng một tài khoản cho cả hai website). Tiến độ Triết lưu ở bảng riêng `public.progress_mln` (RLS: mỗi người chỉ đọc/ghi dòng của mình), trên trình duyệt lưu ở khóa `mln.v1` – không đụng bảng `public.progress` và khóa `pldc.v1` của PLDC.

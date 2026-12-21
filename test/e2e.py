@@ -12,8 +12,8 @@ BASE = f'http://127.0.0.1:{PORT}/'
 BANK = json.load(open(os.path.join(SITE, 'bank.json'), encoding='utf-8'))
 QM = {q['id']: q for q in BANK['questions']}
 
-# Dữ liệu tài khoản giả lập lại tình huống lỗi cũ của PLDC: Chương 2 – Ngẫu nhiên, đang ở câu 3/18 (câu 3 = B31, tự luận)
-IDS = ["B01","B02","B31","B13","B10","B09","B05","B15","B12","B17","B16","B08","B03","B06","B11","B07","B04","B18"]
+# Dữ liệu tài khoản giả lập lại tình huống lỗi cũ của PLDC: Chương 2 – Ngẫu nhiên, đang ở câu 3/18 (câu 3 = B19)
+IDS = ["B01","B02","B19","B13","B10","B09","B05","B15","B12","B17","B16","B08","B03","B06","B11","B07","B04","B18"]
 RESUME = {"i": 2, "ans": {"B01": 0, "B02": 3}, "ids": IDS, "src": None, "back": "#chapter-2", "done": {"B01": True, "B02": True}, "exam": None,
           "mode": "practice", "self": {}, "time": 0, "label": "Chương 2 – Ngẫu nhiên", "notes": {}, "order": {}, "start": 1797565072471, "submitted": False}
 Q2 = {"B01":{"c":1,"n":1,"t":1797565086219,"last":1},"B02":{"c":1,"n":1,"t":1797565139456,"last":1},
@@ -108,17 +108,17 @@ def main():
         btn.click()
         page.wait_for_selector('.qtext', timeout=3000)
         check('Chuyển đến trang làm bài, đúng câu 3/18', quiz_head(page) == 'Câu 3/18', quiz_head(page))
-        check('Đúng Chương 2 và đúng câu B31 (tự luận)', page.locator('.qwrap .row .chip').first.inner_text().startswith('Chương 2.') and QM['B31']['q'][:40] in page.locator('.qtext').inner_text())
+        check('Đúng Chương 2 và đúng câu B19', page.locator('.qwrap .row .chip').first.inner_text().startswith('Chương 2.') and QM['B19']['q'][:40] in page.locator('.qtext').inner_text())
         check('Không có lỗi hiển thị', no_err_view(page))
-        page.click('#showModel'); page.click('[data-self="1"]')
-        check('Tự luận: xem đáp án mẫu và tự chấm được', page.locator('.model').count() == 1 and page.locator('.pal button.cur.ok').count() == 1)
+        page.click(f'button.op[data-o="{QM["B19"]["a"]}"]')
+        check('Trả lời câu B19: hiện phản hồi đúng', page.locator('.fb.ok').count() == 1 and page.locator('.pal button.cur.ok').count() == 1)
         page.click('#next')
         check('Câu tiếp theo: 4/18 (B13)', quiz_head(page) == 'Câu 4/18')
         page.click(f'button.op[data-o="{QM["B13"]["a"]}"]')
         check('Chọn đáp án, hiện phản hồi đúng', page.locator('.fb.ok').count() == 1)
         page.wait_for_timeout(1600)
         saved = page.evaluate('window.__saved')
-        check('Tiến độ được lưu lên máy chủ (câu 4/18, B31 đã làm)', saved and saved[-1]['resume']['i'] == 3 and saved[-1]['resume']['done'].get('B31') and saved[-1]['resume']['done'].get('B13'))
+        check('Tiến độ được lưu lên máy chủ (câu 4/18, B19 đã làm)', saved and saved[-1]['resume']['i'] == 3 and saved[-1]['resume']['done'].get('B19') and saved[-1]['resume']['done'].get('B13'))
         tb = page.evaluate('window.__tables')
         check('Chỉ đọc/ghi bảng progress_mln (không đụng bảng progress của PLDC)', tb and set(tb) == {'progress_mln'}, str(tb))
         check('Lưu cục bộ bằng khóa mln.v1, không ghi khóa pldc.v1', page.evaluate("localStorage.getItem('mln.v1')!==null && localStorage.getItem('pldc.v1')===null"))
@@ -271,12 +271,12 @@ def main():
         ctx.close()
 
         print('Test 8 – Phiên lưu bị hỏng / ID không tồn tại')
-        broken = json.loads(json.dumps(USER_STATE)); broken['resume']['ids'] = ['XX1', 'B31', 'B13']; broken['resume']['i'] = 1
+        broken = json.loads(json.dumps(USER_STATE)); broken['resume']['ids'] = ['XX1', 'B19', 'B13']; broken['resume']['i'] = 1
         del broken['resume']['order']; del broken['resume']['self']
         ctx, page = new_page(browser, 'guest', local=broken)
         ready(page)
         page.click('#resume'); page.wait_for_selector('.qtext')
-        check('Bỏ ID lạ, bổ sung trường thiếu, mở đúng câu B31', quiz_head(page) == 'Câu 1/2' and QM['B31']['q'][:30] in page.locator('.qtext').inner_text(), quiz_head(page))
+        check('Bỏ ID lạ, bổ sung trường thiếu, mở đúng câu B19', quiz_head(page) == 'Câu 1/2' and QM['B19']['q'][:30] in page.locator('.qtext').inner_text(), quiz_head(page))
         gone = json.loads(json.dumps(USER_STATE)); gone['resume']['ids'] = ['XX1']
         ctx2, page2 = new_page(browser, 'guest', local=gone)
         ready(page2)
@@ -299,7 +299,7 @@ def main():
         check('Lỗi tải ngân hàng câu hỏi: có thông báo và nút Thử lại', page.locator('text=Thử lại').count() == 1)
         ctx.close()
 
-        print('Test 9b – Bộ hỏi – đáp Chương 3 và tự luận giáo trình (ôn tự chấm từ trang Luyện đề)')
+        print('Test 9b – Bộ hỏi – đáp Chương 3 (ôn tự chấm từ trang Luyện đề)')
         ctx, page = new_page(browser, 'guest', local=None)
         ready(page, BASE + '#exams')
         check('Bộ toàn tự chấm không có nút “Bắt đầu thi”', page.locator('[data-exam="c3q28"]').count() == 0 and page.locator('[data-practice="c3q28"]').count() == 1)
@@ -311,12 +311,6 @@ def main():
         check('Tự chấm xong: ghi nhận đúng, nút tự chấm biến mất', S(page)['q']['L01']['c'] == 1 and page.locator('[data-self]').count() == 0)
         page.click('.pal button[data-go="6"]')
         check('Câu L07 hiện nhãn “Cần kiểm tra lại”', 'Cần kiểm tra lại' in page.locator('.qhead').inner_text())
-        ready(page, BASE + '#exams'); page.click('[data-practice="gtoq"]')
-        page.wait_for_timeout(200)
-        if page.locator('.dlg').count(): page.click('.dlg [data-yes]')
-        page.wait_for_selector('.qtext')
-        page.click('#showModel')
-        check('Tự luận giáo trình: có đáp án mẫu dàn ý kèm số trang', quiz_head(page) == 'Câu 1/18' and 'tr.' in page.locator('.model').inner_text())
         ready(page, BASE + '#learn-2')
         check('Trang kiến thức trọng tâm Chương 2 có nút luyện theo chủ đề', page.locator('[data-topic]').count() >= 5)
         ready(page, BASE + '#search'); page.fill('#st', 'xoay oc'); page.click('#sf button.btn.pri')
@@ -417,7 +411,7 @@ def main():
         check('Không có lỗi console', not page.errors, '; '.join(page.errors))
         ctx.close()
 
-        print('Test 10 – Di động 390px: không tràn ngang ở câu tự luận và trang kết quả')
+        print('Test 10 – Di động 390px: không tràn ngang khi làm bài')
         ctx, page = new_page(browser, 'guest', local=USER_STATE, viewport=(390, 844))
         ready(page); page.click('#resume'); page.wait_for_selector('.qtext')
         w1 = page.evaluate('document.documentElement.scrollWidth')

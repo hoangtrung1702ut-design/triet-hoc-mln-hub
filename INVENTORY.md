@@ -22,16 +22,16 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 
 | Chỉ số | Số lượng |
 |---|---|
-| Lượt câu hỏi trích xuất | 326 |
+| Lượt câu hỏi trích xuất | 308 |
 | Câu trùng đã gộp | 95 |
-| **Câu hỏi duy nhất** | **231** |
-| Đã kiểm chứng | 219 |
+| **Câu hỏi duy nhất** | **213** |
+| Đã kiểm chứng | 201 |
 | Cần kiểm tra lại | 12 |
 | Theo giáo trình cũ | 0 |
 
-**Theo loại:** Trắc nghiệm 4 phương án: 191 · Tự luận (dàn ý): 18 · Hỏi – đáp tự chấm: 22
+**Theo loại:** Trắc nghiệm 4 phương án: 191 · Hỏi – đáp tự chấm: 22 · Tự luận: 0 (đã bỏ ngày 21/12/2026 vì môn chỉ thi trắc nghiệm)
 
-**Theo mức độ:** Nhớ 126 · Hiểu 65 · Vận dụng 40
+**Theo mức độ:** Nhớ 126 · Hiểu 65 · Vận dụng 22
 
 ## 3. Cấu trúc đề thi thật (mã đề 1494)
 
@@ -52,43 +52,42 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 | Bài tập tổng hợp – 40 câu (LMS) | 40 | Đáp án theo phản hồi “The correct answer is” của LMS. Tên file ghi “3 chương” nhưng thực tế gồm 20 câu Chương 1 và 20 câu Chương 2 (xáo thứ tự câu và phương án so với hai bộ 30 câu). Đề không ghi thời gian làm bài. |
 | Bài trắc nghiệm cá nhân LMS – lớp CC06 (HK261) | 40 | Bản xem lại có phản hồi “The correct answer is” cho cả 40 câu. Cùng bộ 40 câu với bài “Bài tập tổng hợp – 40 câu” nhưng khác thứ tự câu và phương án. 40/40 đáp án trùng khớp với ngân hàng. |
 | 28 câu hỏi – đáp Chương 3 (P03) | 28 | Nguồn chỉ có câu hỏi và đáp án đúng, KHÔNG có các phương án nhiễu A–D. Website không tự bịa phương án: các câu này được ôn theo dạng hỏi – đáp, người học nhớ lại đáp án rồi tự chấm. Riêng 3 câu (L08, L18, L24) trùng với đề thi 1494 nên đã có phương án trắc nghiệm. Đáp án đã đối chiếu giáo trình 2021 (Chương 3 không có slide). |
-| Câu hỏi ôn tập cuối chương (Giáo trình 2021) | 18 | 18 câu tự luận ở cuối 3 chương của giáo trình. Đáp án mẫu là dàn ý tóm tắt từ giáo trình, kèm số trang; người học tự chấm đạt/chưa đạt. |
 | 100 câu trắc nghiệm – Tài liệu học tập ĐHBK | 100 | Sách không kèm đáp án: đáp án được xác định theo giáo trình 2021, các câu chưa chắc chắn được gắn nhãn “Cần kiểm tra lại”. Các câu đã được trộn vào ngân hàng Chương 1 (26 câu mới), Chương 2 (30 câu mới), Chương 3 (36 câu mới); 5 câu trùng với các bộ khác, 3 câu trùng bộ P03 Chương 3. |
 
 ## 5. Theo chương và chủ đề
 
-### Chương 1. Khái luận về triết học và triết học Mác – Lênin – 70 câu (65 trắc nghiệm)
+### Chương 1. Khái luận về triết học và triết học Mác – Lênin – 65 câu (65 trắc nghiệm)
 
-- Sự ra đời và phát triển của triết học Mác – Lênin: 21
-- Vấn đề cơ bản của triết học: 20
+- Sự ra đời và phát triển của triết học Mác – Lênin: 19
+- Vấn đề cơ bản của triết học: 19
 - Khái niệm, nguồn gốc và đối tượng của triết học: 15
-- Đối tượng, chức năng và vai trò của triết học Mác – Lênin: 9
+- Đối tượng, chức năng và vai trò của triết học Mác – Lênin: 7
 - Biện chứng và siêu hình: 5
 
-### Chương 2. Chủ nghĩa duy vật biện chứng (vật chất và ý thức; phép biện chứng duy vật; lý luận nhận thức) – 80 câu (74 trắc nghiệm)
+### Chương 2. Chủ nghĩa duy vật biện chứng (vật chất và ý thức; phép biện chứng duy vật; lý luận nhận thức) – 74 câu (74 trắc nghiệm)
 
-- Lý luận nhận thức: 13
-- Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định): 11
-- Vật chất và phương thức tồn tại của vật chất: 11
+- Lý luận nhận thức: 12
+- Các quy luật cơ bản (khái niệm quy luật, lượng – chất, phủ định): 10
 - Ý thức: nguồn gốc, bản chất, kết cấu: 10
-- Phạm trù và các cặp phạm trù cơ bản: 9
-- Hai nguyên lý của phép biện chứng duy vật: 9
+- Vật chất và phương thức tồn tại của vật chất: 10
+- Phạm trù và các cặp phạm trù cơ bản: 8
+- Hai nguyên lý của phép biện chứng duy vật: 8
 - Quy luật thống nhất và đấu tranh của các mặt đối lập: 7
-- Mối quan hệ giữa vật chất và ý thức: 5
+- Mối quan hệ giữa vật chất và ý thức: 4
 - Phép biện chứng duy vật – khái quát: 4
 - Biện chứng và siêu hình: 1
 
-### Chương 3. Chủ nghĩa duy vật lịch sử (hình thái KT–XH; giai cấp, dân tộc; nhà nước, cách mạng; ý thức xã hội; con người) – 81 câu (52 trắc nghiệm)
+### Chương 3. Chủ nghĩa duy vật lịch sử (hình thái KT–XH; giai cấp, dân tộc; nhà nước, cách mạng; ý thức xã hội; con người) – 74 câu (52 trắc nghiệm)
 
 - Sản xuất vật chất, lực lượng sản xuất và quan hệ sản xuất: 25
-- Tồn tại xã hội và ý thức xã hội: 11
-- Hình thái kinh tế – xã hội: 8
+- Tồn tại xã hội và ý thức xã hội: 10
 - Cơ sở hạ tầng và kiến trúc thượng tầng: 8
-- Nhà nước: 8
-- Giai cấp và đấu tranh giai cấp: 7
-- Con người và vai trò của quần chúng nhân dân: 6
-- Cách mạng xã hội: 5
-- Dân tộc: 3
+- Hình thái kinh tế – xã hội: 7
+- Nhà nước: 7
+- Giai cấp và đấu tranh giai cấp: 6
+- Con người và vai trò của quần chúng nhân dân: 5
+- Cách mạng xã hội: 4
+- Dân tộc: 2
 
 ## 6. Danh sách cần kiểm tra thủ công
 

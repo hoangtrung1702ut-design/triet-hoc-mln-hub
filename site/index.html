@@ -334,7 +334,7 @@ V.chapter=n=>{const c=chName(n);if(!c)return V.notfound();const qs=qsOf(n),s=chS
   </div>
   <div class="grid g2" style="margin-top:12px"><label>Số câu mỗi lượt<input type="number" id="cnt" min="1" max="${qs.length}" value="${Math.min(20,qs.length)}"></label>
    <label>Mức độ<select id="dif"><option value="0">Tất cả</option><option value="1">Nhớ</option><option value="2">Hiểu</option><option value="3">Vận dụng</option></select></label></div>
-  <label class="chk small" style="margin-top:10px"><input type="checkbox" id="ess" checked style="width:20px;height:20px"> Gồm câu tự luận và hỏi – đáp (tự chấm)</label>
+  <label class="chk small" style="margin-top:10px"><input type="checkbox" id="ess" checked style="width:20px;height:20px"> Gồm câu hỏi – đáp tự chấm (bộ P03 Chương 3, không có phương án A–D)</label>
   ${mixBox('style="margin-top:8px"')}
   <button class="btn pri" style="margin-top:14px;width:100%">Bắt đầu</button></form>
  <div class="card"><h2>Tiến độ chương</h2><div class="grid g2"><div><div class="kpi">${s.done}/${s.total}</div><span class="small mute">câu đã làm</span></div><div><div class="kpi">${s.acc}%</div><span class="small mute">tỷ lệ đúng</span></div></div>
@@ -517,7 +517,7 @@ V.about=()=>{const st={},ty={};for(const q of D.questions){st[q.st]=(st[q.st]||0
  <li>Bài LMS lớp CC06 (40/40) trùng toàn bộ với bài LMS 40 câu, khác thứ tự; 40/40 đáp án khớp.</li>
  <li>100 câu trắc nghiệm cuối “Tài liệu học tập” của ĐHBK (tr.201–221, ảnh chụp) được chép lại đủ 100 câu và trộn vào ngân hàng theo chương: 92 câu mới (Chương 1: 26, Chương 2: 30, Chương 3: 36), 5 câu trùng câu đã có, 3 câu trùng bộ P03 nên các câu P03 này nay có đủ phương án A–D. Sách không kèm đáp án: đáp án xác định theo giáo trình, câu chưa chắc chắn được gắn nhãn “Cần kiểm tra lại”.</li>
  <li>Ngoài ngân hàng có nguồn, website có ${D.gen.length} <b>câu tự tạo</b> (Claude soạn dựa trên giáo trình, theo kiểu ra đề của đề 1494 và Tài liệu học tập ĐHBK). Các câu này lưu riêng, mang nhãn “Câu tự tạo”, không tính vào các số liệu kiểm kê ở trang này và chỉ được trộn vào ôn tập khi bạn bật ô “Trộn câu tự tạo”.</li>
- <li>18 câu tự luận lấy từ mục “Câu hỏi ôn tập” cuối mỗi chương của giáo trình; đáp án mẫu là dàn ý tóm tắt từ giáo trình, ghi số trang.</li></ul></div>
+</ul></div>
  <div class="card sec scroll"><h2>Danh sách cần kiểm tra thủ công (${rv.length+NOTE.length})</h2><table class="stack"><thead><tr><th>Mã</th><th>Trạng thái</th><th>Nguồn</th><th>Lý do</th></tr></thead><tbody>${rv.concat(NOTE.map(id=>QM[id]).filter(Boolean)).map(q=>`<tr><td><button class="btn sm" data-redo="${q.id}">${q.id}</button></td><td><span class="chip ${ST[q.st][0]}">${q.st==='v'?'Đáp án đúng – lưu ý đề':ST[q.st][1]}</span></td><td class="small">${esc(srcText(q))}</td><td class="small">${esc(q.nt||'')}</td></tr>`).join('')}</tbody></table></div>`};
 V.account=()=>{const sbOn=!!(window.MLN_CONFIG||{}).supabaseUrl;
  let body='';
