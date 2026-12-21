@@ -12,12 +12,12 @@ B51 [r] 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 16
    Sách không có đáp án; giáo trình không có câu nguyên văn. A là phương án bao quát nhất.
 B72 [r] 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 54
    Kiến thức bổ sung, không có trong slide; giáo trình 2021 không nêu trực tiếp. Câu trích dẫn không có trong giáo trình 2021; đáp án C (Lênin) theo cách dẫn phổ biến – nên kiểm tra lại với giảng viên.
-L07 [r] 28 câu hỏi – đáp Chương 3 (P03) câu 7
-   Mâu thuẫn giữa đáp án P03 (“Tư tưởng đạo đức”) và giáo trình tr.189 (câu này mô tả tâm lý xã hội: tình cảm, tâm trạng, truyền thống). Nguồn không có các phương án để đối chiếu – cần hỏi lại giảng viên.
-L15 [r] 28 câu hỏi – đáp Chương 3 (P03) câu 15
-   Đáp án P03 là “Bản chất của nhà nước”, nhưng giáo trình (tr.173–174) trình bày câu nói của Lênin trong mục “Nguồn gốc của nhà nước”. Nguồn không có các phương án – cần hỏi lại giảng viên.
-L23 [r] 28 câu hỏi – đáp Chương 3 (P03) câu 23
-   Đáp án P03 “Kinh nghiệm, tâm lý xã hội” khác với giáo trình tr.190 (định nghĩa này là của “ý thức xã hội thông thường”). Nguồn không có các phương án – cần hỏi lại giảng viên.
+L07 [r] 28 câu trắc nghiệm Chương 3 (P03) câu 7
+   Mâu thuẫn giữa đáp án P03 (“Tư tưởng đạo đức”) và giáo trình tr.189 (câu này mô tả tâm lý xã hội: tình cảm, tâm trạng, truyền thống). Nguồn không có các phương án để đối chiếu – cần hỏi lại giảng viên. Nguồn P03 chỉ có đáp án đúng; ba phương án sai do Claude soạn thêm (21/12/2026) để luyện dạng trắc nghiệm.
+L15 [r] 28 câu trắc nghiệm Chương 3 (P03) câu 15
+   Đáp án P03 là “Bản chất của nhà nước”, nhưng giáo trình (tr.173–174) trình bày câu nói của Lênin trong mục “Nguồn gốc của nhà nước”. Nguồn không có các phương án – cần hỏi lại giảng viên. Nguồn P03 chỉ có đáp án đúng; ba phương án sai do Claude soạn thêm (21/12/2026) để luyện dạng trắc nghiệm.
+L23 [r] 28 câu trắc nghiệm Chương 3 (P03) câu 23
+   Đáp án P03 “Kinh nghiệm, tâm lý xã hội” khác với giáo trình tr.190 (định nghĩa này là của “ý thức xã hội thông thường”). Nguồn không có các phương án – cần hỏi lại giảng viên. Nguồn P03 chỉ có đáp án đúng; ba phương án sai do Claude soạn thêm (21/12/2026) để luyện dạng trắc nghiệm.
 L46 [r] 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 53
    Sách không có đáp án; giáo trình chỉ nói đây là sự xuyên tạc, không gọi tên trường phái. Đáp án B chọn theo lập luận.
 L53 [r] 100 câu trắc nghiệm – Tài liệu học tập ĐHBK câu 69

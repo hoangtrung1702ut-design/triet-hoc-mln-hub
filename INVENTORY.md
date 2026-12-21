@@ -29,7 +29,7 @@ Chương 3 không có slide → đối chiếu giáo trình tr.129–219.
 | Cần kiểm tra lại | 12 |
 | Theo giáo trình cũ | 0 |
 
-**Theo loại:** Trắc nghiệm 4 phương án: 191 · Hỏi – đáp tự chấm: 22 · Tự luận: 0 (đã bỏ ngày 21/12/2026 vì môn chỉ thi trắc nghiệm)
+**Theo loại:** Trắc nghiệm 4 phương án: 213 (gồm 22 câu P03 có phương án sai do Claude soạn thêm) · Hỏi – đáp tự chấm: 0 · Tự luận: 0 (đã bỏ ngày 21/12/2026 vì môn chỉ thi trắc nghiệm)
 
 **Theo mức độ:** Nhớ 126 · Hiểu 65 · Vận dụng 22
 
